@@ -1,0 +1,15 @@
+{
+  "siteName": "오늘의 과실비율 쟁점 | 다이렉트자동차보험파트너",
+  "brandShort": "다이렉트자동차보험파트너",
+  "siteUrl": "https://case.direct-car.co.kr",
+  "mainSiteUrl": "https://direct-car.co.kr",
+  "affordUrl": "https://afford.direct-car.co.kr",
+  "ctaUrl": "https://globalapi.adalba.co.kr/0sL35NuWBJKH",
+  "adsenseClient": "ca-pub-2376397314436115",
+  "categories": [
+    { "id": "all", "name": "전체보기" },
+    { "id": "committee", "name": "분심위 결정례" },
+    { "id": "precedent", "name": "최신 교통 판례" },
+    { "id": "community", "name": "화제 사고 유형" }
+  ]
+}
