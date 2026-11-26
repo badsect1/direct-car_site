@@ -1,0 +1,55 @@
+name: Daily Fault Ratio Case Post to case.direct-car.co.kr
+
+on:
+  schedule:
+    # 매일 한국 시간 오전 8시 40분 (UTC 23:40) 무인 자동 실행
+    - cron: '40 23 * * *'
+  workflow_dispatch:
+
+jobs:
+  case-post-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 저장소 체크아웃
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: ⚙️ Node.js 환경 설정
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 🤖 오늘의 과실비율 쟁점 수집 및 생성
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          node case.direct-car.co.kr/scripts/generate_case.mjs
+
+      - name: 💾 생성된 사례 Git 커밋 & 푸시
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add case.direct-car.co.kr/
+          git commit -m "Auto: daily case.direct-car.co.kr post $(date +'%Y-%m-%d')" || exit 0
+          git pull --rebase origin main
+          git push origin main
+
+      - name: 🐍 Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 🚀 Hostinger SFTP 서버로 자동 배포
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER || '145.79.25.99' }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME || 'u687833262' }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_PORT: '65002'
+          CASE_REMOTE_DIR: '/home/u687833262/domains/direct-car.co.kr/public_html/case'
+        run: |
+          pip install paramiko
+          python -u case.direct-car.co.kr/deploy.py
