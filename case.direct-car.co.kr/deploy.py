@@ -54,7 +54,7 @@ def upload_tree(sftp, local_base: Path, remote_base: str):
         remote_dir = remote_base if rel_str == "." else posixpath.join(remote_base, rel_str)
         ensure_dir(sftp, remote_dir)
         for fname in files:
-            if fname in {"deploy.py", "run_daily_case.py"} or fname.endswith(".pyc"):
+            if fname in {"deploy.py", "run_daily_case.py", "case_daily_workflow.json"} or fname.endswith(".pyc"):
                 continue
             local_file = root_path / fname
             remote_file = posixpath.join(remote_dir, fname)

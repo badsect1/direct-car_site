@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { pickDailySource } from './collect_sources.mjs';
+import { renderAccidentDiagramHtml, inferDiagramType } from './render_diagram.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -32,6 +33,7 @@ if (!apiKey) {
 
 const args = process.argv.slice(2);
 const forceRun = args.includes('--force');
+const rerenderOnly = args.includes('--rerender');
 const catArg = args.find((a) => a.startsWith('--category='))?.split('=')[1] || null;
 
 const casesPath = path.join(caseRoot, 'data', 'cases.json');
@@ -56,7 +58,7 @@ const dd = String(kst.getDate()).padStart(2, '0');
 const todayIso = `${yyyy}-${mm}-${dd}`;
 const todayFormatted = `${yyyy}년 ${Number(mm)}월 ${Number(dd)}일`;
 
-if (!forceRun && existingCases.some((c) => c.date === todayIso)) {
+if (!forceRun && !rerenderOnly && existingCases.some((c) => c.date === todayIso)) {
   const existing = existingCases.find((c) => c.date === todayIso);
   console.log('CASE_RESULT_JSON:' + JSON.stringify({
     status: 'already_published',
@@ -111,7 +113,7 @@ ${existingTitles || '없음'}
 5. tableRows는 정확히 3~5개 행으로 구성해 [핵심 상황 / 과실 비율 / 보험사 대응 팁] 표로 구조화하세요:
    - 1행: 기본 적용 상황 및 기본 과실비율
    - 2~4행: 가감(수정) 요소별 과실 변동 상황(예: 방향지시등 미점등, 급진로변경, 실선 침범, 블랙박스 입증 등)과 구체적인 보험사 대응 팁
-6. contentHtml은 <div class="geo-summary-box">3줄 요약</div>, <h2>쟁점 분석</h2>, <h2>가감 요소 및 판례 포인트</h2>, <div class="notice-box tip">실전 보험사 대응 체크리스트</div>, <div class="intext-cta-banner">...</div> 등을 포함해 가독성 높게 작성하세요.
+6. contentHtml은 <div class="geo-summary-box">3줄 요약</div>, <h2>쟁점 분석</h2>, <h2>가감 요소 및 판례 포인트</h2>, <div class="notice-box tip">실전 보험사 대응 체크리스트</div> 등을 포함해 가독성 높게 작성하세요. (별도 텍스트 광고 배너나 비교견적 링크 버튼은 본문에 넣지 마세요.)
 7. faqs는 실제 운전자가 검색하는 질문 3~4개와 명쾌한 답변으로 작성하세요.
 `;
 
@@ -153,6 +155,11 @@ ${existingTitles || '없음'}
                 faultRatioA: { type: 'INTEGER' },
                 vehicleB: { type: 'STRING' },
                 faultRatioB: { type: 'INTEGER' },
+                diagramType: {
+                  type: 'STRING',
+                  description: 'intersection_signal, lane_change, rear_end, left_turn, roundabout, parking_lot, crosswalk 중 사고형태에 가장 가까운 1개',
+                },
+                diagramCaption: { type: 'STRING', description: '사고형태 도해도 아래에 표시할 A/B 진행방향 1줄 설명' },
                 coreSituation: { type: 'STRING' },
                 insurerTip: { type: 'STRING' },
                 tableRows: {
@@ -183,6 +190,7 @@ ${existingTitles || '없음'}
               required: [
                 'id', 'title', 'summary', 'keywords',
                 'vehicleA', 'faultRatioA', 'vehicleB', 'faultRatioB',
+                'diagramType', 'diagramCaption',
                 'coreSituation', 'insurerTip', 'tableRows', 'contentHtml', 'faqs',
               ],
             },
@@ -222,7 +230,7 @@ function buildStructuredTableHtml(rows = []) {
     .join('\n');
 
   return `
-      <h2>📊 핵심 상황 · 과실 비율 · 보험사 대응 팁 요약표</h2>
+      <h2>핵심 상황 · 과실 비율 · 보험사 대응 팁 요약표</h2>
       <div class="geo-table-wrapper">
         <table>
           <thead>
@@ -236,6 +244,40 @@ function buildStructuredTableHtml(rows = []) {
 ${trs}
           </tbody>
         </table>
+      </div>`;
+}
+
+function renderAdSlotHtml() {
+  return `
+      <div class="ad-slot-wrap" aria-label="광고 영역">
+        <div class="ad-slot">
+          <span class="ad-slot-label">AD</span>
+          <ins class="adsbygoogle"
+               style="display:block;width:100%"
+               data-ad-client="${siteConfig.adsenseClient}"
+               data-ad-slot="1904271666"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>`;
+}
+
+function renderPromoBannerHtml(variant = 'light') {
+  const isOrange = variant === 'orange';
+  const name = isOrange ? 'adalba-banner-orange' : 'adalba-banner-light';
+  const height = isOrange ? 297 : 479;
+  const alt = isOrange
+    ? '내 보험료 타사대비 적절할까요? 내 자동차보험료 확인하기 - AXA손해보험, DB손해보험, 한화손해보험, 현대해상, 흥국화재 손해보험협회 심의필 제178861호'
+    : '내 보험료 타사대비 적절한지 궁금하시나요? 내 자동차보험료 알아보기 확인하기 - AXA손해보험, DB손해보험, 한화손해보험, 현대해상, 흥국화재 손해보험협회 심의필 제178808호';
+  return `
+      <div class="promo-banner-wrap">
+        <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="promo-banner-link" aria-label="내 자동차보험료 확인하기">
+          <picture>
+            <source srcset="/assets/img/${name}.webp" type="image/webp" />
+            <img src="/assets/img/${name}.png" width="1600" height="${height}" loading="lazy" decoding="async" alt="${escHtml(alt)}" class="promo-banner-img" />
+          </picture>
+        </a>
       </div>`;
 }
 
@@ -261,6 +303,7 @@ function renderCasePage(item) {
       headline: item.title,
       description: item.summary,
       keywords: item.keywords,
+      image: `${siteConfig.siteUrl}/assets/img/adalba-banner-light.png`,
       datePublished: `${item.date}T09:00:00+09:00`,
       dateModified: `${item.date}T09:00:00+09:00`,
       author: { '@type': 'Organization', name: siteConfig.brandShort, url: siteConfig.mainSiteUrl },
@@ -294,6 +337,7 @@ function renderCasePage(item) {
     .join('\n');
 
   const tableHtml = buildStructuredTableHtml(item.tableRows);
+  const cleanBodyHtml = String(item.contentHtml || '').replace(/<div class="intext-cta-banner">[\s\S]*?<\/div>/gi, '').trim();
 
   return `<!doctype html>
 <html lang="ko">
@@ -305,16 +349,24 @@ function renderCasePage(item) {
   <meta name="description" content="${escHtml(item.summary)}" />
   <meta name="keywords" content="${escHtml(item.keywords)}" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="naver-site-verification" content="1bb18c9dbf68d9f54ba7c9809bfdcee748944eed" />
+  <meta name="google-adsense-account" content="${siteConfig.adsenseClient}" />
   <link rel="canonical" href="${siteConfig.siteUrl}/cases/${item.id}/" />
 
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="${escHtml(siteConfig.siteName)}" />
   <meta property="og:url" content="${siteConfig.siteUrl}/cases/${item.id}/" />
   <meta property="og:title" content="${escHtml(item.title)}" />
   <meta property="og:description" content="${escHtml(item.summary)}" />
+  <meta property="og:image" content="${siteConfig.siteUrl}/assets/img/adalba-banner-light.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escHtml(item.title)}" />
+  <meta name="twitter:description" content="${escHtml(item.summary)}" />
+  <meta name="twitter:image" content="${siteConfig.siteUrl}/assets/img/adalba-banner-light.png" />
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin />
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261126" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261126-2" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${siteConfig.adsenseClient}" crossorigin="anonymous"></script>
 
   <script type="application/ld+json">
@@ -334,9 +386,6 @@ function renderCasePage(item) {
           <a href="/" class="nav-link active">과실비율 리포트</a>
           <a href="${siteConfig.mainSiteUrl}/posts/" class="nav-link">보험정보 칼럼</a>
           <a href="${siteConfig.affordUrl}/" class="nav-link">카푸어 판독기</a>
-          <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-header-cta">
-            <span>⚡ 1분 최저가 비교견적</span>
-          </a>
         </nav>
         <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="메뉴 열기">
           <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -347,9 +396,6 @@ function renderCasePage(item) {
       <a href="/" class="mobile-nav-link active">과실비율 리포트</a>
       <a href="${siteConfig.mainSiteUrl}/posts/" class="mobile-nav-link">보험정보 칼럼</a>
       <a href="${siteConfig.affordUrl}/" class="mobile-nav-link">카푸어 판독기</a>
-      <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-header-cta" style="justify-content:center;">
-        <span>⚡ 1분 최저가 비교견적</span>
-      </a>
     </div>
   </header>
 
@@ -368,8 +414,8 @@ function renderCasePage(item) {
       </div>
       <h1 class="article-title">${escHtml(item.title)}</h1>
       <div class="article-meta-info">
-        <span>📅 ${escHtml(item.formattedDate)}</span>
-        <span>✍️ 다이렉트자동차보험파트너 분쟁·판례 리서치</span>
+        <span>${escHtml(item.formattedDate)}</span>
+        <span>다이렉트자동차보험파트너 분쟁·판례 리서치</span>
       </div>
     </header>
 
@@ -385,31 +431,28 @@ function renderCasePage(item) {
         </div>
       </div>
 
+      ${renderAccidentDiagramHtml(item)}
+
       ${tableHtml}
 
-      ${item.contentHtml}
+      ${renderPromoBannerHtml('light')}
+      ${renderAdSlotHtml()}
+
+      <!-- CASE_CONTENT_START -->
+      ${cleanBodyHtml}
+      <!-- CASE_CONTENT_END -->
 
       <div class="source-callout">
-        <strong>📌 참고 원문 출처:</strong> ${escHtml(item.sourceTitle)}
+        <strong>참고 원문 출처:</strong> ${escHtml(item.sourceTitle)}
         (<a href="${escHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow">원문 보기 ↗</a>)
       </div>
 
-      <div class="geo-faq-section">
-        <h3 class="geo-faq-title">❓ 자주 묻는 질문 (FAQ)</h3>
-        ${faqHtml}
-      </div>
+      ${renderPromoBannerHtml('orange')}
+      ${renderAdSlotHtml()}
 
-      <div class="cta-banner-box">
-        <h3>사고 할증·보장 공백 대비, 내 자동차보험료 1분 최저가 확인</h3>
-        <p>한화·현대해상·KB·DB·AXA·흥국·하나 등 국내 7대 다이렉트 손해보험사 보험료를 한 번에 비교해 보세요.</p>
-        <div class="cta-buttons">
-          <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-cta-quote">
-            <span>⚡ 1분 최저가 비교견적 바로가기</span>
-          </a>
-          <a href="/" class="btn-cta-sub">
-            <span>다른 과실비율 쟁점 보기</span>
-          </a>
-        </div>
+      <div class="geo-faq-section">
+        <h3 class="geo-faq-title">자주 묻는 질문 (FAQ)</h3>
+        ${faqHtml}
       </div>
 
       <div class="compliance-box">
@@ -432,12 +475,6 @@ function renderCasePage(item) {
       </div>
     </div>
   </footer>
-
-  <aside class="mobile-sticky-bar">
-    <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="mobile-quote-btn">
-      <span>⚡ 내 차 다이렉트 보험료 1분 최저가 확인</span>
-    </a>
-  </aside>
 
   <script src="/assets/js/app.js?v=20261126"></script>
 </body>
@@ -463,7 +500,7 @@ function updateHubIndex(cases) {
     const featuredHtml = `
     <div class="featured-card">
       <div class="featured-top">
-        <span class="featured-pill">🔥 오늘의 과실비율 쟁점 · ${escHtml(latest.date)}</span>
+        <span class="featured-pill">오늘의 과실비율 쟁점 · ${escHtml(latest.date)}</span>
         <span class="badge-cat">${escHtml(latest.categoryName)}</span>
       </div>
       <h2 class="featured-title"><a href="/cases/${latest.id}/">${escHtml(latest.title)}</a></h2>
@@ -478,6 +515,7 @@ function updateHubIndex(cases) {
           <div class="ratio-fill-b" style="width:${latest.faultRatioB}%"></div>
         </div>
       </div>
+      ${renderAccidentDiagramHtml(latest)}
       <div class="geo-table-wrapper">
         <table>
           <thead>
@@ -589,6 +627,25 @@ ${rssItems}
 }
 
 async function main() {
+  if (rerenderOnly) {
+    for (const c of existingCases) {
+      const htmlPath = path.join(caseRoot, 'cases', c.id, 'index.html');
+      if (!fs.existsSync(htmlPath)) continue;
+      const oldHtml = fs.readFileSync(htmlPath, 'utf-8');
+      let bodyHtml = c.contentHtml || '';
+      if (!bodyHtml) {
+        const mMarker = oldHtml.match(/<!-- CASE_CONTENT_START -->([\s\S]*?)<!-- CASE_CONTENT_END -->/);
+        const mFallback = oldHtml.match(/<\/table>\s*<\/div>\s*([\s\S]*?)\s*<div class="source-callout">/);
+        bodyHtml = (mMarker ? mMarker[1] : (mFallback ? mFallback[1] : '')).trim();
+      }
+      fs.writeFileSync(htmlPath, renderCasePage({ ...c, contentHtml: bodyHtml }), 'utf-8');
+    }
+    updateHubIndex(existingCases);
+    updateFeeds(existingCases);
+    console.log('CASE_RESULT_JSON:' + JSON.stringify({ status: 'rerendered', totalCases: existingCases.length }));
+    return;
+  }
+
   const sourceBundle = await pickDailySource(existingCases, catArg);
   const generated = await generateWithGemini(sourceBundle);
 
@@ -625,6 +682,8 @@ async function main() {
     faultRatioA: ratioA,
     vehicleB: generated.vehicleB,
     faultRatioB: ratioB,
+    diagramType: inferDiagramType({ ...generated, title: generated.title, sourceTitle: sourceBundle.sourceTitle }),
+    diagramCaption: generated.diagramCaption || generated.coreSituation,
     coreSituation: generated.coreSituation,
     insurerTip: generated.insurerTip,
     tableRows: generated.tableRows,

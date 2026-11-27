@@ -1,5 +1,59 @@
 [
   {
+    "id": "lane-change-straight-fault-30-70",
+    "date": "2026-11-27",
+    "formattedDate": "2026년 11월 27일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6LuK7IKs6rOgIOqzvO",
+    "sourceLabel": "최신 교통 판례·심의 (전자신문)",
+    "sourceTitle": "車사고 과실비율·보험 광고 AI가 심의한다…손보협회, 분석 시스템 구축 - 전자신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81OEZhdUZ4OThiSlAwWGp5dlV6NkZhRnFzY1NlZDlGeWVPcEdfMkFQbDl4cmhwbFBvRGd0T2M1bDk4RE94M0hiNlBtVzliUQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 선행 진로변경 차로변경 vs 후행 직진 차량 사고 과실비율",
+    "summary": "후행 직진 차량과 선행 진로변경 차량 간의 사고로, 손해보험협회 인정기준 차43-2에 따른 기본 과실비율 30대 70 적용 쟁점을 다룹니다.",
+    "keywords": "과실비율, 진로변경사고, 차43-2, 손보협회, 자동차보험",
+    "vehicleA": "후행 직진 차량",
+    "faultRatioA": 30,
+    "vehicleB": "선행 진로변경 차량",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일 방향으로 진행 중 선행 진로변경 차량(B)과 후행 직진 차량(A) 간의 충돌 사고",
+    "coreSituation": "도로를 선행하여 진행하던 중 차로를 변경하는 B차량과, 동일 방향 후행하여 직진하던 A차량이 충돌한 사고로 기본 과실비율은 30대 70입니다.",
+    "insurerTip": "선행 차량의 방향지시등 미점등 여부 및 급격한 진로변경에 따른 회피 가능 여부가 핵심 쟁점입니다.",
+    "tableRows": [
+      {
+        "situation": "기본 적용 상황 (차43-2 기준)",
+        "faultRatio": "A 30 : B 70",
+        "insurerTip": "선행 진로변경 차량의 주의의무 위반이 더 크나, 후행 직진 차량도 전방주시의무 위반 책임을 일부 부담합니다."
+      },
+      {
+        "situation": "B 차량의 진로변경 신호불이행 또는 지연",
+        "faultRatio": "A 20 : B 80",
+        "insurerTip": "방향지시등 미작동이나 지연 작동이 블랙박스로 확인될 경우 B의 과실이 가중됩니다."
+      },
+      {
+        "situation": "B 차량의 진로변경 금지장소(실선 구간) 위반 등",
+        "faultRatio": "A 10 : B 90",
+        "insurerTip": "실선 구역에서의 무리한 차로변경이나 현저한 과실이 입증되면 가해자 과실을 크게 높일 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "방향지시등을 켜지 않고 갑자기 끼어들었는데 과실비율이 어떻게 되나요?",
+        "answer": "방향지시등 불이행이나 지연 조작이 입증될 경우 기본 과실 70에서 추가로 B 차량의 과실이 10% 이상 가중될 수 있습니다."
+      },
+      {
+        "question": "실선 구간에서 차로변경을 하다가 부딪혔습니다. 제 과실도 잡히나요?",
+        "answer": "후행 직진 차량도 전방주시의무가 있으므로 기본적으로 일부 과실(30%)이 산정될 수 있으나, 상대방의 진로변경 금지장소 위반 등 수정요소가 반영되면 과실비율을 낮추는 데 유리합니다."
+      },
+      {
+        "question": "AI 분석 시스템 도입으로 과실비율 심의가 어떻게 달라지나요?",
+        "answer": "손보협회 등에서 추진하는 AI 분석 시스템은 객관적인 사고 데이터와 영상 분석을 통해 더욱 신속하고 공정한 과실비율 산정을 지원하게 됩니다."
+      }
+    ],
+    "url": "/cases/lane-change-straight-fault-30-70/"
+  },
+  {
     "id": "pm1-traffic-signal-violation-fault",
     "date": "2026-11-26",
     "formattedDate": "2026년 11월 26일",

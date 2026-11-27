@@ -38,7 +38,7 @@ body {
   color: var(--text-main);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  padding-bottom: 76px;
+  padding-bottom: 0;
 }
 
 a {
@@ -263,7 +263,9 @@ a {
   right: 16px;
   top: 50%;
   transform: translateY(-50%);
-  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  color: #64748b;
   pointer-events: none;
 }
 
@@ -862,4 +864,159 @@ a {
   padding: 12px;
   border-radius: 10px;
   font-size: 14.5px;
+}
+
+/* Google AdSense Slots */
+.ad-slot-wrap {
+  margin: 22px auto;
+  padding: 6px 0;
+}
+
+.ad-slot-wrap:has(ins[data-ad-status="unfilled"]) {
+  display: none;
+}
+
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+
+.ad-slot {
+  min-height: 98px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  background: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .ad-slot {
+    min-height: 104px;
+  }
+}
+
+.ad-slot-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 2px;
+}
+
+/* 제휴 자동차보험료 확인 이미지 배너 */
+.hub-mid-banners {
+  max-width: 1120px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.promo-banner-wrap {
+  margin: 22px 0;
+  width: 100%;
+}
+
+.promo-banner-link {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.promo-banner-link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.promo-banner-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 사고형태 시각 도해도 */
+.case-diagram-box {
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin: 18px 0 22px;
+}
+
+.case-diagram-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.diagram-title {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--text-main);
+}
+
+.diagram-source-tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: #e2e8f0;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.case-diagram-canvas {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  background: #1e293b;
+}
+
+.case-diagram-canvas svg {
+  display: block;
+}
+
+.diagram-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 13.5px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot-a,
+.dot-b {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot-a {
+  background: #2563eb;
+}
+
+.dot-b {
+  background: #dc2626;
+}
+
+.diagram-caption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
 }
