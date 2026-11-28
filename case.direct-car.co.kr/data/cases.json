@@ -1,5 +1,59 @@
 [
   {
+    "id": "lane-change-straight-fault-ratio-30-70",
+    "date": "2026-11-28",
+    "formattedDate": "2026년 11월 28일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-4oCc7IKs6rOg67O064",
+    "sourceLabel": "화제 사고 사례 (마켓인)",
+    "sourceTitle": "“사고보다 싸움이 컸다”…차보험 과실비율 ‘괴리’ - 마켓인",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLT0FacXJzRnRObW1MZUxObWRhbE92T1poZDh2OTJfb19MQ1duLVhUeHJSVlMzVlhzOEVrT3FaSGJLMjBXa09NZU9RMGlTel9lSjJkX05BVzZ3ZWV6S1p4VllPbERJZ0h1Rnc1SWRHbnhWLUE?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 선행 진로변경 차43-2 vs 후행 직진 차량 사고 과실비율",
+    "summary": "동일 방향으로 진행 중인 선행 진로변경 차량과 후행 직진 차량 간의 사고로, 손해보험협회 인정기준 차43-2에 따른 기본 과실비율 30:70과 주요 가감 요소를 살펴봅니다.",
+    "keywords": "차43-2, 진로변경 사고, 후행직진, 과실비율, 다이렉트자동차보험, 손해보험협회",
+    "vehicleA": "후행 직진 차량",
+    "faultRatioA": 30,
+    "vehicleB": "선행 진로변경 차량",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일 방향 진행 중 선행 진로변경 차량(B)과 후행 직진 차량(A) 간의 충돌 사고",
+    "coreSituation": "도로를 선행하여 진행하다가 차로를 변경하는 B차량과 동일방향에서 후행하여 직진하는 A차량이 충돌한 사고로, 선행 진로변경 차량의 기본 과실이 더 높게 책정됩니다.",
+    "insurerTip": "진로변경 시 방향지시등 미점등이나 갑작스러운 끼어들기 여부를 블랙박스 영상으로 입증하는 것이 과실 산정에 결정적입니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실 적용 (차43-2 기준)",
+        "faultRatio": "A(후행직진) 30% : B(선행진로변경) 70%",
+        "insurerTip": "선행 진로변경 차량이 안전거리 미확보 및 조작 미숙으로 더 큰 책임을 지며, 후행 직진 차량 역시 전방주시 의무 위반이 적용됩니다."
+      },
+      {
+        "situation": "B차량 진로변경 신호 불이행 또는 지연",
+        "faultRatio": "B측 과실 +10% 가산",
+        "insurerTip": "방향지시등을 켜지 않거나 진입 직전에 켠 경우 블랙박스 영상을 통해 반드시 입증해야 합니다."
+      },
+      {
+        "situation": "B차량 진로변경 금지장소(실선 등) 위반",
+        "faultRatio": "B측 과실 +20% 가산",
+        "insurerTip": "노면표시가 실선 구간이거나 교차로 내 등 진로변경 금지 장소에서 발생한 사고라면 추가 과실을 강력히 주장하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "방향지시등을 켜지 않고 갑자기 들어온 상대방, 과실을 100% 받을 수 있나요?",
+        "answer": "원칙적으로는 진로변경 차량의 일방과실(100:0)이 적용되는 예외적인 상황(예측이나 회피가 전혀 불가능한 경우)이 존재하지만, 후행 차량 역시 전방주시 의무가 있으므로 대다수의 경우 70~80% 이상의 과실을 인정받는 선에서 합의되거나 조정됩니다."
+      },
+      {
+        "question": "차선이 실선인 구간에서 사고가 났는데 과실에 영향이 있나요?",
+        "answer": "네, 실선 구간은 진로변경 금지 구역이므로 선행 진로변경 차량(B)의 과실이 기본 20% 이상 가산되어 B의 과실비율이 더욱 높아지게 됩니다."
+      },
+      {
+        "question": "보험사 간 과실비율 합의가 안 될 때는 어떻게 해야 하나요?",
+        "answer": "양측 보험사의 의견이 일치하지 않을 경우 손해보험협회 과실비율분쟁심의위원회(분심위)에 조정을 신청하거나 법원에 소송을 제기하여 공식적인 판단을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/lane-change-straight-fault-ratio-30-70/"
+  },
+  {
     "id": "lane-change-straight-fault-30-70",
     "date": "2026-11-27",
     "formattedDate": "2026년 11월 27일",
