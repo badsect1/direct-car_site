@@ -1,5 +1,64 @@
 [
   {
+    "id": "pm-red-signal-violation-fault-ratio",
+    "date": "2026-11-29",
+    "formattedDate": "2026년 11월 29일",
+    "category": "committee",
+    "categoryName": "분심위 결정례",
+    "sourceId": "knia-special-PM2",
+    "sourceLabel": "손해보험협회 분쟁심의 비정형 기준 (PM2)",
+    "sourceTitle": "[분심위 비정형 기준 PM2] PM 신호위반 사고",
+    "sourceUrl": "https://accident.knia.or.kr/special-content?chartNo=PM2",
+    "title": "[오늘의 과실비율 쟁점] 적색신호 위반 PM vs 녹색신호 직진 자동차 사고 과실비율",
+    "summary": "신호기에 의해 교통정리가 이루어지는 교차로에서 적색신호에 진입한 PM과 녹색신호에 진입한 자동차가 충돌한 사고의 기본 과실비율과 가감 요소에 대해 알아봅니다.",
+    "keywords": "과실비율, PM사고, 개인형이동장치, 킥보드신호위반, 교차로사고, 손해보험협회, 분심위",
+    "vehicleA": "적색신호 직진 PM",
+    "faultRatioA": 100,
+    "vehicleB": "녹색신호 직진 자동차",
+    "faultRatioB": 0,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "적색신호 위반 PM(A) 대 녹색신호 직진 자동차(B) 교차로 충돌 사고",
+    "coreSituation": "신호등이 있는 교차로에서 적색신호에 진입하여 직진하는 개인형 이동장치(PM)와 녹색신호에 진입하여 직진하는 자동차가 충돌한 사고로, PM의 신호위반 책임을 엄중히 물어 기본 과실비율은 PM 100 대 자동차 0으로 산정됩니다.",
+    "insurerTip": "정상 신호에 진입한 자동차는 적색신호 위반 PM의 진입을 예견하거나 회피하기 극히 어렵습니다. 다만 상대 차량의 신호위반 진입을 미리 발견할 수 있는 특별한 사정이 있었는지 여부가 쟁점이 될 수 있습니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실: 적색신호 위반 PM(A) vs 녹색신호 직진 자동차(B)",
+        "faultRatio": "A 100 : B 0",
+        "insurerTip": "자동차 운전자의 예견 가능성이 전혀 없으므로 PM의 일방과실(100:0)이 기본 적용됩니다."
+      },
+      {
+        "situation": "야간 및 기타 시야장애 발생 시",
+        "faultRatio": "A 95 : B 5",
+        "insurerTip": "야간이나 악천후 등 시야장애 요소가 있어 자동차 측에서 주의를 기울였다면 발견할 수 있었던 사정이 있는지 확인해야 합니다."
+      },
+      {
+        "situation": "PM의 좌측 통행 및 인근 자전거도로 미이용 시",
+        "faultRatio": "A 100~105 : B 0~5",
+        "insurerTip": "인근에 자전거도로가 있음에도 차도로 주행했거나 좌측 통행을 한 경우 PM의 과실이 가산될 수 있습니다."
+      },
+      {
+        "situation": "자동차의 과속 주행(현저한 과실 또는 중과실) 시",
+        "faultRatio": "A 80~90 : B 10~20",
+        "insurerTip": "녹색신호 직진 차량이라도 제한속도를 현저히 초과하여 과속한 경우 B에게도 10~20%의 과실이 인정될 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "녹색신호에 직진하던 자동차인데, 신호위반 킥보드와 부딪혔습니다. 제가 책임을 져야 하나요?",
+        "answer": "정상적인 녹색신호에 진입하여 직진한 자동차 운전자는 적색신호 위반 PM을 예견하기 어렵기 때문에 기본 과실비율은 PM 100 대 자동차 0으로 산정됩니다."
+      },
+      {
+        "question": "PM이 자전거도로가 아닌 차도로 주행하다 사고가 났는데 과실에 영향이 있나요?",
+        "answer": "인근에 자전거도로가 설치되어 있음에도 이를 이용하지 않고 차도로 주행한 경우, PM 측의 과실이 5% 가산될 수 있습니다."
+      },
+      {
+        "question": "녹색신호 직진 자동차가 과속을 했다면 과실비율이 달라지나요?",
+        "answer": "네, 자동차가 제한속도를 현저히 초과하여 과속한 경우 과속 정도에 따라 자동차에게도 10%에서 최대 20%까지 현저한 과실 또는 중과실이 적용될 수 있습니다."
+      }
+    ],
+    "url": "/cases/pm-red-signal-violation-fault-ratio/"
+  },
+  {
     "id": "lane-change-straight-fault-ratio-30-70",
     "date": "2026-11-28",
     "formattedDate": "2026년 11월 28일",
