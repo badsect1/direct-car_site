@@ -29,7 +29,9 @@ loadEnv(path.join(rootDir, '..', 'car-direct.kr', '.env'));
 
 const apiKey = process.env.GEMINI_API_KEY;
 if (!apiKey) {
-  console.error('❌ 오류: GEMINI_API_KEY 환경변수가 설정되지 않았습니다. .env 파일에 키를 입력해주세요.');
+  console.error('❌ 오류: GEMINI_API_KEY 환경변수가 설정되지 않았습니다.');
+  console.error('💡 [로컬 실행] .env 파일에 GEMINI_API_KEY=... 키가 올바르게 입력되어 있는지 확인해주세요.');
+  console.error('💡 [GitHub Actions] GitHub 저장소의 Settings -> Secrets and variables -> Actions 에 GEMINI_API_KEY 시크릿이 등록되어 있는지 확인해주세요.');
   process.exit(1);
 }
 
@@ -83,7 +85,7 @@ Google 검색, 네이버 서치어드바이저, 그리고 Perplexity, ChatGPT Se
 - 세부 주제: ${randomSubtopic}
 - 타겟 차종: ${randomVehicle}
 - 타겟 운전자 연령층: ${randomAgeGroup}
-- 주요 비교 손보사: ${randomInsurer} (현대해상, DB손보, KB손보, 한화손보, AXA손보, 흥국화재, 하나손보 등 7개 손해보험사)
+- 주요 비교 손보사: ${randomInsurer} (현대해상, DB손보, KB손보, 한화손보, AXA손보, 흥국화재 등 6개 손해보험사)
 - 참고 템플릿: ${randomTemplate.titleTemplate} (포커스: ${randomTemplate.focus})
 - 비교견적 랜딩 URL: ${siteConfig.ctaUrl}
 
@@ -100,7 +102,7 @@ ${existingTitles || '없음 (첫 번째 칼럼)'}
    - <div class="geo-table-wrapper"><table>...</table></div> 형태로 옵션별 또는 보험사별 비교표(예: 대물 2억 vs 5억 vs 10억 보험료 차이, 마일리지 구간별 환급률, 주행거리별 절약액 등) 필수 1개 이상 포함
    - <div class="notice-box tip"><div class="notice-title">💡 전문가 실전 절약 팁</div><p>...</p></div> 또는 <div class="notice-box warning"><div class="notice-title">⚠️ 가입 전 주의사항</div><p>...</p></div> 강조 블록 1개 이상 포함
    - 본문 중간에 자연스럽게 1분 최저가 비교견적 CTA 배너 배치:
-     <div class="intext-cta-banner"><h4>내 차 다이렉트 자동차보험료, 1분 만에 최저가 비교해보세요</h4><p>국내 주요 7대 손해보험사(한화, 현대해상, DB, KB, AXA, 흥국, 하나 등)의 특약 할인율을 한 번에 계산해 드립니다.</p><a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-cta-large">⚡ 1분 최저가 비교견적 조회하기</a></div>
+     <div class="intext-cta-banner"><h4>내 차 다이렉트 자동차보험료, 1분 만에 최저가 비교해보세요</h4><p>국내 주요 6대 손해보험사(한화, 현대해상, DB, KB, AXA, 흥국 등)의 특약 할인율을 한 번에 계산해 드립니다.</p><a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-cta-large">⚡ 1분 최저가 비교견적 조회하기</a></div>
    - 정확한 보험 법률/규정(자동차손해배상보장법, 도로교통법, 손해보험협회 표준약관 등) 인용
 5. **자주 묻는 질문(faqs)**:
    - 실제 운전자가 네이버나 구글, 챗GPT에 검색하는 구어체 질문 3~4개와 각 2~3문장의 명쾌한 팩트 답변
@@ -108,26 +110,39 @@ ${existingTitles || '없음 (첫 번째 칼럼)'}
 
 // 5. 지원 모델 검색 함수
 async function getAvailableModel() {
+  const priorityOrder = [
+    'gemini-3.5-flash-lite',
+    'gemini-3.8-flash',
+    'gemini-flash-latest',
+    'gemini-3.5-flash',
+    'gemini-3.1-flash-lite',
+    'gemini-flash-lite-latest',
+    'gemini-3.7-flash',
+    'gemini-3.1-pro-preview',
+    'gemini-pro-latest'
+  ];
+
   try {
     const listUrl = `https://generativelanguage.googleapis.com/v1beta/models?key=${apiKey}`;
-    const listRes = await fetch(listUrl);
+    const listRes = await fetch(listUrl, { signal: AbortSignal.timeout(10000) });
     if (listRes.ok) {
       const data = await listRes.json();
       const models = (data.models || [])
         .filter(m => m.supportedGenerationMethods && m.supportedGenerationMethods.includes('generateContent'))
-        .map(m => m.name.replace('models/', ''));
+        .map(m => m.name.replace('models/', ''))
+        // 2.x 및 구버전(404 에러 발생 모델)과 비텍스트 모델 제외
+        .filter(name => !/^gemini-[12]\./.test(name) && !/-(tts|image|transcribe|computer-use|robotics)/i.test(name));
       
-      console.log('🤖 지원 모델 목록 확인:', models.slice(0, 5).join(', '));
-      const priorityOrder = ['gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.5-pro'];
+      console.log('🤖 지원 유효 Gemini 모델 목록:', models.slice(0, 8).join(', '));
       for (const p of priorityOrder) {
-        if (models.includes(p)) return p;
+        if (models.includes(p)) return { bestModel: p, availableModels: models };
       }
-      if (models.length > 0) return models[0];
+      if (models.length > 0) return { bestModel: models[0], availableModels: models };
     }
   } catch (e) {
     console.warn('⚠️ 모델 목록 조회 예외, 기본 모델군 시도:', e.message);
   }
-  return 'gemini-3.5-flash-lite';
+  return { bestModel: 'gemini-3.5-flash-lite', availableModels: priorityOrder };
 }
 
 function safeJsonParse(text) {
@@ -151,74 +166,113 @@ function safeJsonParse(text) {
 // 6. Gemini 호출 및 포스트 생성
 async function generateArticle() {
   console.log('🔍 Gemini 최적 모델 탐색 중...');
-  const bestModel = await getAvailableModel();
-  console.log(`✨ 선택된 AI 모델: ${bestModel}`);
+  const { bestModel, availableModels } = await getAvailableModel();
+  console.log(`✨ 선택된 최우선 AI 모델: ${bestModel}`);
 
-  const candidateModels = [bestModel, 'gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-pro'];
-  const uniqueModels = [...new Set(candidateModels)];
+  const defaultPriority = [
+    bestModel,
+    'gemini-3.5-flash-lite',
+    'gemini-3.8-flash',
+    'gemini-flash-latest',
+    'gemini-3.5-flash',
+    'gemini-3.1-flash-lite',
+    'gemini-flash-lite-latest',
+    'gemini-3.7-flash',
+    'gemini-3.1-pro-preview',
+    'gemini-pro-latest'
+  ];
+
+  const uniqueModels = [...new Set([
+    ...defaultPriority.filter(m => availableModels.includes(m)),
+    ...availableModels
+  ])].filter(name => !/^gemini-[12]\./.test(name) && !/-(tts|image|transcribe|computer-use|robotics)/i.test(name));
+
+  console.log(`📋 호출 후보 모델 순서: ${uniqueModels.slice(0, 6).join(' -> ')}`);
 
   let rawText = null;
   let lastError = null;
 
   for (const model of uniqueModels) {
-    try {
-      console.log(`📡 [${model}] 자동차보험 전문 칼럼 생성 요청 전송...`);
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-      const response = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            temperature: 0.7,
-            responseMimeType: "application/json",
-            responseSchema: {
-              type: "OBJECT",
-              properties: {
-                id: { type: "STRING", description: "영문 소문자와 하이픈으로 구성된 고유 slug" },
-                title: { type: "STRING", description: "SEO 및 클릭률에 최적화된 기사 제목" },
-                summary: { type: "STRING", description: "2~3문장의 핵심 요약 (AI Direct Answer용)" },
-                keywords: { type: "STRING", description: "콤마로 구분된 핵심 키워드 5~7개" },
-                category: { type: "STRING", description: "discount, coverage, age-vehicle, renewal, compare 중 하나" },
-                categoryName: { type: "STRING", description: "카테고리 한글명" },
-                vehicle: { type: "STRING", description: "관련 차종 또는 '전차종'" },
-                ageGroup: { type: "STRING", description: "관련 연령대 또는 '전연령'" },
-                contentHtml: { type: "STRING", description: "h2, h3, 표, 요약박스, 팁/주의박스, 배너가 포함된 본문 HTML" },
-                faqs: {
-                  type: "ARRAY",
-                  items: {
-                    type: "OBJECT",
-                    properties: {
-                      question: { type: "STRING", description: "자주 묻는 질문" },
-                      answer: { type: "STRING", description: "명확한 팩트 답변" }
-                    },
-                    required: ["question", "answer"]
+    // 503(과부하)/429(속도제한) 발생 시 최대 2회 재시도 (백오프)
+    const maxRetries = 2;
+    for (let attempt = 1; attempt <= maxRetries; attempt++) {
+      try {
+        console.log(`📡 [${model}] 칼럼 생성 요청 전송... (시도 ${attempt}/${maxRetries})`);
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+        const response = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(60000), // 60초 타임아웃
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.7,
+              responseMimeType: "application/json",
+              responseSchema: {
+                type: "OBJECT",
+                properties: {
+                  id: { type: "STRING", description: "영문 소문자와 하이픈으로 구성된 고유 slug" },
+                  title: { type: "STRING", description: "SEO 및 클릭률에 최적화된 기사 제목" },
+                  summary: { type: "STRING", description: "2~3문장의 핵심 요약 (AI Direct Answer용)" },
+                  keywords: { type: "STRING", description: "콤마로 구분된 핵심 키워드 5~7개" },
+                  category: { type: "STRING", description: "discount, coverage, age-vehicle, renewal, compare 중 하나" },
+                  categoryName: { type: "STRING", description: "카테고리 한글명" },
+                  vehicle: { type: "STRING", description: "관련 차종 또는 '전차종'" },
+                  ageGroup: { type: "STRING", description: "관련 연령대 또는 '전연령'" },
+                  contentHtml: { type: "STRING", description: "h2, h3, 표, 요약박스, 팁/주의박스, 배너가 포함된 본문 HTML" },
+                  faqs: {
+                    type: "ARRAY",
+                    items: {
+                      type: "OBJECT",
+                      properties: {
+                        question: { type: "STRING", description: "자주 묻는 질문" },
+                        answer: { type: "STRING", description: "명확한 팩트 답변" }
+                      },
+                      required: ["question", "answer"]
+                    }
                   }
-                }
-              },
-              required: ["id", "title", "summary", "keywords", "category", "categoryName", "vehicle", "ageGroup", "contentHtml", "faqs"]
+                },
+                required: ["id", "title", "summary", "keywords", "category", "categoryName", "vehicle", "ageGroup", "contentHtml", "faqs"]
+              }
             }
+          })
+        });
+
+        if (!response.ok) {
+          const errBody = await response.text();
+          console.warn(`⚠️ [${model}] 응답 에러 (${response.status}): ${errBody.slice(0, 150)}...`);
+          lastError = new Error(`Status ${response.status}: ${errBody}`);
+
+          // 503(과부하) 또는 429(속도제한)인 경우 잠시 대기 후 재시도
+          if ((response.status === 503 || response.status === 429) && attempt < maxRetries) {
+            const waitSec = attempt * 3;
+            console.log(`⏳ [${model}] 일시적 과부하/속도제한 감지. ${waitSec}초 대기 후 재시도합니다...`);
+            await new Promise(r => setTimeout(r, waitSec * 1000));
+            continue;
           }
-        })
-      });
+          // 404 등 기타 에러는 재시도 없이 다음 모델로 이동
+          break;
+        }
 
-      if (!response.ok) {
-        const errBody = await response.text();
-        console.warn(`⚠️ [${model}] 응답 에러 (${response.status}): ${errBody.slice(0, 150)}...`);
-        lastError = new Error(`Status ${response.status}: ${errBody}`);
-        continue;
+        const data = await response.json();
+        rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (rawText) {
+          console.log(`✅ [${model}] 칼럼 콘텐츠 생성 성공!`);
+          break;
+        }
+      } catch (err) {
+        console.warn(`⚠️ [${model}] 호출 실패:`, err.message);
+        lastError = err;
+        if (err.name === 'TimeoutError' || err.message?.includes('timeout')) {
+          break;
+        }
+        if (attempt < maxRetries) {
+          await new Promise(r => setTimeout(r, 2000));
+        }
       }
-
-      const data = await response.json();
-      rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (rawText) {
-        console.log(`✅ [${model}] 칼럼 콘텐츠 생성 성공!`);
-        break;
-      }
-    } catch (err) {
-      console.warn(`⚠️ [${model}] 호출 실패:`, err.message);
-      lastError = err;
     }
+
+    if (rawText) break;
   }
 
   if (!rawText) {
@@ -424,7 +478,7 @@ async function generateArticle() {
       <!-- 본문 하단 전환 CTA 배너 -->
       <div class="cta-banner-box">
         <h3>내 차 다이렉트 보험료, 1분 만에 최저가를 찾아보세요</h3>
-        <p>현대해상, DB손해보험, KB손해보험, 한화손해보험, AXA 등 주요 7대 손해보험사 특약 할인을 실시간 비교해 드립니다.</p>
+        <p>현대해상, DB손해보험, KB손해보험, 한화손해보험, AXA 등 주요 6대 손해보험사 특약 할인을 실시간 비교해 드립니다.</p>
         <div class="cta-buttons">
           <a href="${siteConfig.ctaUrl}" target="_blank" rel="noopener noreferrer" class="btn-cta-quote">
             <span>⚡ 내 차 다이렉트 최저가 비교견적 확인</span>
@@ -437,12 +491,12 @@ async function generateArticle() {
 
       <!-- 손해보험 광고 가이드라인 준수 고지 -->
       <div class="compliance-box">
-        <p>※ 해당 광고물은 한화손보, 흥국화재, 현대해상, KB손보, DB손보, AXA손보, 하나손보의 공동 광고물입니다.</p>
+        <p>※ 해당 광고물은 한화손보, 흥국화재, 현대해상, KB손보, DB손보, AXA손보의 공동 광고물입니다.</p>
         <p>※ 해당 보험사는 관련 상품에 대해 충분히 설명할 의무가 있으며, 가입자는 가입에 앞서 이에 대한 충분한 설명을 받으시기 바랍니다.</p>
         <p>※ 보험계약 체결 전 반드시 상품설명서 및 약관을 확인하시기 바랍니다.</p>
         <p>※ 금융소비자는 해당 상품 또는 서비스에 대하여 설명을 받을 권리가 있습니다.</p>
         <p>※ 이 보험계약은 예금자보호법에 따라 해약환급금(또는 만기 시 보험금)에 기타지급금을 합한 금액이 1인당 “1억원까지”(본 보험회사의 여타 보호 상품과 합산) 보호됩니다.</p>
-        <p>하나손해보험 준법감시인 확인필 202604-071 / 한화손해보험 확인필-제2026-자동차TM지원-기타(광고)02030C-전사 / 현대해상 준법감시인 심의필 제20261241호 / AXA손해보험 검-260414-마케팅팀-166 / DB손해보험 준법감시인 확인필_제2026-12467호 / KB손해보험 준법감시인 심의필 제2026-1021호 / 흥국화재보험 준법감시인 확인필T-260420-04-002</p>
+        <p>한화손해보험 확인필-제2026-자동차TM지원-기타(광고)02030C-전사 / 현대해상 준법감시인 심의필 제20261241호 / AXA손해보험 검-260414-마케팅팀-166 / DB손해보험 준법감시인 확인필_제2026-12467호 / KB손해보험 준법감시인 심의필 제2026-1021호 / 흥국화재보험 준법감시인 확인필T-260420-04-002</p>
       </div>
     </section>
   </article>
@@ -452,7 +506,7 @@ async function generateArticle() {
     <div class="footer-container">
       <div class="footer-top">
         <div class="footer-brand">다이렉트자동차보험파트너</div>
-        <div class="footer-insurers">제휴사: 한화손보 · 흥국화재 · 현대해상 · KB손보 · DB손보 · AXA손보 · 하나손보</div>
+        <div class="footer-insurers">제휴사: 한화손보 · 흥국화재 · 현대해상 · KB손보 · DB손보 · AXA손보</div>
       </div>
       <div class="footer-legal-notices">
         <p>본 칼럼은 금융소비자의 합리적인 자동차보험 선택과 권익 보호를 위해 객관적인 공시자료 및 약관을 바탕으로 작성되었습니다.</p>
