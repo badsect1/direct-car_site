@@ -1,5 +1,64 @@
 [
   {
+    "id": "precedent-ai-lane-change-fault-70-30",
+    "date": "2026-11-30",
+    "formattedDate": "2026년 11월 30일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-4oCc6rWQ7Ya17IKs6r",
+    "sourceLabel": "최신 교통 판례·심의 (스마트경제)",
+    "sourceTitle": "“교통사고 과실비율, 이제 챗지피티로 물어보세요”… 국민대 Legal Vision AI, 혁신 서비스 전격 공개 - 스마트경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1c0hZVUlCM0wzUTBHMFNYTWFJMmxzZ2hWMF9mb1dLaFhxa1N2UHNBSVpyc01yWlFLQ1ZlM1ZjdWx5YmxSSmN2X3J5dWowcGU1ODJYeWtnQXJFVkFQTjREYWcwT3lVSHJ1UXFESUlNUQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 선행 진로변경 차43-2 vs 후행 직진 차량 사고 과실비율",
+    "summary": "도로를 선행하여 진로를 변경하는 B차량과 동일 방향에서 후행하여 직진하는 A차량 간의 충돌 사고에 대한 기본 과실비율 및 수정요소 분석 리포트입니다.",
+    "keywords": "과실비율, 진로변경사고, 차43-2, 후행직진, 선행진로변경, 자동차사고, 법률인공지능",
+    "vehicleA": "후행 직진 차량",
+    "faultRatioA": 30,
+    "vehicleB": "선행 진로 변경 차량",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일 방향 진행 중 선행 진로변경 B차량(70%)과 후행 직진 A차량(30%) 충돌",
+    "coreSituation": "동일 방향으로 진행 중 선행하여 차로를 변경하는 B차량과 후행하여 직진하는 A차량이 충돌한 사고로, 차로 변경 시 충분한 거리 미확보 및 안전주의의무 위반이 주된 쟁점입니다.",
+    "insurerTip": "선행 진로변경 차량의 방향지시등 미작동 여부와 후행 직진 차량의 전방주시 의무 위반 및 회피 가능성을 블랙박스 영상으로 입증하는 것이 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실 적용 (선행 진로변경 B차량 vs 후행 직진 A차량)",
+        "faultRatio": "A 30 : B 70",
+        "insurerTip": "진로변경 차량은 충분한 거리 확보 및 방향지시등 작동 의무가 있으므로 기본 과실이 더 큽니다."
+      },
+      {
+        "situation": "B차량이 진로변경 신호를 불이행하거나 지연한 경우",
+        "faultRatio": "A 20 : B 80",
+        "insurerTip": "방향지시등을 켜지 않거나 진로변경 직전에 작동한 경우 B차량의 과실이 10% 가산됩니다."
+      },
+      {
+        "situation": "B차량이 진로변경 금지장소(실선 등)에서 변경한 경우",
+        "faultRatio": "A 10 : B 90",
+        "insurerTip": "실선 구간이나 터널 등 진로변경금지 장소에서의 위반은 중대한 가감요소로 작용합니다."
+      },
+      {
+        "situation": "A차량이 전방주시를 현저히 태만하거나 과속한 경우",
+        "faultRatio": "A 50 : B 50",
+        "insurerTip": "후행 직진 차량에게도 감속 및 제동 등 사고 방지 의무가 있으므로 주의해야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "진로변경 차량이 깜빡이를 켜지 않았는데 과실이 더 늘어나나요?",
+        "answer": "네, 방향지시등 불이행 또는 지연 조작의 경우 선행 진로변경 차량의 과실이 10% 추가되어 보통 20:80으로 조정됩니다."
+      },
+      {
+        "question": "실선 구간에서 갑자기 차로를 변경해 부딪혔다면 어떻게 되나요?",
+        "answer": "진로변경 금지장소(실선 등)에서의 위반은 중대한 과실 가감요소에 해당하여 선행 차량의 과실이 더욱 높아집니다."
+      },
+      {
+        "question": "챗지피티나 AI 서비스를 통해 과실비율을 미리 알아볼 수 있나요?",
+        "answer": "최근 국민대 Legal Vision AI 등 법률 AI 서비스가 등장하여 사고 상황을 대화형으로 입력하면 유사 판례와 예상 과실비율을 손쉽게 참고할 수 있습니다."
+      }
+    ],
+    "url": "/cases/precedent-ai-lane-change-fault-70-30/"
+  },
+  {
     "id": "pm-red-signal-violation-fault-ratio",
     "date": "2026-11-29",
     "formattedDate": "2026년 11월 29일",
