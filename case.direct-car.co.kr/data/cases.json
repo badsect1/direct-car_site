@@ -1,5 +1,59 @@
 [
   {
+    "id": "auto-insurance-fault-dispute-surge-2026",
+    "date": "2026-12-01",
+    "formattedDate": "2026년 12월 1일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-7J6Q64-Z7LCo67O07Z",
+    "sourceLabel": "화제 사고 사례 (라이센스뉴스)",
+    "sourceTitle": "자동차보험 과실비율 분쟁 5배 급증…“사고보다 책임 다툼 커졌다” - 라이센스뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ZTlmSTdHaXZBdnh6dXRnNEZRY3c1bnozOUtUa0otakhKMkNWclEyNFVuTXNweUpwLUZvN1RsM2JVUDJqZy05ZEZYTmdVTzVoazBXUVo1a29NX0NjRkpFMzkzNnpOS25XcTZF?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 자동차보험 과실비율 분쟁 급증 책임 다툼 해결 팁",
+    "summary": "최근 자동차보험 과실비율 분쟁이 5배 이상 급증하면서 사고 자체보다 책임 다툼이 커지고 있습니다. 정확한 과실비율 산정 기준과 대응 방안을 알아봅니다.",
+    "keywords": "자동차보험, 과실비율, 분쟁조정, 손해보험협회, 사고책임, 보험사대응",
+    "vehicleA": "과실 주장 운전자",
+    "faultRatioA": 50,
+    "vehicleB": "상대방 운전자",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "교차로 및 진로변경 등 사고 발생 시 쌍방 과실 책임 공방 상황",
+    "coreSituation": "사고 발생 후 쌍방 보험사 간 과실비율 합의가 지연되고 책임 소재를 다투는 분쟁이 급증하는 상황",
+    "insurerTip": "객관적인 블랙박스 영상과 현장 증거를 확보하여 과실비율 분쟁조정심의위원회(분심원)나 소송 전 명확한 입증 자료로 활용해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실 산정 및 쌍방 주장이 엇갈리는 상황",
+        "faultRatio": "50 : 50",
+        "insurerTip": "양측의 과실이 동등하게 인정되는 기본 기준으로 시작하나 추가 증거에 따라 변동됩니다."
+      },
+      {
+        "situation": "객관적 블랙박스 영상으로 상대방 과실 입증 시",
+        "faultRatio": "30 : 70",
+        "insurerTip": "상대방의 명백한 법규 위반이나 과실을 입증할 수 있는 영상을 즉시 제출하세요."
+      },
+      {
+        "situation": "일방의 현저한 과실(신호위반, 중앙선침범 등) 추가 확인 시",
+        "faultRatio": "10 : 90",
+        "insurerTip": "중과실 항목이 확인되면 즉시 가감 요소를 적용하여 과실비율을 유리하게 조정해야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "자동차보험 과실비율 분쟁이 왜 이렇게 늘었나요?",
+        "answer": "블랙박스와 스마트폰 등 영상 증거가 보편화되고 보험료 할증에 대한 운전자들의 민감도가 높아지면서 1%의 과실이라도 줄이려는 경향이 강해졌기 때문입니다."
+      },
+      {
+        "question": "보험사 간 과실비율 협상이 합의되지 않으면 어떻게 하나요?",
+        "answer": "손해보험협회 과실비율분쟁조정심의위원회(분심원)에 조정을 신청하거나, 법원을 통한 소송을 통해 최종 과실을 가릴 수 있습니다."
+      },
+      {
+        "question": "과실비율을 유리하게 받기 위해 가장 중요한 것은 무엇인가요?",
+        "answer": "사고 당시의 상황을 객관적으로 입증할 수 있는 고화질 블랙박스 영상과 현장 사진, 목격자 진술 등의 증거 확보가 가장 중요합니다."
+      }
+    ],
+    "url": "/cases/auto-insurance-fault-dispute-surge-2026/"
+  },
+  {
     "id": "precedent-ai-lane-change-fault-70-30",
     "date": "2026-11-30",
     "formattedDate": "2026년 11월 30일",
