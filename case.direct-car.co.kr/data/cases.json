@@ -1,5 +1,59 @@
 [
   {
+    "id": "traffic-accident-fault-ratio-importance-dispute",
+    "date": "2026-12-03",
+    "formattedDate": "2026년 12월 3일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-W-q4sOqzoF0g6rWQ7Y",
+    "sourceLabel": "최신 교통 판례·심의 (DFT 대한금융신문)",
+    "sourceTitle": "[기고] 교통사고, 왜 ‘과실비율’이 중요한가 - DFT 대한금융신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zODNvc0VOdmI1M1RzbHROazFxYmJKUkZpeDIzZ2xBaUtYdUF2cDhKaHNVa1dXdVRrQmp1ZnB4SnVJeHFJUC1YTjRKTnhDOF9qcGJhZEF0ZVpIOWNkZUI1OEZ6Mnk5YlAtMkg4edIBcEFVX3lxTE14R0VuR3UwNnk2V0tOWEpRQUFXcWRYWWMyLUlxLV9YajNpMlBCbVJvNlh5VjdaMGlsLW1BX1JESGdFaDRyb25uSWpVYmJkaFVzVThWaWJDQS1ncG1sNnFKT19fTzU0TVMycXZYcFhHV1g?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 교통사고 과실비율 산정 기준과 보험사 분쟁 해결 팁",
+    "summary": "교통사고 발생 시 합의와 보험금 산정에 결정적인 영향을 미치는 '과실비율'의 중요성과 분쟁 해결 방안을 손해보험협회 인정기준을 바탕으로 해설합니다.",
+    "keywords": "자동차보험, 과실비율, 교통사고, 손해보험협회, 과실분쟁, 보험사기, 사고합의",
+    "vehicleA": "피해 차량 A",
+    "faultRatioA": 30,
+    "vehicleB": "가해 차량 B",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "A차량(피해) 직진 주행 중 B차량(가해)의 과실 및 사고 분쟁 상황",
+    "coreSituation": "교통사고 발생 시 양측의 과실비율 산정 결과에 따라 보험금 지급액과 향후 보험료 할증이 크게 달라지므로 정확한 객관적 입증이 필수적입니다.",
+    "insurerTip": "블랙박스 영상, 현장 찰칵, 목격자 진술 등 객관적인 증거를 사고 직후 확보하여 보험사에 제출하고, 일방적인 과실비율 안내에 동의하기 전 분쟁조정심의위원회(분심원)나 소송 가능성을 염두에 두어야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 진로변경 및 주행 중 충돌 사고의 일반적인 기준",
+        "faultRatio": "A차량 30% : B차량 70%",
+        "insurerTip": "양측의 기본 도로 상황과 통행 우선권을 확인하고 손해보험협회 과실비율 인정기준 가이드라인을 확인하세요."
+      },
+      {
+        "situation": "상대방의 명백한 신호위반 또는 방향지시등 미점등이 입증된 경우",
+        "faultRatio": "A차량 10% ~ 20% : B차량 90% ~ 80%",
+        "insurerTip": "블랙박스 영상으로 방향지시등 미작동이나 급차로변경(칼치기) 정황을 명확히 입증하여 상대방 과실을 높여야 합니다."
+      },
+      {
+        "situation": "피해 차량의 과속 또는 전방주시의무 불이행이 추가로 인정되는 경우",
+        "faultRatio": "A차량 50% : B차량 50%",
+        "insurerTip": "자차 역시 전방주시의무를 다하지 않았거나 제한속도를 초과한 경우 과실이 가중될 수 있으므로 주의해야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "교통사고 과실비율은 누가 최종 결정하나요?",
+        "answer": "초기에는 양측 보험사의 손해사정 담당자가 협의하여 결정하며, 합의가 불발될 경우 손해보험협회 과실비율분쟁심의위원회(분심원)나 법원 소송을 통해 최종 결정됩니다."
+      },
+      {
+        "question": "보험사의 과실비율 제안에 불복하고 싶으면 어떻게 해야 하나요?",
+        "answer": "보험사의 안내에 곧바로 서명하거나 합의하지 마시고, 추가 블랙박스 영상이나 객관적 증거를 제출하여 재심의를 요구하거나 소송을 제기할 수 있습니다."
+      },
+      {
+        "question": "블랙박스가 없으면 과실비율 산정에 불리한가요?",
+        "answer": "객관적 영상 증거가 없으면 상대방의 주장에 휘둘려 불리한 과실비율을 적용받기 쉽습니다. 주변 CCTV, 목격자 진술, 현장 스키드마크 등을 적극적으로 확보해야 합니다."
+      }
+    ],
+    "url": "/cases/traffic-accident-fault-ratio-importance-dispute/"
+  },
+  {
     "id": "auto-insurance-fault-dispute-surge-2026",
     "date": "2026-12-01",
     "formattedDate": "2026년 12월 1일",
