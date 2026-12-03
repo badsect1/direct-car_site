@@ -1,5 +1,59 @@
 [
   {
+    "id": "kail-chatgpt-plugin-fault-ratio-service",
+    "date": "2026-12-04",
+    "formattedDate": "2026년 12월 4일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6rWt66-864yAIOKAmE",
+    "sourceLabel": "최신 교통 판례·심의 (뉴스프리존)",
+    "sourceTitle": "국민대 ‘KAIL 교통사고 과실비율’ 서비스, 챗지피티 플러그인으로 제공 - 뉴스프리존",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94TW9hS2ljVnlQbHJhRUp2NEdvRFgwY3lxU1VnU25Fb3NXbHhkOFB3VGVjVW5naTBoaVZ2U1dFaVgxTTBZbkE5d05IcmpvbHl5Q3RlWmJjN00wWXpCdWQ3eFhoMVRySTVnUUpKUDJ2XzFBRknSAXdBVV95cUxNdkhRUmJlZVNFRXFERDlhSzJCdDRSclIwd3lVRlYyUEVHQ1VGOU1ZblRuYlg4a25ycmM4ekM0cnFlYXdycFVmM2VTTGFWSWROck9aZENWaW14NzVGajFSNV9ka0o2UUMtRzRyczlPUHI1eWc4cml3MA?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 국민대 KAIL AI 과실비율 산정 서비스와 다이렉트 자동차보험 활용법",
+    "summary": "국민대학교의 KAIL 교통사고 과실비율 서비스가 챗지피티 플러그인으로 제공되면서, 운전자들이 AI 기반의 객관적인 과실비율 예측과 분쟁 해결 정보를 손쉽게 확인할 수 있게 되었습니다.",
+    "keywords": "과실비율, KAIL, 챗지피티플러그인, 자동차보험, 손해보험협회, 과실비율분쟁",
+    "vehicleA": "AI시스템 (KAIL)",
+    "faultRatioA": 50,
+    "vehicleB": "운전자/보험사",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "AI 기반 과실비율 예측 서비스와 전통적 손해보험협회 기준의 교차 분석",
+    "coreSituation": "교통사고 발생 시 운전자와 보험사 간의 주관적 과실 다툼을 객관적인 인공지능(KAIL) 서비스와 플러그인을 통해 합리적으로 예측하고 해결하는 쟁점입니다.",
+    "insurerTip": "AI 과실비율 예측 결과는 객관적 참고 자료로 활용하되, 현장 블랙박스 영상과 구체적인 수정요소를 보험사 담당자에게 적극 어필해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 사고 상황 및 분쟁 발생 시",
+        "faultRatio": "과실비율 50:50 (기준점)",
+        "insurerTip": "사고 직후 객관적 과실 산정을 위해 KAIL 및 손해보험협회 인정기준을 함께 검토합니다."
+      },
+      {
+        "situation": "블랙박스 및 객관적 증거 확보 시",
+        "faultRatio": "유리한 측 ±10%~20% 조정",
+        "insurerTip": "상대방의 과실을 입증할 수 있는 명확한 영상 자료를 보험사에 즉시 제출하세요."
+      },
+      {
+        "situation": "수정요소(신호위반, 속도위반 등) 반영 시",
+        "faultRatio": "중과실 항목별 ±20% 이상 가감",
+        "insurerTip": "상대방의 중대한 과실이나 법규 위반 사항을 정확히 지적하여 과실비율을 낮춥니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "국민대 KAIL 과실비율 서비스는 어디서 이용할 수 있나요?",
+        "answer": "국민대학교가 개발한 KAIL 교통사고 과실비율 서비스는 챗지피티 플러그인 형태로 제공되어, 관련 AI 플랫폼을 통해 편리하게 사고 상황별 과실 비율을 참고할 수 있습니다."
+      },
+      {
+        "question": "AI가 산정한 과실비율이 보험사 분쟁조정에서 법적 효력이 있나요?",
+        "answer": "AI 예측 서비스는 객관적인 참고 자료 및 기준점을 제공하는 역할을 합니다. 최종 과실비율은 손해보험협회 기준과 개별 사고의 구체적 증거(블랙박스 등)를 바탕으로 보험사와 조정 과정을 거쳐 확정됩니다."
+      },
+      {
+        "question": "보험사 과실비율 결과에 불복할 경우 어떻게 해야 하나요?",
+        "answer": "보험사의 과실비율 산정에 동의하기 어렵다면 손해보험협회 분쟁조정심의위원회(분심원)에 조정을 신청하거나 소송을 통해 법원의 판단을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/kail-chatgpt-plugin-fault-ratio-service/"
+  },
+  {
     "id": "traffic-accident-fault-ratio-importance-dispute",
     "date": "2026-12-03",
     "formattedDate": "2026년 12월 3일",
