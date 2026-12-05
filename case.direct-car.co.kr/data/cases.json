@@ -1,5 +1,59 @@
 [
   {
+    "id": "sudden-lane-change-accident-fault-ratio",
+    "date": "2026-12-05",
+    "formattedDate": "2026년 12월 5일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-4oCc7J206rG4IOyWtO",
+    "sourceLabel": "화제 사고 사례 (일요시사)",
+    "sourceTitle": "“이걸 어떻게 피하나요?” 급선회 사고 과실 비율 공방 - 일요시사",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qS1JpM0VMbnR5VUtkY2NacktqRDE2YUZzZ0FJQnRXcHdKNTY1V2RCcnJCb0tlWk12UEI1OGkycjlybEVhZmZDSVUyaHlKR1B0NFhrRHhUdnExZ0YxSERCS2dHVno?oc=5",
+    "title": "[오늘의 과실비율 쟁점] “이걸 어떻게 피하나요?” 급선회 사고 과실 비율 공방",
+    "summary": "갑작스러운 급선회 및 진로변경 차량과 직진 차량 간의 사고 발생 시 억울한 피항 불가 상황에서의 과실비율 산정 기준과 보험사 분쟁 해결 팁을 알아봅니다.",
+    "keywords": "급선회 사고, 진로변경 사고, 과실비율, 다이렉트자동차보험, 손해보험협회, 분심위",
+    "vehicleA": "직진 차량",
+    "faultRatioA": 30,
+    "vehicleB": "급선회(진로변경) 차량",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "A차량(직진) vs B차량(급선회 진로변경)",
+    "coreSituation": "도로 주행 중 전방 차량이 충분한 안전거리나 방향지시등 없이 급격하게 진로를 변경(급선회)하여 직진하던 차량과 충돌한 사고 상황입니다.",
+    "insurerTip": "상대방의 갑작스러운 급선회로 인해 물리적으로 회피가 불가능했음을 입증하는 것이 핵심입니다. 블랙박스 영상 속 상대방의 방향지시등 미점등 및 급조작 정황을 적극적으로 확보하세요.",
+    "tableRows": [
+      {
+        "situation": "기본 진로변경 vs 직진 차량 사고 표준 과실",
+        "faultRatio": "A차량 30% : B차량 70%",
+        "insurerTip": "기본적으로 진로변경 차량의 과실이 더 높으나, 직진 차량의 과속 여부에 따라 기본 비율이 달라질 수 있습니다."
+      },
+      {
+        "situation": "상대방이 방향지시등을 전혀 켜지 않고 급선회한 경우",
+        "faultRatio": "A차량 20% : B차량 80%",
+        "insurerTip": "방향지시등 미점등은 중대한 과실 요소입니다. 블박 영상의 전방 시야 확보 및 점등 여부를 정밀 분석 요청하세요."
+      },
+      {
+        "situation": "실선 구간에서 무리하게 끼어들며 급선회한 경우",
+        "faultRatio": "A차량 10% : B차량 90%",
+        "insurerTip": "차선 변경 금지 구역(실선)에서의 사고는 상대방의 법규 위반 책임이 매우 크므로 무과실 주장 또는 최소 과실 주장이 유리합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "급선회 사고에서 무과실(0:100)을 받을 수도 있나요?",
+        "answer": "상대방이 실선 구간에서 방향지시등 없이 완전히 불법으로 급습하여 직진 차량이 제동하거나 피할 시간이 전혀 없었다는 점이 블랙박스로 명백히 입증되는 경우 제한적으로 무과실 주장이 가능할 수 있습니다."
+      },
+      {
+        "question": "상대 보험사가 직진 차량의 과속을 주장하면 어떻게 해야 하나요?",
+        "answer": "상대방이 과실을 줄이기 위해 직진 차량의 과속을 주장하는 경우가 많습니다. 이 경우 블랙박스 속 주행 속도, 주변 차량 흐름 등을 분석하여 규정 속도를 준수했음을 입증해야 합니다."
+      },
+      {
+        "question": "보험사 간 과실비율 합의가 안 되면 어떻게 대응하나요?",
+        "answer": "양측 보험사의 과실 비율 협의가 결렬될 경우, 손해보험협회 자동차보험구제분쟁조정위원회(분심위)나 소송을 통해 정식으로 과실비율을 재판정받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/sudden-lane-change-accident-fault-ratio/"
+  },
+  {
     "id": "kail-chatgpt-plugin-fault-ratio-service",
     "date": "2026-12-04",
     "formattedDate": "2026년 12월 4일",
