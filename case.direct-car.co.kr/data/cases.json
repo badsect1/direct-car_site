@@ -1,5 +1,59 @@
 [
   {
+    "id": "kminu-chatgpt-fault-ratio-service",
+    "date": "2026-12-06",
+    "formattedDate": "2026년 12월 6일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6rWt66-864yALCDssZ",
+    "sourceLabel": "최신 교통 판례·심의 (뉴시스)",
+    "sourceTitle": "국민대, 챗GPT로 교통사고 과실비율 확인하는 서비스 공개 - 뉴시스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLWtKaGJoaHM4V3ZlSG5Gd1QybzluXzI4Q1FrelBxbVFBY3Y4QVBkWXRjUXRvY2Zya2NMUms3SElhUVZSMzhkWnp0eENQaFBzSVBGSzExUjhNZnRqN3AzRdIBeEFVX3lxTFBndXphTzdNbGk3TkRQbEdHYWl5VDk2UjFkeTM5NmpsZHFHUWFxRGk5c2NJYVZHRU9lTzdmSHVGZXpWRk1KckE2RTB2T1U5Y2d4Qnp5SHpyamJUZ0FNSlRNNlUzRzd3RzNZVDZxSlFfM1JaSG90OXZjbA?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 국민대 챗GPT 기반 AI 과실비율 산정 서비스 등장과 활용법",
+    "summary": "국민대학교가 챗GPT를 활용해 교통사고 과실비율을 간편하게 확인할 수 있는 AI 서비스를 공개했습니다. 다이렉트 자동차보험 가입자가 사고 발생 시 객관적인 과실비율 예측과 분쟁 예방을 위해 해당 서비스를 어떻게 활용할 수 있는지 살펴봅니다.",
+    "keywords": "국민대 챗GPT, 과실비율 산정, AI 교통사고 과실, 다이렉트자동차보험, 손해보험협회 과실비율",
+    "vehicleA": "AI산정서비스",
+    "faultRatioA": 50,
+    "vehicleB": "운전자",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "교통사고 발생 시 챗GPT 기반 AI 서비스와 기존 과실비율 인정기준 비교 산정",
+    "coreSituation": "교통사고 발생 시 복잡한 과실비율 산정을 챗GPT 등 인공지능 기술을 통해 객관적이고 신속하게 확인하고자 하는 운전자들의 수요가 증가하고 있습니다.",
+    "insurerTip": "AI 기반 과실비율 예측 서비스는 참고용 자료로 유용하지만, 최종 과실비율은 손해보험협회 과실비율심의위원회(분심원) 및 법원의 확정 판결 기준을 따르므로 객관적인 블랙박스 증거 확보가 필수적입니다.",
+    "tableRows": [
+      {
+        "situation": "AI 과실비율 예측 서비스 초기 상담 및 유형 분류",
+        "faultRatio": "기본 50:50",
+        "insurerTip": "사고 직후 객관적인 정황을 챗GPT 등 AI 툴에 입력하여 대략적인 유형을 파악하고 참고 자료로 활용합니다."
+      },
+      {
+        "situation": "명확한 객관적 증거(블랙박스, 현장 사진) 확보 및 제시",
+        "faultRatio": "과실 ±10%~20% 가감",
+        "insurerTip": "AI 분석의 정확도를 높이기 위해 상대방의 과실을 입증할 수 있는 명확한 동영상을 확보하여 보험사 담당자에게 제출하세요."
+      },
+      {
+        "situation": "보험사 간 과실 분쟁 심의(분심원) 및 소송 제기 단계",
+        "faultRatio": "최종 판정",
+        "insurerTip": "AI의 답변은 법적 구속력이 없으므로, 보험사 간 과실 비율 협상 시 참고용 지표로만 활용하고 전문 손해사정사의 도움을 받으세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "국민대가 공개한 챗GPT 과실비율 서비스는 무엇인가요?",
+        "answer": "운전자가 교통사고 정황을 입력하면 챗GPT가 관련 법규와 기존 기준을 바탕으로 과실비율을 쉽고 빠르게 예측해 주는 AI 기반의 대국민 서비스입니다."
+      },
+      {
+        "question": "AI가 산정한 과실비율이 보험사와의 실제 합의에서 법적 효력이 있나요?",
+        "answer": "아니오, AI 서비스의 결과는 참고용 예측 자료일 뿐 법적 구속력은 없습니다. 최종 과실비율은 보험사 간 협의, 분심원 조정, 법원 판결을 통해 결정됩니다."
+      },
+      {
+        "question": "다이렉트 자동차보험 가입자가 사고 났을 때 이 서비스를 어떻게 활용하나요?",
+        "answer": "사고 직후 객관적인 과실 비율의 기준을 스스로 점검하고, 보험사 보상 담당자와의 통화나 과실 협상 과정에서 논리적인 근거 자료를 준비하는 용도로 유용하게 쓸 수 있습니다."
+      }
+    ],
+    "url": "/cases/kminu-chatgpt-fault-ratio-service/"
+  },
+  {
     "id": "sudden-lane-change-accident-fault-ratio",
     "date": "2026-12-05",
     "formattedDate": "2026년 12월 5일",

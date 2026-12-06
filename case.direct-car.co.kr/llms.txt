@@ -3,6 +3,7 @@
 > https://case.direct-car.co.kr/ — 매일 발행되는 자동차사고 과실비율 쟁점 리포트 (분심위 결정례 · 최신 교통 판례 · 화제 사고 유형)
 
 ## 최근 리포트
+- [[오늘의 과실비율 쟁점] 국민대 챗GPT 기반 AI 과실비율 산정 서비스 등장과 활용법](https://case.direct-car.co.kr/cases/kminu-chatgpt-fault-ratio-service/): 국민대학교가 챗GPT를 활용해 교통사고 과실비율을 간편하게 확인할 수 있는 AI 서비스를 공개했습니다. 다이렉트 자동차보험 가입자가 사고 발생 시 객관적인 과실비율 예측과 분쟁 예방을 위해 해당 서비스를 어떻게 활용할 수 있는지 살펴봅니다.
 - [[오늘의 과실비율 쟁점] “이걸 어떻게 피하나요?” 급선회 사고 과실 비율 공방](https://case.direct-car.co.kr/cases/sudden-lane-change-accident-fault-ratio/): 갑작스러운 급선회 및 진로변경 차량과 직진 차량 간의 사고 발생 시 억울한 피항 불가 상황에서의 과실비율 산정 기준과 보험사 분쟁 해결 팁을 알아봅니다.
 - [[오늘의 과실비율 쟁점] 국민대 KAIL AI 과실비율 산정 서비스와 다이렉트 자동차보험 활용법](https://case.direct-car.co.kr/cases/kail-chatgpt-plugin-fault-ratio-service/): 국민대학교의 KAIL 교통사고 과실비율 서비스가 챗지피티 플러그인으로 제공되면서, 운전자들이 AI 기반의 객관적인 과실비율 예측과 분쟁 해결 정보를 손쉽게 확인할 수 있게 되었습니다.
 - [[오늘의 과실비율 쟁점] 교통사고 과실비율 산정 기준과 보험사 분쟁 해결 팁](https://case.direct-car.co.kr/cases/traffic-accident-fault-ratio-importance-dispute/): 교통사고 발생 시 합의와 보험금 산정에 결정적인 영향을 미치는 '과실비율'의 중요성과 분쟁 해결 방안을 손해보험협회 인정기준을 바탕으로 해설합니다.
