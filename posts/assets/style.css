@@ -918,6 +918,22 @@ a {
   margin-bottom: 0 !important;
 }
 
+.deposit-protection-wrap {
+  margin: 10px 0 12px;
+}
+
+.deposit-protection-wrap:last-child {
+  margin-bottom: 0;
+}
+
+.deposit-protection-img {
+  width: 96px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
 /* 사이트 푸터 */
 .site-footer {
   background-color: #0f172a;
