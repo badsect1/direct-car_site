@@ -1,5 +1,59 @@
 [
   {
+    "id": "electric-wheel-and-motorcycle-fault-ratio",
+    "date": "2026-12-09",
+    "formattedDate": "2026년 12월 9일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-W-q4sOqwgOi7il0gJ-",
+    "sourceLabel": "화제 사고 사례 (아이뉴스24)",
+    "sourceTitle": "[기가車] '중앙선' 넘은 전동휠이 '역주행' 오토바이와 사고…과실비율, 누가 더 높을까? - 아이뉴스24",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40OExGbU82LVlUT2l4dUlnejdkMFlVRE1hMDlSMm1PUUo1NWpCTUVHSUN0Nndud0h2TndLcmExYTBPcjU1MG5oZUJ4RQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 중앙선 넘은 전동휠과 역주행 오토바이 사고",
+    "summary": "중앙선을 침범한 전동휠과 역주행하는 오토바이 간의 충돌 사고에서 각 당사자의 과실비율과 법적 책임 및 보험사 대응 방안을 분석합니다.",
+    "keywords": "전동휠 사고, 오토바이 역주행, 중앙선 침범, 과실비율, 다이렉트자동차보험, 손해보험협회",
+    "vehicleA": "전동휠(PM)",
+    "faultRatioA": 50,
+    "vehicleB": "역주행 오토바이",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "중앙선을 침범하여 진행하는 전동휠과 반대 방향에서 역주행하는 오토바이가 충돌한 사고",
+    "coreSituation": "중앙선 침범 전동휠과 역주행 오토바이의 정면 또는 측면 충돌 시 기본 과실 산정 및 쌍방 과실 책임 여부",
+    "insurerTip": "쌍방 과실의 비중이 높은 사고 유형이므로, 사고 당시의 속도, 블랙박스 및 CCTV 증거 확보가 과실 감경의 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "중앙선 침범 전동휠 vs 역주행 오토바이 기본 사고",
+        "faultRatio": "50 : 50",
+        "insurerTip": "양측 모두 중대한 법규 위반(중앙선 침범 및 역주행)이 경합하므로 기본적으로 동등한 과실에서 시작합니다."
+      },
+      {
+        "situation": "전동휠의 전조등 미점등 또는 야간 주행 시",
+        "faultRatio": "60 : 40",
+        "insurerTip": "시야 확보가 어려운 야간에 등화장치를 켜지 않았다면 전동휠 측의 과실이 추가로 가중될 수 있습니다."
+      },
+      {
+        "situation": "오토바이의 과속 및 안전거리 미확보 입증 시",
+        "faultRatio": "40 : 60",
+        "insurerTip": "역주행 차량의 과속 사실이 블랙박스나 속도 분석을 통해 입증되면 상대방의 책임 비율을 높일 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "중앙선 침범 전동휠과 역주행 오토바이 사고의 기본 과실은 어떻게 되나요?",
+        "answer": "양측 모두 중대한 법규 위반(중앙선 침범 및 역주행)에 해당하므로 일반적으로 50대 50의 기본 과실비율이 적용됩니다."
+      },
+      {
+        "question": "전동휠도 자동차보험이나 개인 배상책임으로 처리할 수 있나요?",
+        "answer": "전동휠 운전자는 일상생활배상책임보험(일배책)이나 가입된 보험 특약을 통해 민사상 손해배상 책임을 처리할 수 있는지 확인해야 합니다."
+      },
+      {
+        "question": "과실비율 분쟁이 좁혀지지 않으면 어떻게 해야 하나요?",
+        "answer": "양 보험사 간 협의가 불가능할 경우 손해보험협회 과실비율분쟁심의위원회(분심원)에 조정을 신청하거나 소송을 통해 최종 판단을 받아야 합니다."
+      }
+    ],
+    "url": "/cases/electric-wheel-and-motorcycle-fault-ratio/"
+  },
+  {
     "id": "kail-ai-fault-ratio-chatgpt-plugin",
     "date": "2026-12-08",
     "formattedDate": "2026년 12월 8일",
