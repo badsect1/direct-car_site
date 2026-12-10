@@ -1,5 +1,59 @@
 [
   {
+    "id": "kia-fault-ratio-standard-revision-2023",
+    "date": "2026-12-10",
+    "formattedDate": "2026년 12월 10일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7IaQ7ZW067O07ZeY7Z",
+    "sourceLabel": "최신 교통 판례·심의 (연합인포맥스)",
+    "sourceTitle": "손해보험협회, '차사고 과실비율 기준' 개정…소비자 편리성 제고 - 연합인포맥스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CS0xqVGhRZlNTWDd2dVRJc1FwQ2JSSHNCRnZHbUhNUWF4bG1vcUhGb1JUWV9UN0JndXJkNVVwQm1GU08zV2dPWWFiSXlnSW5nWk9CWWpCOVNaRDlKa1d6NEZMTU5yNWhRUUp1azRINVM?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 손해보험협회 자동차사고 과실비율 인정기준 개정",
+    "summary": "손해보험협회가 소비자의 편리성을 높이고 급변하는 교통 환경을 반영하여 자동차사고 과실비율 인정기준을 대폭 개정했습니다. 주요 개정 포인트와 다이렉트 자동차보험 실전 활용 팁을 알아봅니다.",
+    "keywords": "과실비율인정기준, 손해보험협회, 자동차사고, 과실비율개정, 다이렉트자동차보험, 손해사정",
+    "vehicleA": "차량A",
+    "faultRatioA": 50,
+    "vehicleB": "차량B",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "손해보험협회 자동차사고 과실비율 인정기준 개정안 적용 상황 도해",
+    "coreSituation": "손해보험협회는 교통 환경 변화에 따른 새로운 유형의 사고 증가와 소비자 권익 보호를 위해 자동차사고 과실비율 인정기준을 개정하여 분쟁을 최소화하고 객관성을 높이고자 했습니다.",
+    "insurerTip": "개정된 과실비율 인정기준은 최신 교통법규 및 판례 경향을 반영하므로, 사고 발생 시 최신 기준집과 수정요소를 반드시 확인하고 보험사 협의에 임해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "개정 전후 기본 과실비율 산정 기준",
+        "faultRatio": "50 : 50",
+        "insurerTip": "새롭게 추가된 비정형 사고 유형이나 세분화된 수정요소를 확인하여 내 과실을 방어하세요."
+      },
+      {
+        "situation": "최신 교통 법규 및 인프라 변화 반영 상황",
+        "faultRatio": "변동 가능",
+        "insurerTip": "회전교차로, 우회전 신호등 등 최근 도입된 교통체계 관련 개정 기준을 숙지해야 합니다."
+      },
+      {
+        "situation": "소비자 권익 제고 및 객관적 입증 자료 제출",
+        "faultRatio": "입증에 따른 조정",
+        "insurerTip": "블랙박스 및 CCTV 등 객관적 증거를 통해 개정 기준상 유리한 수정 요소를 적극 주장하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "이번 과실비율 인정기준 개정의 가장 큰 특징은 무엇인가요?",
+        "answer": "소비자의 편리성 제고와 함께 최근 증가하는 새로운 유형의 교통사고에 대응하여 과실비율 기준을 구체화하고 객관성을 높인 것이 핵심입니다."
+      },
+      {
+        "question": "내 사고가 개정 전 기준인지 후 기준인지 어떻게 알 수 있나요?",
+        "answer": "사고 발생일이 개정 기준 시행일 이후라면 개정된 기준과 수정요소가 적용되므로, 보험사 담당자에게 정확한 적용 지침을 문의하시는 것이 좋습니다."
+      },
+      {
+        "question": "보험사 간 과실비율 협의가 안 될 때는 어떻게 해야 하나요?",
+        "answer": "손해보험협회 과실비율분쟁심의위원회(분심원)에 조정을 신청하거나 소송을 통해 객관적인 판결을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/kia-fault-ratio-standard-revision-2023/"
+  },
+  {
     "id": "electric-wheel-and-motorcycle-fault-ratio",
     "date": "2026-12-09",
     "formattedDate": "2026년 12월 9일",
