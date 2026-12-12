@@ -1,5 +1,59 @@
 [
   {
+    "id": "parking-lot-collision-fault-ratio-dispute",
+    "date": "2026-12-12",
+    "formattedDate": "2026년 12월 12일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-IuuztOyLnOqzoCDtjJ",
+    "sourceLabel": "화제 사고 사례 (브런치)",
+    "sourceTitle": "\"보시고 판단 부탁드립니다\" 주차장 사고 과실 비율 - 브런치",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wYkhUTHFnOUx1aHVOV1ZfQ1ZKZU5URVVJTkZITlA1M01abmFBSVlmTm9JVmt3ekV2QUFQUEc2bzRldXdUUlZtMjNtaG4?oc=5",
+    "title": "[오늘의 과실비율 쟁점] “보시고 판단 부탁드립니다” 주차장 내 사고 과실비율 공방",
+    "summary": "주차장 내 통행로와 주차 구역 출차 차량 간의 사고에서 발생하는 과실비율 분쟁 쟁점과 손해보험협회 기준을 분석합니다.",
+    "keywords": "주차장사고, 과실비율, 주차장통행로, 보험사분쟁, 다이렉트자동차보험",
+    "vehicleA": "주차구역 출차 차량",
+    "faultRatioA": 60,
+    "vehicleB": "통행로 직진 차량",
+    "faultRatioB": 40,
+    "diagramType": "parking_lot",
+    "diagramCaption": "주차 구역에서 출차하는 A차량과 통행로를 진행하는 B차량의 충돌 사고",
+    "coreSituation": "주차장 내 주차 구역에서 후진 또는 전진으로 출차하는 차량과 통행로를 따라 서행 중이던 직진 차량이 충돌한 사고로, 시야 확보의 어려움과 주의 의무 위반 여부가 쟁점입니다.",
+    "insurerTip": "주차장은 도로교통법상 도로 외 구역에 해당하여 일반 도로보다 통행 우선순위 판단이 까다롭습니다. 블랙박스와 주변 CCTV를 통해 출차 시 비상등 점등 여부와 양 차량의 속도를 입증해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "주차 구역 출차 차량(A) 대 통행로 직진 차량(B) 기본 사고",
+        "faultRatio": "A 60% : B 40%",
+        "insurerTip": "통행로를 주행하는 차량에게도 전방 주시 의무가 있으나, 주차 구역에서 나오는 차량이 우선하여 안전을 확인해야 하므로 기본적으로 출차 차량의 과실이 더 높게 책정됩니다."
+      },
+      {
+        "situation": "출차 차량이 충분히 진입한 상태에서 직진 차량이 과속으로 충돌한 경우",
+        "faultRatio": "A 40% : B 60%",
+        "insurerTip": "직진 차량의 현저한 과속이나 전방 주시 태만이 객관적으로 입증될 경우 직진 차량의 과실 비율이 상향될 수 있습니다."
+      },
+      {
+        "situation": "출차 차량이 주변을 살피지 않고 급하게 후진 또는 전진 출차한 경우",
+        "faultRatio": "A 80% : B 20%",
+        "insurerTip": "출차 차량이 주의 의무를 현저히 위반하고 서행하지 않은 채 갑자기 튀어나온 경우 가산 요소가 적용됩니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "주차장 사고도 경찰에 신고해야 하나요?",
+        "answer": "사고 규모가 크거나 인명피해가 발생한 경우, 혹은 과실비율에 대해 상대방과 다툼이 심한 경우 경찰에 신고하여 사고 접수를 하는 것이 유리합니다."
+      },
+      {
+        "question": "주차장에서 후진 출차하다 직진 차량과 부딪혔는데 제 과실이 더 큰가요?",
+        "answer": "일반적으로 후진 출차 차량이 안전을 확인하고 출차해야 할 의무가 크기 때문에 기본 과실비율이 더 높게 책정되는 경우가 많습니다."
+      },
+      {
+        "question": "상대방이 보험사 과실비율을 인정하지 않으면 어떻게 해야 하나요?",
+        "answer": "보험사 간 과실협의가 불발될 경우 손해보험협회 과실비율분쟁심의위원회(분심원)에 조정을 신청하거나 소송을 통해 해결할 수 있습니다."
+      }
+    ],
+    "url": "/cases/parking-lot-collision-fault-ratio-dispute/"
+  },
+  {
     "id": "unprotected-left-turn-fault-100-0",
     "date": "2026-12-11",
     "formattedDate": "2026년 12월 11일",
