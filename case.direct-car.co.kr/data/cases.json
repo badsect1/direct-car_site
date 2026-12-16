@@ -1,5 +1,59 @@
 [
   {
+    "id": "kookmin-univ-ai-fault-ratio-service",
+    "date": "2026-12-16",
+    "formattedDate": "2026년 12월 16일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6rWt66-864yAIOuyle",
+    "sourceLabel": "최신 교통 판례·심의 (베리타스알파)",
+    "sourceTitle": "국민대 법과대학 Legal Vision AI 실험실 '교통사고 과실비율 분석 서비스' 제공 - 베리타스알파",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZnZEeGJIYllIYlo1bkEzb25TRVpqZTJvMnBnNnNUb3hyell3QVNvUWVxRTFiT3BjS3piMXZ2VW5DalpWbVZVQWV1SHpHdFdLTEJFQ29LMzNZRmVuWWp3TDZQbnY4VURBVFhMVg?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 국민대 Legal Vision AI 교통사고 과실비율 분석 서비스",
+    "summary": "국민대 법과대학 Legal Vision AI 실험실에서 선보인 교통사고 과실비율 분석 서비스의 특징과 다이렉트 자동차보험 활용법을 살펴봅니다.",
+    "keywords": "국민대, 과실비율, AI 분석, 교통사고, 다이렉트자동차보험, 손해보험협회",
+    "vehicleA": "AI 분석 차량",
+    "faultRatioA": 50,
+    "vehicleB": "상대방 차량",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "교통사고 발생 시 AI를 통한 객관적 과실비율 산정 및 비교",
+    "coreSituation": "교통사고 발생 시 객관적인 과실비율 산정을 위해 국민대 Legal Vision AI 실험실의 과실비율 분석 서비스를 활용하여 분쟁을 줄이고 합리적인 결과를 도출하는 상황",
+    "insurerTip": "AI 분석 결과와 손해보험협회 과실비율 인정기준을 대조하여 상대 보험사의 무리한 과실 주장(쌍방 과실 과대 산정 등)에 적극 대응해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 사고 발생 및 AI 서비스 적용",
+        "faultRatio": "기본과실 50:50 산정 기준 적용",
+        "insurerTip": "객관적인 사고 정황 데이터를 확보하고 AI 분석 리포트를 참고 자료로 활용합니다."
+      },
+      {
+        "situation": "객관적 증거(블랙박스, 현장 영상) 확보",
+        "faultRatio": "과실비율 ±10%~20% 가감 조정",
+        "insurerTip": "명확한 영상 증거를 제시하여 상대방의 과실 책임을 입증하고 불리한 과실을 방어합니다."
+      },
+      {
+        "situation": "법률 및 판례 기준 추가 검토",
+        "faultRatio": "사안별 최종 과실 비율 확정",
+        "insurerTip": "보험사 분쟁조정심의위원회(분심원)나 소송 전 AI 및 판례 데이터를 기반으로 합의를 유도합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "국민대 AI 과실비율 분석 서비스는 어떻게 이용하나요?",
+        "answer": "국민대 법과대학 Legal Vision AI 실험실에서 제공하는 관련 플랫폼이나 안내를 통해 사고 영상 및 정황 데이터를 기반으로 과실 비율을 분석받을 수 있습니다."
+      },
+      {
+        "question": "AI가 산정한 과실비율이 보험사 간 협상에서 법적 구속력을 가지나요?",
+        "answer": "법적 구속력은 없으나, 객관적인 참고 자료 및 전문가적 분석 리포트로 활용되어 보험사와의 합의 과정에서 유리한 근거로 작용할 수 있습니다."
+      },
+      {
+        "question": "다이렉트 자동차보험 가입자도 과실 분쟁 시 이 서비스를 활용할 수 있나요?",
+        "answer": "네, 사고 발생 시 객관적인 과실 비율을 가늠하고 보험사 보상 담당자와의 협상력을 높이기 위한 참고 자료로 누구나 활용할 수 있습니다."
+      }
+    ],
+    "url": "/cases/kookmin-univ-ai-fault-ratio-service/"
+  },
+  {
     "id": "2-lane-roundabout-accident-fault-ratio",
     "date": "2026-12-13",
     "formattedDate": "2026년 12월 13일",
