@@ -1,5 +1,59 @@
 [
   {
+    "id": "traffic-accident-fault-ratio-standardization-ebn",
+    "date": "2026-12-17",
+    "formattedDate": "2026년 12월 17일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-W-i7iuyCrOqzoCDqs7",
+    "sourceLabel": "화제 사고 사례 (EBN뉴스센터)",
+    "sourceTitle": "[車사고 과실비율 논란-해법은③] 사고 원인 규명 등 적용 기준 \"단순·명확화\" - EBN뉴스센터",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfM3JZUHFGZmFUcEZsUWl2dzlYSEwwVUp2dFZocThfaThpZmNReEZqcmgzV3o1dHQ0WXhDNjhJQnViRzBpY3NyYmYyUWFxY0dDb0tVT1BPNll4eEJlUUhuNWdnSDRJWjA?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 자동차 사고 과실비율 산정 기준 단순 및 명확화",
+    "summary": "자동차 사고 발생 시 과실비율 산정의 투명성과 신속성을 높이기 위해 사고 원인 규명 및 적용 기준을 단순·명확화하는 제도적 개선 방안을 분석합니다.",
+    "keywords": "자동차사고, 과실비율, 사고원인규명, 보험사분쟁, 손해보험협회, 과실비율인정기준",
+    "vehicleA": "직진 및 우선통행 차량",
+    "faultRatioA": 30,
+    "vehicleB": "회전 및 진로변경 차량",
+    "faultRatioB": 70,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "교차로 및 진로변경 과정에서 사고 원인 명확화를 다투는 상황",
+    "coreSituation": "자동차 사고 발생 시 쌍방 과실 다툼이 빈번한 상황에서 과실비율 산정 기준을 단순하고 명확하게 적용하여 보험금 분쟁을 줄이고 객관성을 확보하는 방안이 대두되고 있습니다.",
+    "insurerTip": "사고 초기 객관적인 블랙박스 영상과 현장 증거를 확보하여 명확한 원인 규명을 유도하는 것이 과실비율 산정에 유리합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실 적용 기준 (통상적인 교차로/진로변경 사고)",
+        "faultRatio": "30 : 70",
+        "insurerTip": "기본 기준 적용 시 쌍방의 주의의무 위반 정도를 객관적 자료로 입증해야 합니다."
+      },
+      {
+        "situation": "가해 차량의 중과실 및 법규 위반 명백한 경우",
+        "faultRatio": "10 : 90",
+        "insurerTip": "신호위반, 중앙선 침범 등의 명백한 증거를 확보하여 상대방의 과실을 가중 적용하도록 요구합니다."
+      },
+      {
+        "situation": "블랙박스 등을 통한 사고 원인 규명이 확실한 경우",
+        "faultRatio": "0 : 100",
+        "insurerTip": "피해 차량이 피할 수 없는 사고였음을 입증하여 온전한 배상을 받을 수 있도록 주장합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "자동차 사고 과실비율 기준이 단순화되면 어떤 점이 좋아지나요?",
+        "answer": "과실비율 산정의 투명성이 높아져 보험사 간 불필요한 분쟁과 소송을 줄이고, 처리 기간을 단축할 수 있습니다."
+      },
+      {
+        "question": "보험사의 과실비율 통보에 이견이 있을 때는 어떻게 해야 하나요?",
+        "answer": "객관적인 블랙박스 영상과 목격자 진술 등 증거를 보강하여 재심사를 요구하거나, 분쟁조정심의회(분심원) 또는 소송을 통해 해결할 수 있습니다."
+      },
+      {
+        "question": "사고 원인 규명이 불분명할 경우 과실비율은 어떻게 산정되나요?",
+        "answer": "양측의 동등한 주의의무 위반으로 보아 통상적인 기본 과실비율(예: 50:50 또는 유사 기준)을 적용받게 되므로 입증 자료 확보가 매우 중요합니다."
+      }
+    ],
+    "url": "/cases/traffic-accident-fault-ratio-standardization-ebn/"
+  },
+  {
     "id": "kookmin-univ-ai-fault-ratio-service",
     "date": "2026-12-16",
     "formattedDate": "2026년 12월 16일",
