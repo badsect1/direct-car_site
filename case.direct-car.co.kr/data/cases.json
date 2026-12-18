@@ -1,5 +1,59 @@
 [
   {
+    "id": "stealth-pedestrian-blackbox-fault-ratio",
+    "date": "2026-12-18",
+    "formattedDate": "2026년 12월 18일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7Iqk7YWU7Iqk67O07Z",
+    "sourceLabel": "최신 교통 판례·심의 (대한데일리)",
+    "sourceTitle": "스텔스보행자 사고, 블랙박스가 과실비율 가른다 - 대한데일리",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ2o5UXVicTV2SlZsT3pYTVhNSmtFRU1pYjNDRHRSdFo1SmNSSzVwV3lWTXQ4N3RMZ3g3emp5YXA2VC1oM2lsWjB2aWs5OXVJRll3S0VTOHRqWWppcVljQWsxbURYY3o5RnpJ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 스텔스보행자 사고, 블랙박스가 과실비율 가른다",
+    "summary": "야간 무단횡단자 등 이른바 '스텔스보행자' 사고 시 운전자의 회피 가능 여부에 따라 과실비율이 크게 달라집니다. 블랙박스 영상이 핵심 입증 수단으로 작용하는 이유를 짚어봅니다.",
+    "keywords": "스텔스보행자, 보행자사고, 블랙박스, 과실비율, 자동차보험, 무단횡단",
+    "vehicleA": "운전자(차량)",
+    "faultRatioA": 40,
+    "vehicleB": "스텔스보행자",
+    "faultRatioB": 60,
+    "diagramType": "crosswalk",
+    "diagramCaption": "야간 비신호등 도로 또는 무단횡단 중인 스텔스보행자와 주행 차량 간의 사고",
+    "coreSituation": "야간에 어두운 옷을 입고 무단횡단을 하거나 전방 주시가 어려운 환경에서 갑자기 나타난 보행자를 충격한 사고로, 운전자의 전방 주시 의무 위반과 보행자의 중대한 과실(무단횡단 및 시인성 불량)이 경합하는 상황입니다.",
+    "insurerTip": "블랙박스 영상 내 차량의 속도, 전조등 점등 상태, 보행자의 돌발 출현 시점을 정밀 분석하여 운전자가 불가피하게 사고를 피할 수 없었음을 입증하는 것이 과실 감경의 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "기본 적용 상황 (야간 무단횡단 보행자 사고)",
+        "faultRatio": "운전자 40% : 보행자 60%",
+        "insurerTip": "기본적으로 보행자의 무단횡단 책임이 크나, 도로 환경에 따라 기본 비율은 변동될 수 있습니다."
+      },
+      {
+        "situation": "보행자의 전형적 스텔스 상태 (어두운 복장, 무단횡단)",
+        "faultRatio": "운전자 20~30% : 보행자 70~80%",
+        "insurerTip": "운전자가 시인하기 극히 어려운 어두운 의복을 착용하고 갑자기 뛰어든 경우, 운전자의 과실이 대폭 감경됩니다."
+      },
+      {
+        "situation": "운전자의 과속, 전방주시의무 태만 및 핸드폰 사용 등이 인정될 때",
+        "faultRatio": "운전자 60~80% : 보행자 20~40%",
+        "insurerTip": "블랙박스나 CCTV를 통해 운전자가 제한속도를 초과했거나 전방을 주시하지 않은 정황이 드러나면 운전자 책임이 가중됩니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "스텔스보행자 사고 시 운전자는 무과실을 인정받을 수 있나요?",
+        "answer": "운전자가 제한속도를 준수했고 전방 주시 의무를 다했음에도 보행자가 갑자기 튀어나와 물리적으로 피할 수 없었다는 점이 블랙박스 등으로 명백히 입증된다면, 간혹 100대 0 무과실 판정이 나오기도 합니다. 다만 보행자 보호 의무가 강하기 때문에 기본적으로는 운전자에게도 일부 과실이 부여되는 경우가 많습니다."
+      },
+      {
+        "question": "블랙박스 영상이 흐리거나 화질이 나쁘면 어떻게 해야 하나요?",
+        "answer": "해상도가 낮더라도 영상 전문 복원 업체를 통해 속도 추정이나 당시 조도 상황을 분석할 수 있습니다. 또한 인근 상가나 주택의 CCTV, 차량의 블랙박스 다각도 영상을 추가로 확보하는 것이 중요합니다."
+      },
+      {
+        "question": "상대방이 무단횡단 중 사망하거나 중상해를 입어도 과실비율이 중요합니까?",
+        "answer": "형사 합의 및 형사처벌 수위를 결정하는 데 있어서도 과실비율과 운전자의 주의의무 위반 정도는 핵심적인 잣대가 됩니다. 민사상 손해배상액 산정 시 과실비율에 따라 배상금이 크게 달라지므로 철저한 과실 다툼이 필요합니다."
+      }
+    ],
+    "url": "/cases/stealth-pedestrian-blackbox-fault-ratio/"
+  },
+  {
     "id": "traffic-accident-fault-ratio-standardization-ebn",
     "date": "2026-12-17",
     "formattedDate": "2026년 12월 17일",
