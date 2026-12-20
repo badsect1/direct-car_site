@@ -1,5 +1,59 @@
 [
   {
+    "id": "db-insurance-pedestrian-accident-lawyer-special-contract",
+    "date": "2026-12-20",
+    "formattedDate": "2026년 12월 20일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-RELshpDrs7Qg4oCY67",
+    "sourceLabel": "화제 사고 사례 (한국보험신문)",
+    "sourceTitle": "DB손보 ‘보행자사고 변호사자문 특약’ 가입 100만건 돌파 - 한국보험신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZcDJIT3VVenRkMnBCUnl3bk5Eel9PaFlBQzQ1cjkzRERRNUNDUHJGdkRiTkZiYTFTOXBuWXIwSFFnS0U5VFZtTS1fOFEtSVBjYW1BU1VqWWVmWG9TMXhsM3B5Y3lvVk1CNThN0gFvQVVfeXFMT3d4NUc1YW02YUVneGVEcXBXa01tekNEV3dLWWtqMUxmOWNESDVZaHl0bEdPSVMySnpJSFljZ1dLWE9iS3lLTFZ4ODR5bUdoQVVPS3F3aGdZb25RRkVyRjhmcjlUVTBoejRIT0dKWElZ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 보행자사고 변호사자문 특약 가입 100만 돌파",
+    "summary": "DB손해보험의 보행자사고 변호사자문 특약 가입 건수가 100만을 돌파하며, 횡단보도 및 이면도로 보행자 사고 시 법적 조언과 과실비율 공방 대응에 대한 운전자들의 관심이 급증하고 있습니다.",
+    "keywords": "보행자사고, 변호사자문특약, DB손해보험, 횡단보도사고, 과실비율, 자동차보험",
+    "vehicleA": "운전자(차량)",
+    "faultRatioA": 60,
+    "vehicleB": "보행자",
+    "faultRatioB": 40,
+    "diagramType": "crosswalk",
+    "diagramCaption": "횡단보도 및 이면도로 보행자 충돌 사고",
+    "coreSituation": "보행자 보호의무가 강화된 횡단보도 및 이면도로 구역에서 차량과 보행자 간 충돌이 발생했을 때, 변호사 자문 특약을 활용한 과실비율 및 법적 책임 공방",
+    "insurerTip": "보행자 사고 발생 시 블랙박스와 인근 CCTV를 통해 보행자의 무단횡단이나 돌발 행동을 입증하고, 변호사 자문 특약을 통해 객관적인 과실비율 분석을 선제적으로 준비해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "신호등 없는 횡단보도 보행자 충돌 기본 사고",
+        "faultRatio": "차량 80% : 보행자 20%",
+        "insurerTip": "운전자의 보행자 보호의무 위반이 기본 적용되므로 전방 주시무시 입증 자료 확보가 필수적입니다."
+      },
+      {
+        "situation": "보행자의 무단횡단 또는 갑작스러운 뛰어들기 가감요소",
+        "faultRatio": "차량 60% : 보행자 40%",
+        "insurerTip": "블랙박스 영상으로 보행자의 급작스러운 진입을 입증하여 보행자 과실을 최대한 끌어올려야 합니다."
+      },
+      {
+        "situation": "스마트폰을 보며 전방 주시를 게을리한 보행자 과실",
+        "faultRatio": "차량 50% : 보행자 50%",
+        "insurerTip": "보행 중 스마트폰 사용(스마트좀비) 등의 과실 정황이 있다면 추가적인 과실 감경 조정을 요구하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "보행자사고 변호사자문 특약은 어떤 역할을 하나요?",
+        "answer": "보행자 사고로 경찰 조사나 형사 합의, 소송 등의 법적 분쟁이 발생했을 때 변호사의 전문적인 법률 자문을 비용 부담 없이 받을 수 있도록 지원하는 특약입니다."
+      },
+      {
+        "question": "횡단보도 무단횡단 사고에서도 운전자 과실이 100%인가요?",
+        "answer": "아닙니다. 보행자가 적색신호에 무단횡단을 하거나 갑자기 뛰어든 경우 등에는 운전자가 피하기 힘들었다는 점이 인정되어 보행자의 과실이 상당 부분(30~50% 이상) 인정될 수 있습니다."
+      },
+      {
+        "question": "보행자 사고 발생 시 가장 먼저 해야 할 일은 무엇인가요?",
+        "answer": "부상자 구호 조치가 최우선이며, 이후 차량 블랙박스 영상 확보와 함께 상대방 보행자의 과실 정황(무단횡단, 스마트폰 사용 등)을 입증할 수 있는 객관적인 증거를 확보해야 합니다."
+      }
+    ],
+    "url": "/cases/db-insurance-pedestrian-accident-lawyer-special-contract/"
+  },
+  {
     "id": "roundabout-accident-new-guidelines-fault-ratio",
     "date": "2026-12-19",
     "formattedDate": "2026년 12월 19일",
