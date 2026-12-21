@@ -1,5 +1,59 @@
 [
   {
+    "id": "kookmin-university-legal-vision-ai-fault-ratio",
+    "date": "2026-12-21",
+    "formattedDate": "2026년 12월 21일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6rWt66-864yAIExlZ2",
+    "sourceLabel": "최신 교통 판례·심의 (대학저널)",
+    "sourceTitle": "국민대 Legal Vision AI 실험실, ‘교통사고 과실비율 분석 서비스’ 제공 - 대학저널",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2c0FtendnV1ZGU2g3enNsQVFDcklfTnl1dk5ta24xTjZ0ekxJX2RydFhxNnl1M2JDbEtwYldoaHdBZFhoMHZmWVNUZExLcS15dHlBNUtldkNGVEnSAWpBVV95cUxPS1dfclZiSXhqZmNWbW5LeE5td3VhazB2cDF3enZBblpnOVVOWXFvRUpYY1NpamtHVmV6bjktaVRtMXVOUkpSSEF5NWllSDNFZk5sSFlzc3FNY3RheC1jY1dyRVBCdVNrZVFn?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 국민대 Legal Vision AI 교통사고 과실비율 분석",
+    "summary": "국민대 Legal Vision AI 실험실에서 선보인 최신 교통사고 과실비율 분석 서비스의 도입 배경과 다이렉트자동차보험 분쟁 해결에 미치는 영향을 살펴봅니다.",
+    "keywords": "국민대 Legal Vision AI, 과실비율 분석 서비스, 교통사고 과실비율, 다이렉트자동차보험, 손해보험협회",
+    "vehicleA": "A차량",
+    "faultRatioA": 50,
+    "vehicleB": "B차량",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "A차량과 B차량의 사고 발생 시 AI 기반 과실비율 분석 적용 예시",
+    "coreSituation": "교통사고 발생 시 복잡한 과실비율 산정 과정에서 AI 기술(Legal Vision AI)을 활용하여 객관적인 판례 및 분석 결과를 도출하고 보험사 간 분쟁을 줄이는 상황",
+    "insurerTip": "AI 분석 서비스를 통해 과거 유사 판례와 객관적인 과실비율 산정 근거를 확보하고, 보험사 합의 과정에서 유리한 입장을 선점하세요.",
+    "tableRows": [
+      {
+        "situation": "기본 과실비율 산정 상황 (AI 분석 적용 전후)",
+        "faultRatio": "A차량 50% : B차량 50%",
+        "insurerTip": "객관적인 사고 정황 자료가 부족할 경우 기본 과실비율로 적용될 수 있으므로 주의가 필요합니다."
+      },
+      {
+        "situation": "객관적인 블랙박스 및 영상 증거 확보 시",
+        "faultRatio": "A차량 30% : B차량 70% (가감 조정)",
+        "insurerTip": "Legal Vision AI 같은 전문 분석 도구나 객관적 영상 자료를 활용해 상대방의 과실 책임을 입증하세요."
+      },
+      {
+        "situation": "신호위반 또는 중과실 요소가 추가로 확인될 때",
+        "faultRatio": "A차량 20% : B차량 80% (가감 조정)",
+        "insurerTip": "상대방의 명백한 법규 위반 사항을 경찰 신고 및 보험사를 통해 빠르게 확보하여 과실비율을 유리하게 조정합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "국민대 Legal Vision AI 과실비율 분석 서비스란 무엇인가요?",
+        "answer": "교통사고 관련 판례와 데이터를 학습한 인공지능이 사고 상황을 분석하여 객관적인 과실비율 산정 근거를 제공하는 서비스입니다."
+      },
+      {
+        "question": "보험사 과실비율 분쟁 시 AI 분석 결과를 증거로 쓸 수 있나요?",
+        "answer": "공식적인 법적 구속력은 없으나, 유사 판례 분석 및 과실비율 협상 과정에서 매우 유용한 객관적 참고 자료로 활용할 수 있습니다."
+      },
+      {
+        "question": "다이렉트자동차보험 가입 시 과실비율 분쟁을 줄이려면 어떻게 해야 하나요?",
+        "answer": "사고 발생 시 블랙박스 영상 확보는 물론, 첨단 안전장치(ADAS) 할인 특약 등을 활용하고 사고 초기부터 정확한 과실 비율 근거를 준비하는 것이 좋습니다."
+      }
+    ],
+    "url": "/cases/kookmin-university-legal-vision-ai-fault-ratio/"
+  },
+  {
     "id": "db-insurance-pedestrian-accident-lawyer-special-contract",
     "date": "2026-12-20",
     "formattedDate": "2026년 12월 20일",
