@@ -1,5 +1,59 @@
 [
   {
+    "id": "roundabout-new-fault-standard-2025",
+    "date": "2026-12-22",
+    "formattedDate": "2026년 12월 22일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-4oCc7ZqM7KCE6rWQ7L",
+    "sourceLabel": "최신 교통 판례·심의 (마켓인)",
+    "sourceTitle": "“회전교차로서 진출 방향 택해야”…과실비율 비정형 기준 마련 - 마켓인",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pdGw1Q2ZlcU45M08zeURtUElNbklmTHVrazBWWmFQczdmTmtNU1FjLVZlUXZSeE9DSldJWHlxM0Q3Nks2VVJHOVpnZ1VYZEVUeUxZcmlUclQ2MkVvc0hNenNmQ3BRclJsOFdfdUJ6S09CdXc?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 회전교차로 진출 방향 선택 사고, 신규 비정형 과실비율 기준 마련",
+    "summary": "손해보험협회가 회전교차로 내 진출 방향에 따른 최신 비정형 과실비율 기준을 마련했습니다. 회전교차로 통행 방법 및 진출입 사고 발생 시 구체적인 과실 산정 기준과 대응 팁을 알아봅니다.",
+    "keywords": "회전교차로 사고, 과실비율 비정형 기준, 손해보험협회, 다이렉트자동차보험, 교통사고 판례",
+    "vehicleA": "회전교차로 주행 차량",
+    "faultRatioA": 50,
+    "vehicleB": "진출입 시도 차량",
+    "faultRatioB": 50,
+    "diagramType": "roundabout",
+    "diagramCaption": "회전교차로 내에서 진출 방향을 선택하여 진행하는 차량과 인접 차로에서 진출하는 차량 간의 사고",
+    "coreSituation": "회전교차로 통행 시 진출 방향을 명확히 선택하지 않거나 무리하게 진출하려는 차량과 회전 차로를 계속 주행하는 차량 간에 충돌이 발생한 사고입니다.",
+    "insurerTip": "회전교차로 내 선행 차량의 진로 변경 여부와 방향지시등 작동 여부를 블랙박스 영상으로 입증하는 것이 과실 산정에 결정적입니다.",
+    "tableRows": [
+      {
+        "situation": "회전교차로 내 동시 진출입 기본 사고",
+        "faultRatio": "50 : 50",
+        "insurerTip": "양측 모두 회전교차로 통행 방법을 준수하며 진출입하던 중 발생한 기본 사고로 동등한 과실이 적용됩니다."
+      },
+      {
+        "situation": "진입 차량이 방향지시등 미점등 및 급진입한 경우",
+        "faultRatio": "30 : 70",
+        "insurerTip": "방향지시등을 켜지 않거나 안전거리를 확보하지 않고 급하게 진입한 차량의 과실이 가중됩니다."
+      },
+      {
+        "situation": "회전교차로 우선통행권 위반 및 선행 차량 충돌",
+        "faultRatio": "20 : 80",
+        "insurerTip": "이미 회전교차로 안에서 주행 중인 우선통행 차량을 방해하고 무리하게 끼어든 측에 더 큰 책임이 인정됩니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "회전교차로 사고에서 기본 과실비율은 어떻게 산정되나요?",
+        "answer": "일반적인 회전교차로 진출입 사고의 기본 과실비율은 50:50에서 시작하며, 회전교차로 내 우선통행권 준수 여부와 진입 타이밍에 따라 가감 요소가 적용됩니다."
+      },
+      {
+        "question": "방향지시등(깜빡이)을 켜지 않은 상대방과 사고가 났는데 유리한가요?",
+        "answer": "네, 상대방이 방향지시등을 켜지 않고 급하게 진출하거나 진입한 사실이 블랙박스로 확인되면 상대방의 과실이 20~30%포인트 이상 가중될 수 있습니다."
+      },
+      {
+        "question": "회전교차로 내에서 선행 주행 중이었는데 후행 차량이 추돌했습니다.",
+        "answer": "회전교차로 안쪽을 정상 주행 중인 선행 차량을 후행 차량이 추돌한 경우, 후행 차량의 전방주시주의 의무 위반으로 대개 후행 차량의 과실이 높게 산정됩니다."
+      }
+    ],
+    "url": "/cases/roundabout-new-fault-standard-2025/"
+  },
+  {
     "id": "kookmin-university-legal-vision-ai-fault-ratio",
     "date": "2026-12-21",
     "formattedDate": "2026년 12월 21일",
