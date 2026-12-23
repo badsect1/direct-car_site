@@ -1,5 +1,59 @@
 [
   {
+    "id": "court-vs-insurer-fault-ratio-100-0",
+    "date": "2026-12-23",
+    "formattedDate": "2026년 12월 23일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-J-qzvOyLpOu5hOycqC",
+    "sourceLabel": "화제 사고 사례 (법률방송뉴스)",
+    "sourceTitle": "'과실비율 기준' 책자?... 법원에서는 그거 안 봐요, 100대 0입니다 - 법률방송뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oLUtfNUVUb2s1aW52Qk5Qd1ozeVd0Vlo0VzVuV2ZYUnQxS1p3bzlGR0o0aElfamhfQUlEVzZPal8zb3U0ZDUtQUhvU1g3bXpBVzQ1SHNsOGtzV3hnWTlVclcyUXA?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 보험사 과실비율 기준 책자? 법원 판단은 100대 0",
+    "summary": "보험사의 과실비율 인정기준 책자와 실제 법원의 민사 소송 판결 기준 간의 괴리, 그리고 100대 0 무과실 인정의 핵심 쟁점을 분석합니다.",
+    "keywords": "과실비율 인정기준, 손해보험협회, 법원 판결, 100대 0, 교통사고 소송, 보험사 분쟁",
+    "vehicleA": "피해 차량",
+    "faultRatioA": 100,
+    "vehicleB": "가해 차량",
+    "faultRatioB": 0,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "보험사 기준과 실제 법원 판결 시각 차이에 따른 과실비율 공방 상황",
+    "coreSituation": "보험사 기준 책자에서는 쌍방 과실로 안내되는 사고라 할지라도, 실제 법원 소송이나 분심위에서는 가해 차량의 일방 과실(100:0)로 판결되는 경우가 존재하여 운전자들의 주의와 현명한 대응이 필요합니다.",
+    "insurerTip": "보험사가 안내하는 과실비율 인정기준이 절대적이지 않으므로, 블랙박스 영상 및 객관적인 증거 자료를 바탕으로 법원 판례 기준에 따른 100대 0 주장을 적극적으로 펼쳐야 합니다.",
+    "tableRows": [
+      {
+        "situation": "보험사 표준 과실비율 기준 적용 시",
+        "faultRatio": "피해차 20~30% / 가해차 70~80%",
+        "insurerTip": "일반적인 양측 주의 의무 위반 관점에서 기본 과실을 산정하므로 억울한 측면이 발생할 수 있습니다."
+      },
+      {
+        "situation": "실제 법원 소송 및 판결 기준 적용 시",
+        "faultRatio": "피해차 0% / 가해차 100%",
+        "insurerTip": "피해 차량이 피할 수 없는 절대적인 사고 회피 불가능성이 입증되면 법원은 100대 0 판결을 내립니다."
+      },
+      {
+        "situation": "블랙박스 및 객관적 증거 확보 미흡 시",
+        "faultRatio": "피해차 10~20% / 가해차 80~90%",
+        "insurerTip": "상대방의 과실을 명백히 입증할 영상이 부족하면 보험사 기준대로 쌍방 과실로 종결될 위험이 높습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "보험사 과실비율 책자와 법원 판결이 왜 다른가요?",
+        "answer": "손해보험협회 기준은 다수의 보험 처리 통계를 바탕으로 한 지침일 뿐이며, 법원은 개별 사건의 구체적 타당성과 과실의 실질적 원인을 따져 판결하기 때문에 차이가 발생합니다."
+      },
+      {
+        "question": "보험사가 쌍방과실을 주장하는데 100대 0을 받을 수 있나요?",
+        "answer": "상대방의 위법 행위가 명백하고 사고 회피가 불가능했음을 블랙박스 등으로 입증할 수 있다면, 분심위나 소송을 통해 100대 0 인정을 받을 수 있습니다."
+      },
+      {
+        "question": "과실비율 분쟁 시 가장 먼저 해야 할 행동은 무엇인가요?",
+        "answer": "사고 현장의 사진, 블랙박스 원본 영상, 주변 목격자 진술 등 객관적인 증거를 최대한 확보하고 전문가나 변호사의 자문을 구하는 것이 안전합니다."
+      }
+    ],
+    "url": "/cases/court-vs-insurer-fault-ratio-100-0/"
+  },
+  {
     "id": "roundabout-new-fault-standard-2025",
     "date": "2026-12-22",
     "formattedDate": "2026년 12월 22일",
