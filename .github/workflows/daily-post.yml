@@ -2,8 +2,10 @@ name: Daily Auto SEO & GEO Post to Direct-car.co.kr
 
 on:
   schedule:
-    # 매일 한국 시간 오전 8시 30분 (UTC 23:30) 무인 자동 실행
-    - cron: '30 23 * * *'
+    # 하루 3회 분산 실행 (한국 시간 08:34 / 14:34 / 20:34)
+    - cron: '34 23 * * *'
+    - cron: '34 5 * * *'
+    - cron: '34 11 * * *'
   workflow_dispatch: # GitHub 웹 콘솔에서 수동 'Run workflow' 즉시 실행 가능
 
 jobs:

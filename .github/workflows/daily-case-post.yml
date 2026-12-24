@@ -2,8 +2,10 @@ name: Daily Fault Ratio Case Post to case.direct-car.co.kr
 
 on:
   schedule:
-    # 매일 한국 시간 오전 8시 40분 (UTC 23:40) 무인 자동 실행
-    - cron: '40 23 * * *'
+    # 하루 3회 분산 실행 (한국 시간 08:46 / 14:46 / 20:46)
+    - cron: '46 23 * * *'
+    - cron: '46 5 * * *'
+    - cron: '46 11 * * *'
   workflow_dispatch:
 
 jobs:
@@ -27,7 +29,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          node case.direct-car.co.kr/scripts/generate_case.mjs
+          node case.direct-car.co.kr/scripts/generate_case.mjs --force
 
       - name: 💾 생성된 사례 Git 커밋 & 푸시
         run: |
