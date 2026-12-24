@@ -1,5 +1,59 @@
 [
   {
+    "id": "non-standard-accident-fault-standards-23",
+    "date": "2026-12-24",
+    "formattedDate": "2026년 12월 24일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7IaQ67O07ZiR7ZqMLC",
+    "sourceLabel": "최신 교통 판례·심의 (서울파이낸스)",
+    "sourceTitle": "손보협회, 신규 비정형 교통사고 과실비율 기준 23개 공개 - 서울파이낸스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01aG5uQzB4RTUtM0pEM2llSmpkTXBKbk5EQk9KMDFtZWl5N3VBVzRCT0JWeWVjMTBvcjhLNzhaVl9TYTAxQTBPYjJIdFg1N0tlMXNzbjV6Wm1fMU9BeVMwVHVkS1p6N09oWFE?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 손보협회 신규 비정형 교통사고 과실비율 기준 23개 공개",
+    "summary": "손해보험협회가 새롭게 마련한 비정형 교통사고 과실비율 인정기준 23개를 공개했습니다. 빈번하게 발생하는 다양한 형태의 비정형 사고에서 운전자 간 과실비율 분쟁을 줄이고 객관적인 산정 근거를 제시합니다.",
+    "keywords": "비정형 교통사고, 과실비율, 손해보험협회, 자동차사고, 과실비율인정기준",
+    "vehicleA": "차량A",
+    "faultRatioA": 50,
+    "vehicleB": "차량B",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "비정형 교통사고 발생 시 차량 A와 차량 B의 기본 과실 산정 기준",
+    "coreSituation": "도로 위에서 정형화되지 않은 다양한 형태의 비정형 교통사고가 발생했을 때, 새롭게 도입된 손보협회의 23가지 과실비율 인정기준에 따른 합리적인 책임 공방 상황",
+    "insurerTip": "비정형 사고일수록 사고 당시의 블랙박스 영상이나 현장 목격자 확보가 필수적이며, 개정된 비정형 기준 23개 항목 중 유사 사례를 찾아 객관적인 과실 비율을 주장해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "비정형 교통사고 기본 적용 상황",
+        "faultRatio": "50 : 50",
+        "insurerTip": "정형화되지 않은 사고 유형으로 양측의 기본 과실을 50대50으로 산정하되 구체적 가감 요소를 검토합니다."
+      },
+      {
+        "situation": "일방의 현저한 과실(과속, 전방주시태만 등)이 인정되는 경우",
+        "faultRatio": "가감 적용 (+20% 등)",
+        "insurerTip": "상대방의 중과실이나 현저한 부주의를 입증할 수 있는 블랙박스 및 주변 CCTV 자료를 확보해야 합니다."
+      },
+      {
+        "situation": "사고 회피 가능성 및 기습적인 진로 변경이 경합한 경우",
+        "faultRatio": "상황별 조정",
+        "insurerTip": "피할 수 없는 상황이었음을 입증하기 위해 제동 거리와 속도 분석 자료를 손보사 분쟁조정 시 제출하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "비정형 교통사고란 무엇인가요?",
+        "answer": "기존의 전형적인 사고 유형(예: 단순 후방 추돌, 신호등 있는 교차로 직진 대 좌회전 등)으로 분류하기 애매한, 새롭거나 복잡한 형태의 교통사고를 의미합니다."
+      },
+      {
+        "question": "새로 공개된 23개 기준은 어디서 확인할 수 있나요?",
+        "answer": "손해보험협회 과실비율정보포털(CARCR)을 통해 일반 운전자들도 상세한 기준 내용과 도해도, 해설을 확인할 수 있습니다."
+      },
+      {
+        "question": "보험사 간 과실비율 합의가 안 되면 어떻게 해야 하나요?",
+        "answer": "손해보험협회 과실비율분쟁심의위원회(분심원)에 조정을 신청하거나, 법원에 소송을 제기하여 공식적인 판단을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/non-standard-accident-fault-standards-23/"
+  },
+  {
     "id": "court-vs-insurer-fault-ratio-100-0",
     "date": "2026-12-23",
     "formattedDate": "2026년 12월 23일",
