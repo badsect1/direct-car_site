@@ -1,5 +1,59 @@
 [
   {
+    "id": "7-to-3-fault-ratio-dispute-analysis",
+    "date": "2026-12-25",
+    "formattedDate": "2026년 12월 25일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-JzfrjIAzIOyduOygle",
+    "sourceLabel": "최신 교통 판례·심의 (연합뉴스)",
+    "sourceTitle": "'7대3 인정못해!' 車사고 과실비율 어떻게 정해지나 - 연합뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xVDBEN1lKT21HLU1KSkN0RVhjVUU5SnpYd09KVGRKT2JhNmtCdFRoQkphMFhYWEMtMlgzNXVLQV9yb1Vjelh4cEVlUjlETGkzYk5EdVV5dFpGbXfSAWBBVV95cUxOcVptd1M4MmUwaGgwb1Bmbm8xTnI3UFZxamNRV2ZDRUlNU1FBdTZOYW9KQUZkODN2SG90TFJaTFVuZ2lBcjZ5cE81ZHR3MmFyVXdXTE91bFVRbndvNlI4NDI?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 7대3 과실비율 인정 못 해? 자동차사고 과실비율 산정 기준과 공방",
+    "summary": "자동차사고 발생 시 7대3 과실비율에 불복하는 운전자들이 늘고 있습니다. 손해보험협회 과실비율 인정기준과 법원 판례의 차이점 및 보험사 분쟁 해결 방법을 알아봅니다.",
+    "keywords": "과실비율, 7대3, 자동차사고, 손해보험협회, 과실비율분쟁심의위원회, 보험사고, 과실비율인정기준",
+    "vehicleA": "피해차량 A",
+    "faultRatioA": 30,
+    "vehicleB": "가해차량 B",
+    "faultRatioB": 70,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "교차로 및 도로 주행 중 발생한 사고에서 양측 기본 과실비율 7:3 적용 상황 도해도",
+    "coreSituation": "보험사와 손해보험협회가 제시하는 기본 과실비율 7대3 판정에 대해 운전자가 억울함을 호소하며 분쟁이 급증하는 상황입니다. 객관적인 입증 자료 확보와 수정 요소 적용이 핵심 쟁점입니다.",
+    "insurerTip": "보험사가 제시하는 기본 과실비율 7대3을 맹신하지 말고, 블랙박스 및 주변 CCTV 영상 등 객관적 증거를 통해 상대방의 과실 가중 사유(전방주시 태만, 과속 등)를 적극 입증해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실비율 적용 상황 (일반적인 양측 과실)",
+        "faultRatio": "A차량 30% : B차량 70%",
+        "insurerTip": "손해보험협회 기본 인정기준에 따른 수치이나 사고 맥락에 따라 변경 가능합니다."
+      },
+      {
+        "situation": "상대방의 명백한 중과실(중앙선 침범, 신호위반 등) 입증 시",
+        "faultRatio": "A차량 0% ~ 10% : B차량 100% ~ 90%",
+        "insurerTip": "블랙박스 영상이나 목격자 진술을 확보하여 중과실 증거를 즉시 제출하세요."
+      },
+      {
+        "situation": "피해 차량의 회피 가능성 및 현저한 부주의가 인정될 때",
+        "faultRatio": "A차량 50% : B차량 50%",
+        "insurerTip": "방어운전 의무 위반이나 경적·제동 지연이 인정되지 않도록 주의해야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "보험사가 제시한 7대3 과실비율을 무조건 받아들여야 하나요?",
+        "answer": "아닙니다. 보험사의 과실비율은 손보협회 기준을 참고한 권고안일 뿐 법적 구속력은 없습니다. 억울한 부분이 있다면 객관적 증거를 바탕으로 재협상을 요구하거나 분심위 및 소송을 진행할 수 있습니다."
+      },
+      {
+        "question": "과실비율을 뒤집기 위해 가장 중요한 증거는 무엇인가요?",
+        "answer": "단연 블랙박스 영상입니다. 상대방의 과실(신호위반, 급차선변경, 전방주시 태만 등)을 명백하게 보여주는 전후방 영상과 인근 CCTV, 목격자 진술이 결정적인 역할을 합니다."
+      },
+      {
+        "question": "과실비율 분쟁 심의위원회(분심위)와 소송 중 어느 것이 더 유리한가요?",
+        "answer": "분심위는 신속하게 처리되지만 보험사 입장이 강하게 반영된다는 인식이 있습니다. 반면 소송은 비용과 시간이 걸리지만 판사의 판결을 통해 더 객관적인 법적 판단을 받을 수 있으므로 상황에 맞게 선택해야 합니다."
+      }
+    ],
+    "url": "/cases/7-to-3-fault-ratio-dispute-analysis/"
+  },
+  {
     "id": "non-standard-accident-fault-standards-23",
     "date": "2026-12-24",
     "formattedDate": "2026년 12월 24일",
