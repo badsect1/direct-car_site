@@ -1,5 +1,59 @@
 [
   {
+    "id": "simultaneous-right-turn-accident-fault-ratio",
+    "date": "2026-12-25",
+    "formattedDate": "2026년 12월 25일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-J-uPmeyLnCDsmrDtmo",
+    "sourceLabel": "최신 교통 판례·심의 (이코노미스트)",
+    "sourceTitle": "'동시 우회전' 중 사고는 누구 잘못일까...車사고 과실기준 개편 - 이코노미스트",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HaGt3WERmUWFzaWtUMXFHZnE4bS1kOEFBT2sxUTA4SmV4VWJKdk9pdW5BeUV2a0ZzbklmT2FxWUw4OUotdnl0VksyQk9tNjhLYjVjdWVHLTJRNnlzWklROW5n?oc=5",
+    "title": "[오늘의 과실비율 쟁점] '동시 우회전' 중 사고는 누구 잘못일까? 개정된 과실비율 기준",
+    "summary": "교차로에서 동시에 우회전하는 차량 간의 사고 발생 시, 신규 개정된 자동차사고 과실비율 인정기준에 따른 과실 책정 기준과 구체적인 분쟁 해결 팁을 분석합니다.",
+    "keywords": "동시우회전사고, 과실비율개정, 우회전교통사고, 손해보험협회, 차대차사고, 다이렉트자동차보험",
+    "vehicleA": "선행 우회전 차량 (안쪽 차로)",
+    "faultRatioA": 40,
+    "vehicleB": "후행 또는 동시 우회전 차량 (바깥쪽 차로)",
+    "faultRatioB": 60,
+    "diagramType": "left_turn",
+    "diagramCaption": "교차로에서 두 차량이 동시에 우회전하며 진로가 겹칠 때 발생하는 사고",
+    "coreSituation": "동일한 교차로에서 2개 차로 이상의 차량이 동시에 우회전할 때, 진로 변경 방법 위반이나 안전거리 미확보 등으로 인해 양 차량의 측면이 충돌하는 사고 상황입니다.",
+    "insurerTip": "동시 우회전 사고는 양측 모두 회전 중인 동등한 주행 상태이므로 차로 준수 여부와 선행 진입 여부를 블랙박스로 입증하는 것이 과실 산정의 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "동일 차로상에서 동시 우회전 중 측면 충돌 (기본 기준)",
+        "faultRatio": "50 : 50",
+        "insurerTip": "양측 모두 우회전 차로를 준수하며 진입한 경우 동등한 책임으로 기본 50대 50에서 출발합니다."
+      },
+      {
+        "situation": "안쪽 차로에서 무리하게 바깥쪽으로 크게 회전하며 충돌한 경우",
+        "faultRatio": "A차량 70 : B차량 30",
+        "insurerTip": "회전 시 본인 차로를 이탈하여 상대방 진로를 침해한 차량의 과실이 더 크게 산정됩니다."
+      },
+      {
+        "situation": "방향지시등 미점등 및 급진로 변경 차량이 있는 경우",
+        "faultRatio": "가감 요소 ±10~20%",
+        "insurerTip": "사고 직전 방향지시등을 켜지 않았거나 급격하게 핸들을 꺾은 정황이 블박에 포착되면 가산 과실을 주장할 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "동시 우회전 사고는 무조건 50대 50인가요?",
+        "answer": "아닙니다. 기본 기준이 50대 50에서 시작될 수 있으나, 차로 이탈 여부, 방향지시등 점등 여부, 선행 진입 여부 등에 따라 과실비율이 7:3 또는 8:2 등으로 조정됩니다."
+      },
+      {
+        "question": "상대방이 바깥 차로에서 갑자기 안쪽으로 들어와 박았습니다.",
+        "answer": "정상적인 차로를 유지하며 우회전하던 중 상대방이 진로를 위반하여 침입한 명백한 차로 변경 위반 사고이므로 상대방의 과실이 훨씬 높게 책정되어야 합니다."
+      },
+      {
+        "question": "블랙박스 영상이 없으면 어떻게 하나요?",
+        "answer": "목격자 진술이나 사고 현장의 파편 위치, 타이어 스키드마크 등을 종합하여 분쟁조정심의위원회(분심원)나 소송을 통해 과실 비율을 다투어야 하므로 블랙박스 보존이 매우 중요합니다."
+      }
+    ],
+    "url": "/cases/simultaneous-right-turn-accident-fault-ratio/"
+  },
+  {
     "id": "pm-vs-car-accident-fault-ratio",
     "date": "2026-12-25",
     "formattedDate": "2026년 12월 25일",
