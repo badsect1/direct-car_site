@@ -1,5 +1,59 @@
 [
   {
+    "id": "pm-vs-car-accident-fault-ratio",
+    "date": "2026-12-25",
+    "formattedDate": "2026년 12월 25일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-7IaQ67O07ZiR7ZqMLC",
+    "sourceLabel": "화제 사고 사례 (시사위크)",
+    "sourceTitle": "손보협회, ‘PM vs 차’ 사고 과실비율 마련했지만… 운전자들 “뭐가 이래” - 시사위크",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16Nkh5VWVEYnN6VVdJRVc3VE1FSnFfdF8zZmRGekVJTW54enBIVFpRVFpQZ0pvY0dFUXJpQzI0TjdvQkVLaG14WmJBaTRVTTdQMGNDTHRnYTNtR3dGc1hEbHdnQllsOXdNOEJ30gFvQVVfeXFMTzNUczB1RWhCU3RrSEcwWG1ZZ2ZCTnE5Ml9YNzFER2pXRUZoNU9Pb05NdHh2bGRveXUzQUg0dzh4Nm9INVJzLVRHZ0pUc3I2LXV2Wmx3cUlOajVIM0dXNkhhVnl1VFBpR2p1ZWp2X0lj?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 손보협회 'PM vs 차' 사고 과실비율 기준 마련, 운전자 반응은?",
+    "summary": "손해보험협회가 전동킥보드 등 개인형 이동장치(PM)와 자동차 간 사고에 대한 과실비율 기준을 신설했으나, 운전자들 사이에서 현실성과 수용성을 두고 공방이 이어지고 있습니다.",
+    "keywords": "PM vs 차, 전동킥보드 사고, 과실비율, 손해보험협회, 개인형 이동장치, 자동차보험",
+    "vehicleA": "자동차",
+    "faultRatioA": 70,
+    "vehicleB": "전동킥보드(PM)",
+    "faultRatioB": 30,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "자동차 주행 중 교차로 또는 이면도로에서 전동킥보드(PM)와 충돌한 사고",
+    "coreSituation": "전동킥보드 등 개인형 이동장치의 이용 폭증에 따라 손해보험협회가 'PM 대 자동차' 사고 과실비율 인정기준을 마련했으나, 운전자들은 예측 불가능한 PM의 특성을 반영하지 못했다며 불만을 제기하고 있습니다.",
+    "insurerTip": "PM 사고의 경우 블랙박스 영상이나 CCTV를 통해 PM의 역주행, 무단횡단, 안전모 미착용 등 수정요소를 적극 입증하여 자동차 운전자의 억울한 책임을 최소화해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "이면도로 및 신호없는 교차로에서 직진 차량과 PM 간 기본 충돌",
+        "faultRatio": "자동차 70% : PM 30%",
+        "insurerTip": "기본 과실비율 산정 시 PM의 현저한 과실 여부를 확인하고 수정요소를 발굴해야 합니다."
+      },
+      {
+        "situation": "PM이 중앙선 침범 또는 역주행으로 주행 중 발생한 사고",
+        "faultRatio": "자동차 40% : PM 60%",
+        "insurerTip": "PM의 중대한 과실(중앙선 침범, 역주행)이 입증되면 자동차 과실을 대폭 낮출 수 있습니다."
+      },
+      {
+        "situation": "야간 운행 및 전조등 미점등 등 PM의 안전주의의무 위반",
+        "faultRatio": "자동차 60% : PM 40%",
+        "insurerTip": "야간 식별이 어려운 상황에서 PM이 등화장치를 켜지 않았다면 추가 가감요소를 적용받을 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "전동킥보드(PM)와 사고가 났을 때 자동차 과실이 무조건 더 높게 나오나요?",
+        "answer": "아닙니다. 기본 과실비율 기준이 존재하지만, PM의 역주행, 무단횡단, 신호위반 등 중대한 법규 위반 사항이 블랙박스로 입증되면 자동차의 과실 비율을 대폭 낮출 수 있습니다."
+      },
+      {
+        "question": "손보협회 과실비율 기준은 법원 재판에서도 절대적으로 적용되나요?",
+        "answer": "손보협회 과실비율 인정기준은 보험사간 분쟁을 원만히 해결하기 위한 지침이며, 법원 소송 시에는 판사가 구체적인 사고 상황과 구체적 타당성을 고려하여 최종 과실을 판단합니다."
+      },
+      {
+        "question": "PM 운전자가 다친 경우 자동차 보험에서 우선 처리해야 하나요?",
+        "answer": "네, 자동차 사고의 특성상 상대방이 다친 경우 자동차보험의 대인배상을 통해 우선 치료비를 지원하고, 추후 과실비율에 따라 상계 처리하는 것이 일반적인 절차입니다."
+      }
+    ],
+    "url": "/cases/pm-vs-car-accident-fault-ratio/"
+  },
+  {
     "id": "7-to-3-fault-ratio-dispute-analysis",
     "date": "2026-12-25",
     "formattedDate": "2026년 12월 25일",
