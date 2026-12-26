@@ -1,5 +1,59 @@
 [
   {
+    "id": "apartment-pedestrian-accident-fault-100",
+    "date": "2026-12-26",
+    "formattedDate": "2026년 12월 26일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7JWE7YyM7Yq4IOi7iu",
+    "sourceLabel": "최신 교통 판례·심의 (녹색경제신문)",
+    "sourceTitle": "아파트 車사고, \"차량과실 100% 기본\"···보행자 보호 중심으로 적용 - 녹색경제신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sMXVOZWxTWkotazY5VGpqVmU3ZW5nT056clZ2VXZWZFJxcDNzRjhwSDNiMVA4b3l1WHNBbmVudXJFcW03RGNhcExrYmF5OEJaWFY4QzA2MXpmcTZXSjlvcFFWS2ZRMzdJ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 아파트 단지 내 차사고, 보행자 보호 중심 차량과실 100% 적용",
+    "summary": "아파트 단지 및 주차장 등 도로외 구역에서의 차량 대 보행자 사고에서 보행자 보호를 강화하여 차량 과실을 100% 기본으로 적용하는 판례 및 기준이 확대되고 있습니다.",
+    "keywords": "아파트 교통사고, 보행자 보호, 과실비율 100대 0, 주차장 사고, 손해보험협회 과실비율",
+    "vehicleA": "차량",
+    "faultRatioA": 100,
+    "vehicleB": "보행자",
+    "faultRatioB": 0,
+    "diagramType": "crosswalk",
+    "diagramCaption": "아파트 단지 내 통행로를 걷는 보행자(B)와 주행 중인 차량(A) 간의 충돌 사고",
+    "coreSituation": "아파트 단지 내 도로 및 주차장 구역에서 차량이 통행 중인 보행자를 발견하지 못하고 충격한 사고로, 최근 보행자 보호 의무를 강화하여 차량의 기본 과실을 100%로 적용하는 추세입니다.",
+    "insurerTip": "아파트 단지 내 도로는 도로교통법상 도로 외 구역에 해당하더라도 운전자의 전방주시의무 및 안전운전의무가 엄격하게 적용되므로, 블랙박스 및 CCTV를 통해 운전자의 과실 입증에 집중해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "아파트 단지 내 통행로에서 보행자 직진 중 차량이 전방 주시 소홀로 충격한 경우",
+        "faultRatio": "차량 100 : 보행자 0",
+        "insurerTip": "단지 내 보행자 우선 통행권이 강조되므로 운전자의 일방 과실로 인정되는 비율이 높습니다."
+      },
+      {
+        "situation": "보행자가 주차된 차량 사이에서 갑자기 튀어나온 경우 (가감요소 적용)",
+        "faultRatio": "차량 80 ~ 90 : 보행자 10 ~ 20",
+        "insurerTip": "운전자가 예측하기 힘든 돌발 상황의 경우 보행자 과실이 일부 산정될 수 있습니다."
+      },
+      {
+        "situation": "야간 통행 또는 보행자 전방주시 의무 위반이 경합하는 경우",
+        "faultRatio": "차량 90 : 보행자 10",
+        "insurerTip": "야간 시야 확보 곤란 및 이어폰 착용 등 보행자의 주의 의무 위반 여부를 따져야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "아파트 단지 내 도로는 도로교통법이 적용되지 않나요?",
+        "answer": "도로교통법상 '도로 외의 구역'으로 분류되어 경찰의 일반적인 신호위반 단속 등은 어려울 수 있으나, 민사상 손해배상 책임 및 안전운전의무 위반에 따른 과실비율 산정 시에는 운전자에게 매우 엄격한 기준이 적용됩니다."
+      },
+      {
+        "question": "주차된 차 사이에서 아이가 갑자기 튀어나와 사고가 났어도 차량이 100% 과실인가요?",
+        "answer": "아니오. 운전자가 미리 예측할 수 없는 상황에서 갑자기 튀어나온(급습) 경우라면 블랙박스 분석을 통해 보행자(또는 보호자)의 과실이 일부 인정되어 100대 0이 아닐 수 있습니다."
+      },
+      {
+        "question": "보험사에서 아파트 사고라는 이유로 과실을 임의로 나누려고 합니다. 어떻게 해야 하나요?",
+        "answer": "최근 판례는 아파트 단지 내 보행자 안전을 매우 중요하게 다루므로, 일방적인 쌍방과실 주장에 동의하지 마시고 분쟁조정신청이나 객관적인 영상 자료를 통한 과실비율 재심사를 요구하는 것이 좋습니다."
+      }
+    ],
+    "url": "/cases/apartment-pedestrian-accident-fault-100/"
+  },
+  {
     "id": "center-line-violation-fault-90-10",
     "date": "2026-12-26",
     "formattedDate": "2026년 12월 26일",

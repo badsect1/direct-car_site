@@ -3,6 +3,7 @@
 > https://case.direct-car.co.kr/ — 매일 발행되는 자동차사고 과실비율 쟁점 리포트 (분심위 결정례 · 최신 교통 판례 · 화제 사고 유형)
 
 ## 최근 리포트
+- [[오늘의 과실비율 쟁점] 아파트 단지 내 차사고, 보행자 보호 중심 차량과실 100% 적용](https://case.direct-car.co.kr/cases/apartment-pedestrian-accident-fault-100/): 아파트 단지 및 주차장 등 도로외 구역에서의 차량 대 보행자 사고에서 보행자 보호를 강화하여 차량 과실을 100% 기본으로 적용하는 판례 및 기준이 확대되고 있습니다.
 - [[오늘의 과실비율 쟁점] 중앙선 침범 사고인데 90대 10? 한문철 변호사도 의문 품은 과실비율](https://case.direct-car.co.kr/cases/center-line-violation-fault-90-10/): 중앙선을 침범하여 발생한 교통사고임에도 불구하고 보험사가 90:10 과실비율을 산정해 논란이 된 사건을 분석합니다. 중앙선 침범 사고의 법적 쟁점과 실제 과실 산정 기준을 알아봅니다.
 - [[오늘의 과실비율 쟁점] 전동킥보드 vs 자동차 접촉사고 과실비율은?](https://case.direct-car.co.kr/cases/electric-scooter-car-accident-fault/): 전동킥보드와 자동차 간의 접촉사고 발생 시 기본 과실비율 산정 기준과 킥보드의 특성 및 법적 지위에 따른 책임 여부를 알아봅니다.
 - [[오늘의 과실비율 쟁점] '동시 우회전' 중 사고는 누구 잘못일까? 개정된 과실비율 기준](https://case.direct-car.co.kr/cases/simultaneous-right-turn-accident-fault-ratio/): 교차로에서 동시에 우회전하는 차량 간의 사고 발생 시, 신규 개정된 자동차사고 과실비율 인정기준에 따른 과실 책정 기준과 구체적인 분쟁 해결 팁을 분석합니다.
@@ -17,4 +18,3 @@
 - [[오늘의 과실비율 쟁점] 스텔스보행자 사고, 블랙박스가 과실비율 가른다](https://case.direct-car.co.kr/cases/stealth-pedestrian-blackbox-fault-ratio/): 야간 무단횡단자 등 이른바 '스텔스보행자' 사고 시 운전자의 회피 가능 여부에 따라 과실비율이 크게 달라집니다. 블랙박스 영상이 핵심 입증 수단으로 작용하는 이유를 짚어봅니다.
 - [[오늘의 과실비율 쟁점] 자동차 사고 과실비율 산정 기준 단순 및 명확화](https://case.direct-car.co.kr/cases/traffic-accident-fault-ratio-standardization-ebn/): 자동차 사고 발생 시 과실비율 산정의 투명성과 신속성을 높이기 위해 사고 원인 규명 및 적용 기준을 단순·명확화하는 제도적 개선 방안을 분석합니다.
 - [[오늘의 과실비율 쟁점] 국민대 Legal Vision AI 교통사고 과실비율 분석 서비스](https://case.direct-car.co.kr/cases/kookmin-univ-ai-fault-ratio-service/): 국민대 법과대학 Legal Vision AI 실험실에서 선보인 교통사고 과실비율 분석 서비스의 특징과 다이렉트 자동차보험 활용법을 살펴봅니다.
-- [[오늘의 과실비율 쟁점] 2차로형 회전교차로 사고 과실비율 기준 마련](https://case.direct-car.co.kr/cases/2-lane-roundabout-accident-fault-ratio/): 손해보험협회가 새롭게 마련한 2차로형 회전교차로 사고 과실비율 인정기준을 분석하고, 진로변경 및 회전 차량 간 분쟁 해결 방법을 알아봅니다.
