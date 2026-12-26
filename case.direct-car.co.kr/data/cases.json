@@ -1,5 +1,59 @@
 [
   {
+    "id": "center-line-violation-fault-90-10",
+    "date": "2026-12-26",
+    "formattedDate": "2026년 12월 26일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-7ZWc66y47LKg64-EIO",
+    "sourceLabel": "화제 사고 사례 (한국경제)",
+    "sourceTitle": "한문철도 의문가진 '90:10 과실 사고'…\"중앙선 침범했는데\" - 한국경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nbTVPRW90MU1wX1VZLTZTOWlwWkZLN1lUS2ZlcHhFZlBhLXgtZGhCVzhWX1BUeVNESVNONi1RN0ZweWtXNi1BYk9GWVFJNjk0Nk5vbE80YWJ6UQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 중앙선 침범 사고인데 90대 10? 한문철 변호사도 의문 품은 과실비율",
+    "summary": "중앙선을 침범하여 발생한 교통사고임에도 불구하고 보험사가 90:10 과실비율을 산정해 논란이 된 사건을 분석합니다. 중앙선 침범 사고의 법적 쟁점과 실제 과실 산정 기준을 알아봅니다.",
+    "keywords": "중앙선침범, 과실비율, 한문철, 90대10, 교통사고, 손해보험협회, 보험사대응",
+    "vehicleA": "중앙선 침범 차량 (A)",
+    "faultRatioA": 90,
+    "vehicleB": "정상 주행 차량 (B)",
+    "faultRatioB": 10,
+    "diagramType": "lane_change",
+    "diagramCaption": "중앙선 침범 차량(A)과 정상 주행 차량(B) 간의 충돌 사고 도해",
+    "coreSituation": "중앙선을 침범한 차량과 정상 주행 중인 차량이 충돌한 사고에서, 가해 차량의 과실이 100%가 아닌 90%로 산정되어 피해자 측의 의문과 공분이 제기된 상황입니다.",
+    "insurerTip": "중앙선 침범 사고의 경우 원칙적으로 100대 0 또는 이에 준하는 중과실 적용이 검토되어야 합니다. 상대방의 일방과실을 입증하기 위해 블랙박스 영상 및 상대방의 전방주시 태만, 회피 가능성 여부를 면밀히 분석해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "중앙선 침범 차량과 정상 주행 차량의 정면 또는 측면 충돌 기본 상황",
+        "faultRatio": "A 90% : B 10%",
+        "insurerTip": "보험사가 통상적으로 산정하는 기본 비율이나, 상대방의 전적인 과실 주장을 위해 B 차량의 피난 가능 여부를 확인해야 합니다."
+      },
+      {
+        "situation": "B 차량에게 사전 회피 가능성이 명백히 인정되는 경우",
+        "faultRatio": "A 80% : B 20%",
+        "insurerTip": "정상 주행 차량이라도 충분히 피할 수 있었음에도 만연히 운전한 경우 일부 과실이 산정될 수 있으니 주의가 필요합니다."
+      },
+      {
+        "situation": "A 차량의 고의 또는 중과실(음주, 무면허, 약물 등)이 추가 확인되는 경우",
+        "faultRatio": "A 100% : B 0%",
+        "insurerTip": "중대 법규 위반 사항이 복합된 경우 소송이나 분심위를 통해 100대 0 주장 및 판정 유도가 가능합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "중앙선 침범 사고인데 왜 피해자에게 10% 과실이 잡히나요?",
+        "answer": "보험사는 모든 사고에서 상대방의 회피 가능성이나 안전운전 불이행(전방주시 태만 등)을 이유로 기본적으로 일정 부분의 쌍방 과실을 산정하려는 경향이 있습니다. 불가항력임을 입증해야 100대 0이 가능합니다."
+      },
+      {
+        "question": "한문철 변호사도 의문을 가진 이유는 무엇인가요?",
+        "answer": "정상적으로 내 차선에서 가고 있는데 상대방이 중앙선을 넘어서 부딪혀 온 경우, 피해자가 방어 운전을 할 수 있는 시간이나 공간이 전혀 없었음에도 10%의 과실을 부담하는 것은 부당하다는 지적입니다."
+      },
+      {
+        "question": "보험사의 90대 10 과실 비율에 불복하려면 어떻게 해야 하나요?",
+        "answer": "보험사 합의에 곧바로 응하지 마시고, 손해보험협회 과실비율분쟁심의위원회(분심위)에 조정을 신청하거나 법원에 소송을 제기하여 블랙박스 기반의 객관적인 무과실을 입증하는 절차를 밟아야 합니다."
+      }
+    ],
+    "url": "/cases/center-line-violation-fault-90-10/"
+  },
+  {
     "id": "electric-scooter-car-accident-fault",
     "date": "2026-12-26",
     "formattedDate": "2026년 12월 26일",
