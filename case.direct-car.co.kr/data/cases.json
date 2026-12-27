@@ -1,5 +1,59 @@
 [
   {
+    "id": "underground-parking-lot-collision-fault-ratio",
+    "date": "2026-12-27",
+    "formattedDate": "2026년 12월 27일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-7KSR7JWZ7ISgIOyXhu",
+    "sourceLabel": "화제 사고 사례 (법률방송뉴스)",
+    "sourceTitle": "중앙선 없는 지하주차장, 왼쪽으로 가다 추돌사고 과실비율은 - 법률방송뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zWnlpeTVUZkFVdjRydHoxdkJRQzZsbXhxMGdlN1VGM0ZIZ2duNi16S3hrMFpSNkZ2MjE0VVlscGtfd2pDMmw1ZTFwR3R2ZGVNdkhMajk2RkM3SUl2M2o5QUcxWng?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 중앙선 없는 지하주차장 좌측 주행 추돌사고 과실비율",
+    "summary": "중앙선이 없는 아파트 및 건물 지하주차장에서 차량이 좌측으로 이동하거나 주행하다 발생한 추돌사고의 과실비율 산정 기준과 쟁점을 분석합니다.",
+    "keywords": "지하주차장 사고, 중앙선 없는 도로, 추돌사고, 과실비율, 주차장 추돌, 보험사 과실비율",
+    "vehicleA": "선행차량",
+    "faultRatioA": 40,
+    "vehicleB": "후행추돌차량",
+    "faultRatioB": 60,
+    "diagramType": "parking_lot",
+    "diagramCaption": "중앙선 없는 지하주차장 내에서 좌측 주행 중 발생한 A차량과 B차량의 추돌 사고",
+    "coreSituation": "중앙선이 명시되지 않은 지하주차장 구내도로에서, 전방 주행 차량이 좌측으로 치우쳐 이동하거나 서행하는 중 뒤따르던 후행 차량이 이를 인지하지 못하고 추돌한 사고입니다.",
+    "insurerTip": "지하주차장은 도로교통법상 일반 도로가 아닌 '통행방법이 정해지지 않은 장소'로 분류되어 통행 우선순위와 안전거리 미확보, 전방 주시무룩 여부가 핵심 쟁점이 됩니다.",
+    "tableRows": [
+      {
+        "situation": "중앙선 없는 지하주차장 기본 추돌 상황",
+        "faultRatio": "선행 40 : 후행 60",
+        "insurerTip": "통행구분이 없는 주차장 내에서는 후행 차량의 전방주시의무 위반 및 안전거리 미확보가 크게 작용하나 선행 차량의 급작스러운 진로 변경 여부도 중요합니다."
+      },
+      {
+        "situation": "선행 차량이 급작스럽게 좌측으로 진로를 변경하거나 서행한 경우",
+        "faultRatio": "선행 50 : 후행 50",
+        "insurerTip": "선행 차량이 방향지시등 없이 급격히 좌측으로 이동하거나 멈춰 선 경우 선행 차량의 과실이 추가로 가산될 수 있습니다."
+      },
+      {
+        "situation": "후행 차량의 전방주시 의무 위반 및 과속이 명백한 경우",
+        "faultRatio": "선행 30 : 후행 70",
+        "insurerTip": "블랙박스나 CCTV를 통해 후행 차량이 주차장 내 제한속도를 초과했거나 전자기기 조작 등으로 전방을 주시하지 않은 정황을 입증해야 합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "중앙선 없는 지하주차장 사고도 과실비율 100대 0이 나올 수 있나요?",
+        "answer": "선행 차량이 완전히 정차해 있는 상태에서 후행 차량이 일방적으로 부딪친 경우가 아니라면, 주차장 내 이동 중 사고는 대개 양측의 주의의무 위반을 물어 쌍방 과실(예: 40:60, 50:50 등)로 산정되는 경우가 많습니다."
+      },
+      {
+        "question": "지하주차장에서 좌측으로 붙어서 운전하다가 사고가 났는데 제 과실이 더 큰가요?",
+        "answer": "중앙선이 없는 도로에서는 좌측 주행 자체가 법규위반으로 곧바로 단정되지는 않지만, 통행 방법에 따라 상대방과의 충돌 위험을 회피하지 못한 책임이 주어집니다. 후행 차량의 추돌이라면 안전거리 미확보가 기본 적용됩니다."
+      },
+      {
+        "question": "보험사 과실비율 조정에 불복하고 싶다면 어떻게 해야 하나요?",
+        "answer": "보험사 간 협의된 과실비율에 동의하기 어렵다면 손해보험협회 과실비율분쟁심의위원회(분심위)에 조정을 신청하거나, 법원에 소송을 제기하여 객관적인 판결을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/underground-parking-lot-collision-fault-ratio/"
+  },
+  {
     "id": "center-line-less-road-straight-fault-50-50",
     "date": "2026-12-27",
     "formattedDate": "2026년 12월 27일",
