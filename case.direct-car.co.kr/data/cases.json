@@ -1,5 +1,59 @@
 [
   {
+    "id": "revised-automobile-accident-fault-ratio-standards",
+    "date": "2026-12-28",
+    "formattedDate": "2026년 12월 28일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-W-qyveygnOyVvCDrho",
+    "sourceLabel": "최신 교통 판례·심의 (충청일보)",
+    "sourceTitle": "[경제야 놀자!] 개정된 '자동차사고 과실비율 인정기준' - 충청일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zY2dBTkt3c0NvR3FUSGVpWjlXQlR3WFF5Wjl0N0k4eFlkTVdfcWJxNzhaSmpmeHdBdVVob3FFcXdSbktxbVdsQkhLdnlHMnFYS0pVekRKWFo0RmQ0RVFpQTFvVVJMTTBNWlFzTjczSmo?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 개정된 자동차사고 과실비율 인정기준 분석",
+    "summary": "손해보험협회에서 개정 및 신설한 자동차사고 과실비율 인정기준의 핵심 내용과 비정형 사고 유형별 과실 산정 기준을 살펴봅니다.",
+    "keywords": "자동차사고, 과실비율인정기준, 손해보험협회, 비정형사고, 과실비율분쟁, 다이렉트자동차보험",
+    "vehicleA": "직진차량 (A)",
+    "faultRatioA": 50,
+    "vehicleB": "회전/진로변경차량 (B)",
+    "faultRatioB": 50,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일방향 진행 중 진로변경 및 비정형 사고 상황",
+    "coreSituation": "도로 상에서 발생하는 다양한 비정형 교통사고 및 개정된 과실비율 인정기준에 따른 쌍방 과실 산정 쟁점",
+    "insurerTip": "개정된 과실비율 인정기준은 기존에 명확한 기준이 없던 비정형 사고의 분쟁을 줄이기 위해 마련되었으므로, 사고 당시의 블랙박스 영상과 객관적 증거를 통해 수정 요소를 적극 주장해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "개정 기준 전 동시 진로변경 또는 비정형 사고 기본 적용",
+        "faultRatio": "50 : 50",
+        "insurerTip": "동일한 차로 변경 중 발생한 사고의 기본 과실을 이해하고 구체적 가감 요소를 찾아야 합니다."
+      },
+      {
+        "situation": "방향지시등 미점등 및 현저한 과실이 있는 경우",
+        "faultRatio": "과실 +20% 가산",
+        "insurerTip": "상대방의 방향지시등 미점등이나 전방주시의무 위반을 블랙박스 영상으로 입증하여 과실을 유리하게 조정하세요."
+      },
+      {
+        "situation": "기타 안전운전의무 위반 및 현저한 과실 경합",
+        "faultRatio": "과실 비율 조정 가능",
+        "insurerTip": "보험사 간 협의 과정에서 분쟁조정심의위원회(분심원)나 소송을 통해 객관적인 법리 해석을 요구할 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "개정된 과실비율 인정기준은 어디서 확인할 수 있나요?",
+        "answer": "손해보험협회 과실비율정보포털(Mcar) 웹사이트를 통해 누구나 모든 사고 유형별 기본 과실 및 수정 요소를 상세히 조회할 수 있습니다."
+      },
+      {
+        "question": "보험사가 제시한 과실비율에 동의하지 못하면 어떻게 해야 하나요?",
+        "answer": "상대방 보험사의 주장에 무조건 동의할 필요가 없으며, 객관적인 블랙박스 증거를 바탕으로 이의를 제기하고 필요시 손해보험협회 분쟁조정심의위원회나 법원 소송을 통해 정당한 과실비율을 다툴 수 있습니다."
+      },
+      {
+        "question": "비정형 사고란 무엇인가요?",
+        "answer": "정형화된 전형적 사고(예: 단순 추돌) 외에 회전교차로 진출입, 이면도로, 주차장, 진로변경 등 명확한 선례나 기준을 적용하기 까다로워 개별 사실관계를 따져봐야 하는 사고 유형을 말합니다."
+      }
+    ],
+    "url": "/cases/revised-automobile-accident-fault-ratio-standards/"
+  },
+  {
     "id": "underground-parking-lot-collision-fault-ratio",
     "date": "2026-12-27",
     "formattedDate": "2026년 12월 27일",
