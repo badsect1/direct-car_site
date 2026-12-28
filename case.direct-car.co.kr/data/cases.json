@@ -1,5 +1,59 @@
 [
   {
+    "id": "ambiguous-contact-accident-fault-ratio-dispute",
+    "date": "2026-12-29",
+    "formattedDate": "2026년 12월 29일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-W1doeV0g7KCR7LSJIO",
+    "sourceLabel": "화제 사고 사례 (조선일보)",
+    "sourceTitle": "[Why] 접촉 사고 당했는데, 가해 車 수리비 나눠 내라니… 애매한 과실비율 - 조선일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qeUhsUF9MZ09tdFNBRXV5bEsweUhxNldfaTJLR0FlSVhGT21LbDZvUEpINFp1eVAxb2xRcEpIQ0NEaVNVdERiM201NF8zZjVCc09XNC03ZnprcDllRlFyTnQ0bkdXdjJoRFg5aWdTZDJ6eUxsZTFBcm5tQQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 접촉 사고 당했는데 가해 차량 수리비 나눠 내라니, 애매한 과실비율 공방",
+    "summary": "접촉 사고 발생 시 일방적인 가해자의 수리비까지 일부 부담해야 하는 억울한 상황에 대한 과실비율 산정 기준과 쟁점을 분석합니다.",
+    "keywords": "자동차사고, 과실비율, 접촉사고, 수리비분담, 쌍방과실, 손해보험협회",
+    "vehicleA": "피해차량",
+    "faultRatioA": 20,
+    "vehicleB": "가해차량",
+    "faultRatioB": 80,
+    "diagramType": "lane_change",
+    "diagramCaption": "주행 중 발생한 진로변경 및 접촉 사고 상황 도해",
+    "coreSituation": "피해 차량이 정상 주행 중 상대방의 무리한 진로 변경 등으로 접촉 사고가 발생했음에도 쌍방과실로 처리되어 수리비를 나눠 내야 하는 억울한 상황의 과실비율 산정 쟁점",
+    "insurerTip": "상대방의 전적인 과실(100대 0)을 입증하기 위해서는 블랙박스 영상 속 상대 차량의 급격한 진로 변경, 안전거리 미확보, 방향지시등 미점등 등의 명확한 객관적 증거를 확보해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "동일 방향 진행 중 진로변경 접촉사고 기본 기준",
+        "faultRatio": "피해차량 30% : 가해차량 70%",
+        "insurerTip": "기본적으로 쌍방과실이 적용되므로 상대방의 과실 비율을 높이기 위한 추가 입증 자료가 필수적입니다."
+      },
+      {
+        "situation": "가해 차량이 방향지시등 없이 급격히 진로 변경한 경우",
+        "faultRatio": "피해차량 10% ~ 20% : 가해차량 90% ~ 80%",
+        "insurerTip": "방향지시등 미점등 및 급차로 변경 사실을 블랙박스 영상으로 입증하여 가해자 과실을 상향 조정합니다."
+      },
+      {
+        "situation": "피해 차량에게 피할 수 없는(회피 불가능한) 사정이 명백한 경우",
+        "faultRatio": "피해차량 0% : 가해차량 100%",
+        "insurerTip": "피해자가 사고 발생을 전혀 예상할 수 없었고 물리적으로 회피가 불가능했음을 입증해 무과실을 주장합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "피해를 입었는데 왜 내 보험사에서도 수리비를 부담하나요?",
+        "answer": "대한민국 과실비율 산정 기준상 운전 중 사고는 양측 모두에게 전방주시의무 및 안전운전의무가 부여되기 때문에, 예외적인 100대 0 상황이 아닌 한 쌍방과실로 처리되어 각각의 보험사에서 수리비를 일부 분담하게 됩니다."
+      },
+      {
+        "question": "가해 차량의 수리비를 한 푼도 내지 않으려면 어떻게 해야 하나요?",
+        "answer": "상대방의 과실이 100%임을 입증해야 합니다. 블랙박스 등을 통해 피해 차량이 사고를 회피하는 것이 물리적으로 불가능했고, 상대방이 전적으로 원인을 제공했다는 명백한 증거를 제시해야 합니다."
+      },
+      {
+        "question": "보험사의 과실비율 판정에 불복할 경우 어떤 절차를 밟아야 하나요?",
+        "answer": "보험사 간 과실비율 협의에 동의할 수 없다면 손해보험협회 자동차사고 과실비율분쟁조정심의위원회(분심원)에 조정을 신청하거나, 법원에 정식으로 민사 소송을 제기하여 법원의 판단을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/ambiguous-contact-accident-fault-ratio-dispute/"
+  },
+  {
     "id": "straight-signal-unprotected-left-turn-fault-90-10",
     "date": "2026-12-28",
     "formattedDate": "2026년 12월 28일",
