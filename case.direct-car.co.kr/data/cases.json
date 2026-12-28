@@ -1,5 +1,59 @@
 [
   {
+    "id": "straight-signal-unprotected-left-turn-fault-90-10",
+    "date": "2026-12-28",
+    "formattedDate": "2026년 12월 28일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7IaQ67O07ZiR7ZqMIC",
+    "sourceLabel": "최신 교통 판례·심의 (아주경제)",
+    "sourceTitle": "손보협회 \"직진신호 비보호 좌회전 차량 사고 과실비율 '80→90%' 상향\" - 아주경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yOENfRVplY2YwdnVjWnZUVHhWNVdHRTlIYUFDUUhGTlI5TkZYdi1EVjJBUEdyblhNMi1PaGZPUTliNVkyclBsMDVObDI0UkE1NURaU3NaTmhrZw?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 직진신호 비보호 좌회전 차량 사고 과실비율 90대 10 상향",
+    "summary": "손해보험협회가 직진신호 시 비보호 좌회전 차량과 직진 차량 간의 사고 과실비율을 기존 80대 20에서 90대 10으로 상향 조정했습니다. 직진 차량의 주의의무보다 비보호 좌회전 차량의 주의의무를 더 엄격히 본 개정 기준의 핵심 쟁점과 대응 팁을 알아봅니다.",
+    "keywords": "비보호좌회전, 직진신호, 과실비율, 손해보험협회, 자동차사고, 과실비율상향, 교통사고판례",
+    "vehicleA": "직진 차량",
+    "faultRatioA": 10,
+    "vehicleB": "비보호 좌회전 차량",
+    "faultRatioB": 90,
+    "diagramType": "left_turn",
+    "diagramCaption": "직진신호 시 직진 차량(A)과 비보호 좌회전 차량(B)의 충돌 사고 도해도",
+    "coreSituation": "녹색 직진신호 시 교차로에 진입하여 비보호 좌회전을 시도하는 차량과 정상 직진하는 차량 간에 발생한 충돌 사고로, 좌회전 차량의 기본 과실이 90%로 상향 적용됩니다.",
+    "insurerTip": "직진 차량의 과실이 10%로 줄어들었으나, 직진 차량 역시 전방주시의무 및 제한속도 준수 여부가 쟁점이 될 수 있으므로 블랙박스 및 속도 분석 자료를 철저히 확보해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "녹색 직진신호 시 비보호 좌회전 차량과 직진 차량의 기본 충돌",
+        "faultRatio": "직진 10% : 좌회전 90%",
+        "insurerTip": "손보협회 개정 기준에 따라 비보호 좌회전 차량의 책임이 대폭 강화되어 기본 90대 10으로 산정됩니다."
+      },
+      {
+        "situation": "직진 차량의 과속 또는 신호위반 요소가 명확한 경우",
+        "faultRatio": "직진 30~50% : 좌회전 50~70%",
+        "insurerTip": "직진 차량이 제한속도를 크게 초과했거나 전방주시를 심각하게 태만히 한 증거가 있다면 직진 차량의 과실이 가중될 수 있습니다."
+      },
+      {
+        "situation": "비보호 좌회전 차량이 꼬리물기나 무리한 진입을 시도한 경우",
+        "faultRatio": "직진 0~10% : 좌회전 100~90%",
+        "insurerTip": "교차로 정체 상황에서 무리하게 선행 차량 뒤를 이어 좌회전을 감행한 경우 좌회전 차량에게 100% 과실이 인정될 가능성도 높습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "직진신호 비보호 좌회전 사고의 변경된 과실비율은 어떻게 되나요?",
+        "answer": "기본적으로 직진 차량 10%, 비보호 좌회전 차량 90도로 비보호 좌회전 차량의 책임이 90%로 상향 조정되었습니다."
+      },
+      {
+        "question": "직진 차량인데 과속을 했다면 과실이 더 늘어나나요?",
+        "answer": "네, 직진 차량이 제한속도를 초과해 과속했거나 전방주시를 현저히 태만히 한 점이 객관적으로 입증되면 직진 차량의 과실 비율이 20~30% 이상으로 늘어날 수 있습니다."
+      },
+      {
+        "question": "비보호 좌회전 사고에서 100대 0 판정이 나오는 경우도 있나요?",
+        "answer": "좌회전 차량이 완전히 무리하게 진입하여 직진 차량이 불가피하게 피할 수 없었던 명백한 상황이라면 직진 차량 0%, 좌회전 차량 100%의 과실이 인정되기도 합니다."
+      }
+    ],
+    "url": "/cases/straight-signal-unprotected-left-turn-fault-90-10/"
+  },
+  {
     "id": "revised-automobile-accident-fault-ratio-standards",
     "date": "2026-12-28",
     "formattedDate": "2026년 12월 28일",
