@@ -1,5 +1,59 @@
 [
   {
+    "id": "car-vs-kickboard-fault-ratio",
+    "date": "2026-12-29",
+    "formattedDate": "2026년 12월 29일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7J6Q64-Z7LCoLe2Cpe",
+    "sourceLabel": "최신 교통 판례·심의 (지디넷코리아)",
+    "sourceTitle": "자동차-킥보도 사고, 38개 과실비율 공개 - 지디넷코리아",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01MVRNRkxsLWJiY2hocWp3LTdqNkFPV0NYVlRNV3VaOF9ZUFlqd29FaHFQSmk1QmF1SzNzcV9zaVhWMXdzXzFQZHdSeGQxdWhOX1R5RVJ3?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 자동차-전동킥보드 사고 38개 과실비율 기준 분석",
+    "summary": "자동차와 전동킥보드 등 개인형 이동장치(PM) 간의 교통사고 증가에 따라 손해보험협회에서 발표한 38개 세부 과실비율 인정기준의 핵심 내용과 사고 유형별 과실 산정 기준을 분석합니다.",
+    "keywords": "자동차 킥보드 사고, 전동킥보드 과실비율, PM 사고 과실기준, 손해보험협회, 킥보드 교통사고",
+    "vehicleA": "자동차",
+    "faultRatioA": 60,
+    "vehicleB": "전동킥보드",
+    "faultRatioB": 40,
+    "diagramType": "crosswalk",
+    "diagramCaption": "자동차 진행 직진 vs 전동킥보드 횡단보도 주행 중 충돌 사고",
+    "coreSituation": "자동차와 전동킥보드 간의 사고에서 전동킥보드는 법적으로 차마에 해당하면서도 보호가 필요한 취약 교통수단으로 분류되어 구체적인 통행 장소와 신호 위반 여부에 따라 과실비율이 크게 달라집니다.",
+    "insurerTip": "전동킥보드 사고는 블랙박스 영상이나 인근 CCTV를 통해 킥보드의 주행 경로(보도 주행, 횡단보도 탑승 주행 등)를 정확히 입증하는 것이 과실 산정에 결정적인 영향을 미칩니다.",
+    "tableRows": [
+      {
+        "situation": "신호등 없는 이면도로 동시 진입 시 기본 과실비율",
+        "faultRatio": "자동차 50% : 전동킥보드 50%",
+        "insurerTip": "시야 확보가 어려운 골목길이나 이면도로에서는 양측 모두의 서행 의무를 강조하여 기본 50대 50에서 출발합니다."
+      },
+      {
+        "situation": "전동킥보드가 횡단보도를 타고 횡단 중 발생한 사고",
+        "faultRatio": "자동차 70% : 전동킥보드 30%",
+        "insurerTip": "킥보드는 원래 횡단보도에서 내려서 끌고 걸어야 하므로, 탑승 주행한 경우 킥보드 측의 과실이 가산됩니다."
+      },
+      {
+        "situation": "전동킥보드의 신호위반 및 무단횡단 사고",
+        "faultRatio": "자동차 20% : 전동킥보드 80%",
+        "insurerTip": "킥보드가 적색신호에 무단횡단하거나 갑자기 튀어나온 경우 자동차 운전자의 회피 불가능성이 인정되면 자동차 과실을 최소화할 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "전동킥보드와 사고가 났을 때 자동차 운전자가 무조건 가해자가 되나요?",
+        "answer": "아닙니다. 킥보드가 신호를 위반하거나 갑자기 무단횡단을 한 경우 등 자동차 운전자가 피할 수 없었던 상황이 입증되면 자동차의 무과실(100대 0) 또는 최소 과실만 인정될 수 있습니다."
+      },
+      {
+        "question": "전동킥보드가 횡단보도를 타고 건너다 사고가 나면 과실이 어떻게 되나요?",
+        "answer": "킥보드는 횡단보도 이용 시 내려서 끌고 걸어야 하는 보행자 지위를 잃고 차마로 취급되므로, 탑승한 채 건너다 발생한 사고는 킥보드 측에 상당한 책임(기본 30% 이상)이 부과됩니다."
+      },
+      {
+        "question": "상대방 전동킥보드 운전자가 청소년(미성년자)인데 합의는 어떻게 하나요?",
+        "answer": "미성년자와의 직접 합의는 법적 효력이 부족할 수 있으므로, 부모 등 법정대리인이나 양측 보험사를 통해 정식으로 손해사정 및 합의 절차를 진행해야 나중에 번거로운 분쟁을 막을 수 있습니다."
+      }
+    ],
+    "url": "/cases/car-vs-kickboard-fault-ratio/"
+  },
+  {
     "id": "ambiguous-contact-accident-fault-ratio-dispute",
     "date": "2026-12-29",
     "formattedDate": "2026년 12월 29일",
