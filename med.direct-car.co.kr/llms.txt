@@ -1,0 +1,13 @@
+# 메디코스트 리포트
+
+> https://med.direct-car.co.kr/ — 비급여 의료·시술 비용 & 실손 청구 가이드. 임플란트, 스마일라식, 도수치료, 체외충격파, MRI, 건강검진 등 비급여 의료·시술 비용 평균가와 건강보험 급여 적용 기준, 세대별 실손보험 청구 체크리스트를 정리하는 의료비 정보 리포트입니다.
+
+## 카테고리
+- 치과·임플란트 (https://med.direct-car.co.kr/#cat-dental)
+- 안과·시력교정 (https://med.direct-car.co.kr/#cat-eye)
+- 정형외과·MRI (https://med.direct-car.co.kr/#cat-ortho)
+- 건강검진·예방접종 (https://med.direct-car.co.kr/#cat-checkup)
+
+## 최신 리포트
+- [2026 라식 라섹 스마일라식 스마일프로 평균 비용과 회복기간 부작용 비교](https://med.direct-car.co.kr/articles/lasik-lasek-smile-cost-recovery-guide/): 2026년 최신 기준 라식, 라섹, 스마일라식, 스마일프로 시술의 평균 비용 범위와 회복 기간, 부작용 및 실손보험 적용 여부를 완벽하게 비교하고 분석합니다.
+- [2026 국산 vs 수입 임플란트 비용 차이 및 뼈이식 추가비용 완벽 가이드](https://med.direct-car.co.kr/articles/dental-implants-cost-comparison-2026/): 오스템·덴티움 등 국산과 스트라우만 등 수입 임플란트의 평균 비용 차이를 분석하고, 상악동거상술 및 뼈이식 추가비용 절약 팁을 안내합니다.

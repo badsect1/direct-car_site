@@ -1,0 +1,62 @@
+name: Auto SEO/GEO Post - Loan & Refinance Guide
+
+on:
+  schedule:
+    # 한국 시간 오전 06:15 (UTC 21:15)
+    - cron: '15 21 * * *'
+    # 한국 시간 오후 12:15 (UTC 03:15)
+    - cron: '15 3 * * *'
+    # 한국 시간 오후 18:15 (UTC 09:15)
+    - cron: '15 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  loan-post-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 저장소 체크아웃
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: ⚙️ Node.js 환경 설정
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 🤖 SEO & GEO 심층 리포트 자동 생성 (loan.direct-car.co.kr)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          node loan.direct-car.co.kr/scripts/generate_post.mjs
+
+      - name: 💾 생성된 리포트 Git 커밋 & 푸시
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add loan.direct-car.co.kr/
+          git commit -m "Auto: loan.direct-car.co.kr post $(date +'%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && break
+            echo "Push retry $i..."
+            sleep 5
+          done
+
+      - name: 🐍 Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 🚀 Hostinger SFTP 서버로 자동 배포 (loan.direct-car.co.kr)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER || '145.79.25.99' }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME || 'u687833262' }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_PORT: '65002'
+          LOAN_REMOTE_DIR: '/home/u687833262/domains/direct-car.co.kr/public_html/loan'
+        run: |
+          pip install paramiko
+          python -u loan.direct-car.co.kr/deploy.py
