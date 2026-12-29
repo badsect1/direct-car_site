@@ -1,5 +1,59 @@
 [
   {
+    "id": "holiday-traffic-accident-fault-ratio",
+    "date": "2026-12-29",
+    "formattedDate": "2026년 12월 29일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7ISkIOyXsO2ctCwg7Z",
+    "sourceLabel": "최신 교통 판례·심의 (아주경제)",
+    "sourceTitle": "설 연휴, 혹시 교통사고 발생했다면 '과실비율' 찾아보세요 - 아주경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YdndGcjZweGZJVDI0bEhiOGNuaFc1MzNrc3NWajBjRzhrLWxYTkNhanZYRFpMODd3RDdhY3g5clNfT1Q5S3FENkw3bkhiaUhETVlfT2d0bC0zMTQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 설 연휴 교통사고 발생 시 올바른 과실비율 확인법",
+    "summary": "설 연휴 기간 급증하는 교통사고에 대비하여 손해보험협회 과실비율 인정기준을 확인하고 분쟁을 예방하는 방법을 알아봅니다.",
+    "keywords": "설연휴교통사고, 과실비율, 손해보험협회, 자동차사고, 과실비율인정기준",
+    "vehicleA": "직진 차량 (A)",
+    "faultRatioA": 50,
+    "vehicleB": "회전 및 변경 차량 (B)",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "설 연휴 교차로 및 혼잡도로 통행 중 발생한 사고",
+    "coreSituation": "설 연휴 장거리 운전과 낯선 도로 주행 중 발생하는 교차로 및 이면도로 사고에서 객관적인 과실비율 산정 기준을 적용하는 것이 쟁점입니다.",
+    "insurerTip": "설 연휴 기간에는 블랙박스 영상이나 목격자 진술 등 객관적 증거 확보가 과실비율 산정에 결정적인 역할을 하므로 현장 보존이 필수적입니다.",
+    "tableRows": [
+      {
+        "situation": "신호등 없는 교차로 동시 진입 사고",
+        "faultRatio": "50 : 50",
+        "insurerTip": "도로의 폭이나 선진입 여부에 따라 기본 과실비율이 달라질 수 있습니다."
+      },
+      {
+        "situation": "방향지시등 미점등 상태의 급변경 사고",
+        "faultRatio": "20 : 80",
+        "insurerTip": "방향지시등 불이행을 입증할 수 있는 블랙박스 영상 확보가 중요합니다."
+      },
+      {
+        "situation": "설 연휴 정체 도로에서의 안전거리 미확보 추돌",
+        "faultRatio": "0 : 100",
+        "insurerTip": "후행 차량의 전방주시 태만 및 안전거리 미확보가 주된 책임입니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "설 연휴에 렌터카로 사고가 났을 때도 과실비율 기준이 동일한가요?",
+        "answer": "네, 사고 차량의 소유 형태(자차 vs 렌터카)와 관계없이 동일한 손해보험협회 과실비율 인정기준이 적용됩니다."
+      },
+      {
+        "question": "상대 보험사가 터무니없는 과실비율을 주장하면 어떻게 해야 하나요?",
+        "answer": "보험사 간 협의가 어려울 경우 손해보험협회 과실비율분쟁심의위원회(분심원)나 소송을 통해 객관적인 판단을 받을 수 있습니다."
+      },
+      {
+        "question": "블랙박스 영상이 없으면 과실비율에 불리한가요?",
+        "answer": "객관적인 증거가 부족할 경우 상대적으로 입증 책임을 다하지 못한 쪽에 불리할 수 있으므로 주변 상가 CCTV나 목격자를 적극적으로 찾아야 합니다."
+      }
+    ],
+    "url": "/cases/holiday-traffic-accident-fault-ratio/"
+  },
+  {
     "id": "car-vs-kickboard-fault-ratio",
     "date": "2026-12-29",
     "formattedDate": "2026년 12월 29일",
