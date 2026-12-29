@@ -1,5 +1,59 @@
 [
   {
+    "id": "unpredictable-rear-end-fault-0-100",
+    "date": "2026-12-30",
+    "formattedDate": "2026년 12월 30일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-7Jq07KCE7J2AIOyYiO",
+    "sourceLabel": "화제 사고 사례 (법률방송뉴스)",
+    "sourceTitle": "운전은 예측 가능하게... 예측 불가능 추돌 사고, 피해 운전자 과실 비율 0% - 법률방송뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDQzlwb1ctcU00SWpVUVAyVHlxZnAyZHJOQ2ZDc3AtS2doSWNBcHhzQ1cwSXZIOElEQnlWU1FvdW1LYjdYX3haa3F6RFB1NktWNUx0Z19OOTNuQjROM2xnUk5SMUQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 예측 불가능한 추돌 사고, 피해 운전자 과실 0% 인정 기준",
+    "summary": "운전은 예측 가능하게 이루어져야 합니다. 선행 차량의 급작스러운 정지나 비정상적인 운행 등 전혀 예측할 수 없는 상황에서 발생한 추돌 사고의 경우, 피해 운전자의 과실 비율은 0%로 산정될 수 있습니다.",
+    "keywords": "추돌사고, 과실비율0, 예측불가능, 피해자과실, 후방추돌, 다이렉트자동차보험",
+    "vehicleA": "피해차량",
+    "faultRatioA": 0,
+    "vehicleB": "가해차량",
+    "faultRatioB": 100,
+    "diagramType": "rear_end",
+    "diagramCaption": "선행 차량의 비정상적 주행 또는 급정차로 인해 후방에서 발생한 추돌 사고",
+    "coreSituation": "정상적으로 주행하던 중 앞차의 예측 불가능한 돌발 행동이나 급정차 등으로 인해 회피할 겨를도 없이 발생한 추돌 사고에서 피해 운전자의 무과실(0%) 인정 여부가 쟁점이 됩니다.",
+    "insurerTip": "상대방 보험사가 '안전거리 미확보'나 '전방주시 의무 위반'을 주장하며 쌍방 과실을 요구할 수 있습니다. 블랙박스 및 주변 CCTV 영상을 통해 사고 당시 앞차의 급제동이나 비정상적 주행이 전혀 예측할 수 없는 상황이었음을 입증하는 것이 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "정상 주행 중 예측 불가능한 전방 차량의 급정지 충돌",
+        "faultRatio": "피해차 0% : 가해차 100%",
+        "insurerTip": "피해 운전자가 전방 주시를 철저히 했음에도 불구하고 물리적으로 회피가 불가능했음을 블랙박스로 증명합니다."
+      },
+      {
+        "situation": "가해 차량의 고의 급제동(보복운전) 또는 무단 정차",
+        "faultRatio": "피해차 0% : 가해차 100%",
+        "insurerTip": "전방 사고 유발 원인이 상대방의 난폭운전이나 고의적인 급제동에 있다면 피해자 과실은 0%가 적용됩니다."
+      },
+      {
+        "situation": "야간 스텔스 차량 또는 고속도로 무단 정차 추돌",
+        "faultRatio": "피해차 0% : 가해차 100%",
+        "insurerTip": "등화 장치를 켜지 않거나 고속도로 본선에 비상등 없이 정차한 경우 전방 인지가 불가능하므로 무과실 주장이 가능합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "앞차가 갑자기 급정거해서 추돌했는데 무과실이 가능할까요?",
+        "answer": "앞차가 정당한 사유 없이 고의적이거나 비정상적으로 급정거하여 후행 차량이 물리적으로 제동할 수 없었던 상황이 입증된다면 피해 운전자 과실 0%를 인정받을 수 있습니다."
+      },
+      {
+        "question": "보험사에서 무조건 안전거리 미확보로 과실을 잡으려고 합니다. 어떻게 해야 하나요?",
+        "answer": "상대방의 돌발 행동(무단 정차, 고의 급제동, 스텔스 주행 등)을 입증할 수 있는 블랙박스 영상이나 목격자 진술을 확보하여 방어 운전의 한계를 주장해야 합니다."
+      },
+      {
+        "question": "과실비율 100대 0을 받으면 향후 보험료 할증은 어떻게 되나요?",
+        "answer": "과실비율이 100대 0(무과실)로 확정될 경우, 피해 차량 운전자는 사고로 인한 보험료 할증 적용을 받지 않으며 상대방 보험사로부터 전액 수리비를 보상받게 됩니다."
+      }
+    ],
+    "url": "/cases/unpredictable-rear-end-fault-0-100/"
+  },
+  {
     "id": "holiday-traffic-accident-fault-ratio",
     "date": "2026-12-29",
     "formattedDate": "2026년 12월 29일",
