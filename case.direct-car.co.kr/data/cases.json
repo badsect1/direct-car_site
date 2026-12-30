@@ -1,5 +1,59 @@
 [
   {
+    "id": "unprotected-left-turn-fault-100",
+    "date": "2026-12-30",
+    "formattedDate": "2026년 12월 30일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-Iuu5hOuztO2YuCDsoo",
+    "sourceLabel": "최신 교통 판례·심의 (뉴데일리 경제)",
+    "sourceTitle": "\"비보호 좌회전 주의하세요\"… 과실비율 80%→100% 상향 - 뉴데일리 경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yLUlaRVBIblRWRUdMeEJqd3NmYklLRzdmckYtX3dLT2gxVnA4QXZhdmtsUmd0enVOd09WR0Z1eEROLTNNWm5sRU80dkNMbGpDQzluNWw1NVdZT3REZV9hdlBzWjlybGVCam9lU1VGSVlNSWNCZEhQdHN3QdIBgAFBVV95cUxQLWh5YXgxMTk1X1JXTXkyUS0tX3o3UnBHZXR5R2tsV2x2QnpBdm1ZYk1vUlFrS1pTa1NsZ3FHVS1nM3JJZGJVZk1ISkFGNUczTDlwU196VGZxY3kzR0NLc3pxTnNHWnZoY3JqUGZRQjhXQXpYa0NVTDlvOHljdW5BaQ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 비보호 좌회전 교통사고 과실비율 80%에서 100% 상향 검토 및 쟁점",
+    "summary": "최근 비보호 좌회전 사고 시 직진 차량의 과실을 기존 80%에서 100%로 상향 적용하는 경향이 강화되면서, 운전자들의 주의가 요구되고 있습니다. 이번 리포트에서는 비보호 좌회전 사고의 주요 쟁점과 과실비율 산정 기준을 분석합니다.",
+    "keywords": "비보호좌회전, 과실비율, 교통사고, 손해보험협회, 직진차량, 100대0",
+    "vehicleA": "비보호 좌회전 차량 (A)",
+    "faultRatioA": 100,
+    "vehicleB": "정상 직진 차량 (B)",
+    "faultRatioB": 0,
+    "diagramType": "left_turn",
+    "diagramCaption": "녹색신호 시 직진 차량(B)과 신호위반 또는 무리한 비보호 좌회전 차량(A)의 충돌 사고",
+    "coreSituation": "비보호 좌회전 구역에서 반대편 직진 차량의 주행을 방해하거나 안전을 확인하지 않고 좌회전을 시도하다 발생한 사고로, 좌회전 차량의 전적인 책임이 인정되는 추세입니다.",
+    "insurerTip": "블랙박스 영상을 통해 직진 차량의 과속 여부, 신호 위반 여부를 철저히 입증하고 비보호 좌회전 차량의 주의 의무 위반을 부각해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 비보호 좌회전 신호 충돌 사고",
+        "faultRatio": "A 100 : B 0",
+        "insurerTip": "직진 차량이 녹색 신호에 따라 정상 주행 중이었음을 블랙박스로 입증하는 것이 핵심입니다."
+      },
+      {
+        "situation": "비보호 좌회전 차량이 미리 교차로에 진입해 대기 중이었던 경우",
+        "faultRatio": "A 80 : B 20",
+        "insurerTip": "선진입 사실이 객관적으로 증명될 경우 일부 과실 조정을 주장할 수 있습니다."
+      },
+      {
+        "situation": "직진 차량의 과속 및 전방 주시 태만이 함께 경합한 경우",
+        "faultRatio": "A 70 : B 30",
+        "insurerTip": "직진 차량의 제한속도 초과 데이터가 있다면 상대방 과실을 추가로 끌어낼 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "비보호 좌회전 사고에서 무과실(100대 0)을 받으려면 어떤 증거가 필요한가요?",
+        "answer": "상대방이 안전을 확인하지 않고 무리하게 좌회전한 사실과 본인(직진 차량)이 녹색 신호에 따라 정상 주행했음을 보여주는 선명한 블랙박스 영상이 가장 결정적인 증거입니다."
+      },
+      {
+        "question": "상대방 보험사에서 무과실을 인정하지 않고 80대 20을 주장하면 어떻게 해야 하나요?",
+        "answer": "손해보험협회 과실비율분쟁심의위원회(분심원)나 소송을 통해 최근 판례 경향을 바탕으로 직진 차량의 피할 수 없었던 상황을 주장하며 적극 대응해야 합니다."
+      },
+      {
+        "question": "비보호 좌회전 차량이 이미 교차로 안에 들어와 있었어도 직진 차량이 무과실일 수 있나요?",
+        "answer": "좌회전 차량이 미리 진입해 있었더라도 직진 차량의 주행을 방해할 정도로 급작스럽게 진입했거나 시야가 제한된 상태였다면 여전히 좌회전 차량의 주된 책임이 인정됩니다."
+      }
+    ],
+    "url": "/cases/unprotected-left-turn-fault-100/"
+  },
+  {
     "id": "unpredictable-rear-end-fault-0-100",
     "date": "2026-12-30",
     "formattedDate": "2026년 12월 30일",
