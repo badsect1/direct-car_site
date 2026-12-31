@@ -1,5 +1,59 @@
 [
   {
+    "id": "straight-signal-unprotected-left-turn-fault-100",
+    "date": "2027-01-01",
+    "formattedDate": "2027년 1월 1일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7KeB7KeE7Iug7Zi4IO",
+    "sourceLabel": "최신 교통 판례·심의 (데일리안)",
+    "sourceTitle": "직진신호 중 비보호 좌회전 사고 시 과실비율 100%까지 가능 - 데일리안",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNXZWbjh0MGFvVHFlWFpNckVYTDlQN2hKWXB4cXZRdEhiYkhaeDBoS3VSRGViX1pPZm9KN3pqU29adW5KeDdhNzJMaUMtN3FDa0x3QWo1clBEUUpQeWVuNEtjTXo3MFJqOXZmRWt3dldORE5tVU5pLWVULUo4Q1hmZGRDY09YRWNWTmRSeTY1MDdyYXB4LVNNeHJpcXhSd0p3d2FWWXd0Z1dFMDVONHJ3TjBzckc0bVdCSFo2MnBCUjVnUFNLSGFZNzNBSlYxcTFXTU1yTTI4cmljWnBUc2l1Y25SNEdTTzNqSkVHYV8yQ0NrV0hDbnVhZlduOXBSTnRzbWltb2ZIX3pjU000?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 직진신호 중 비보호 좌회전 사고, 과실비율 100% 가능할까",
+    "summary": "직진신호 시 비보호 좌회전 차량과 직진 차량 간의 사고에서 직진 차량의 예측 불가능성이 인정될 경우 비보호 좌회전 차량의 과실이 100%까지 적용될 수 있는 최신 쟁점을 분석합니다.",
+    "keywords": "비보호좌회전, 직진신호사고, 과실비율100대0, 교통사고과실비율, 다이렉트자동차보험",
+    "vehicleA": "비보호 좌회전 차량",
+    "faultRatioA": 100,
+    "vehicleB": "직진 신호 차량",
+    "faultRatioB": 0,
+    "diagramType": "left_turn",
+    "diagramCaption": "직진신호 중 비보호 좌회전 차량(A)과 정상 직진 차량(B) 충돌 사고",
+    "coreSituation": "녹색 직진 신호에 교차로에 진입해 직진하던 중, 대향차로에서 비보호 좌회전을 시도하던 차량과 충돌한 사고에서 직진 차량의 회피 가능 여부가 최대 쟁점이 됩니다.",
+    "insurerTip": "직진 차량 운전자가 신호를 준수하고 주행했더라도 전방 주시 의무 위반이나 과속 여부가 쟁점이 될 수 있으므로, 블랙박스 및 주변 CCTV를 통해 상대방의 돌발 진입을 입증하는 것이 핵심입니다.",
+    "tableRows": [
+      {
+        "situation": "기본 비보호 좌회전 사고 (직진 차량 정상 신호 주행)",
+        "faultRatio": "A 80% : B 20%",
+        "insurerTip": "비보호 좌회전은 신호위반은 아니나 교차로 통행방법 위반 성격이 있어 기본적으로 좌회전 차량의 과실이 훨씬 높습니다."
+      },
+      {
+        "situation": "직진 차량의 과속 또는 전방 주시 태만이 인정되는 경우",
+        "faultRatio": "A 70% ~ 80% : B 20% ~ 30%",
+        "insurerTip": "직진 차량이 제한속도를 초과했거나 충분히 제동할 수 있었음에도 방심한 경우 일부 과실이 산정될 수 있습니다."
+      },
+      {
+        "situation": "사각지대 또는 무리한 돌발 꺾기로 직진 차량이 피하기 불가능했던 경우",
+        "faultRatio": "A 100% : B 0%",
+        "insurerTip": "직진 차량으로서는 도저히 예측하거나 피할 수 없는 상황이었다면 판례상 100대 0(피해 차량 무과실)이 인정될 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "직진신호에 비보호 좌회전하다 사고가 나면 무조건 좌회전 차량 과실이 큰가요?",
+        "answer": "네, 비보호 좌회전은 직진 차량에게 통행 우선권이 있으므로 기본적으로 좌회전 차량의 과실이 80% 이상으로 높게 책정됩니다."
+      },
+      {
+        "question": "직진 차량인데 과실 0%를 인정받으려면 어떻게 해야 하나요?",
+        "answer": "상대 차량이 갑자기 튀어나와 물리적으로 피할 수 없었음을 블랙박스 영상(전방 및 측면)을 통해 입증해야 합니다. 신호 준수와 방어운전 불가능성이 핵심입니다."
+      },
+      {
+        "question": "상대 보험사에서 쌍방 과실을 주장하며 8대 2나 7대 3을 요구합니다. 어떻게 대응하죠?",
+        "answer": "보험사 기본 약관이나 도해도에만 의존하지 마시고, 최근 판례 중 직진 차량의 무과실을 인정한 사례들을 참고하여 손해보험협회 분쟁조정(분심위)이나 소송을 검토하시는 것이 유리합니다."
+      }
+    ],
+    "url": "/cases/straight-signal-unprotected-left-turn-fault-100/"
+  },
+  {
     "id": "highway-entry-direction-indicator-rear-end-fault",
     "date": "2026-12-31",
     "formattedDate": "2026년 12월 31일",
