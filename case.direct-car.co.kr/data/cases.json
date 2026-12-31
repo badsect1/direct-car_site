@@ -1,5 +1,59 @@
 [
   {
+    "id": "highway-entry-direction-indicator-rear-end-fault",
+    "date": "2026-12-31",
+    "formattedDate": "2026년 12월 31일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-6rOg7IaN64-E66GcIO",
+    "sourceLabel": "화제 사고 사례 (법률방송뉴스)",
+    "sourceTitle": "고속도로 진입로서 깜빡이 켜고 바로 진입하다 추돌... 과실비율은 - 법률방송뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTk9KREI3TW5EMjJfYlQzUE83Qk1DaFlGZU1jV0E4YU9rM0Z5WHpGVnNacjdQSVJTbWpORFFoTTVLOEVUZDZ6VnZvbjUtT0RfUHlHS0pESWowbGZKbmpoM1htRmc?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 고속도로 진입로 깜빡이 켜고 바로 진입하다 추돌한 사고 과실비율",
+    "summary": "고속도로 진입로에서 방향지시등을 켜고 곧바로 본선에 진입하거나 합류하다가 뒤따르던 차량과 추돌한 교통사고의 과실비율 쟁점과 보험사 대응 요령을 분석합니다.",
+    "keywords": "고속도로 진입, 깜빡이, 차선변경, 추돌사고, 과실비율, 합류도로, 방향지시등",
+    "vehicleA": "진입 차량",
+    "faultRatioA": 70,
+    "vehicleB": "직진 본선 차량",
+    "faultRatioB": 30,
+    "diagramType": "lane_change",
+    "diagramCaption": "고속도로 진입로 합류 구간에서 진입 차량(A)과 직진 본선 차량(B)의 추돌 사고",
+    "coreSituation": "고속도로 진입로에서 방향지시등을 켜고 안전거리를 확보하지 않은 채 곧바로 본선 차선으로 진입하는 과정에서 후속 직진 차량과 충돌한 사고입니다.",
+    "insurerTip": "진입 차량이 방향지시등을 켰더라도 안전거리 미확보 및 급진입의 책임이 크므로 기본 과실비율에서 본선 차량의 속도 및 전방주시 의무 위반 여부를 함께 따져보아야 합니다.",
+    "tableRows": [
+      {
+        "situation": "고속도로 진입로에서 방향지시등 점등 후 즉시 진입하여 발생한 기본 추돌 사고",
+        "faultRatio": "70 : 30",
+        "insurerTip": "진입 차량(A)의 급격한 진입으로 인한 기본 과실을 70%로 적용하며, 직진 차량(B)의 방어운전 의무에 따라 30%의 과실이 산정됩니다."
+      },
+      {
+        "situation": "진입 차량이 방향지시등을 켜지 않거나 실선 구간에서 무리하게 끼어든 경우",
+        "faultRatio": "80 ~ 90 : 20 ~ 10",
+        "insurerTip": "방향지시등 미점등 또는 실선 구간 차선위반(금지 위반)이 입증될 경우 진입 차량의 기본 과실이 10~20% 가산될 수 있습니다."
+      },
+      {
+        "situation": "직진 차량이 과속 상태였거나 전방 주시를 현저히 태만히 하여 회피가 불가능했던 경우",
+        "faultRatio": "50 ~ 60 : 50 ~ 40",
+        "insurerTip": "본선 직진 차량의 과속(제한속도 초과)이나 전방주시 태만이 블랙박스나 사고 데이터로 입증되면 직진 차량의 과실이 상향 조정될 수 있습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "고속도로 진입할 때 깜빡이를 켜고 들어갔는데도 제 과실이 더 크나요?",
+        "answer": "네, 방향지시등을 켰다 하더라도 안전거리를 확보하지 않고 급하게 진입하여 후속 직진 차량과 추돌했다면 진입 차량의 기본 과실이 70% 이상으로 높게 산정됩니다."
+      },
+      {
+        "question": "본선 주행 중이었는데 합류 차량이 갑자기 들어왔습니다. 100대 0은 불가능한가요?",
+        "answer": "고속도로 합류 구간 특성상 본선 운전자에게도 전방 주시 및 방어 운전 의무가 주어지므로, 피할 수 없는 사고였다는 점이 블랙박스 등으로 명백히 입증되지 않는 한 전형적인 100대 0 판정을 받기는 현실적으로 어렵습니다."
+      },
+      {
+        "question": "상대방이 실선 구간에서 무리하게 끼어들었는데 과실비율에 영향이 있나요?",
+        "answer": "진입 금지 구역인 실선 구간에서의 차선 변경이나 끼어들기는 상대방의 중과실 또는 명백한 법규 위반 사항에 해당하므로, 귀하의 과실을 낮추고 상대방의 과실을 10~20% 더 가중시킬 수 있는 결정적인 요소가 됩니다."
+      }
+    ],
+    "url": "/cases/highway-entry-direction-indicator-rear-end-fault/"
+  },
+  {
     "id": "lane-change-accident-fault-ratio",
     "date": "2026-12-31",
     "formattedDate": "2026년 12월 31일",
