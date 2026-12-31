@@ -1,5 +1,59 @@
 [
   {
+    "id": "lane-change-accident-fault-ratio",
+    "date": "2026-12-31",
+    "formattedDate": "2026년 12월 31일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-6rWQ7Ya17IKs6rOgIO",
+    "sourceLabel": "최신 교통 판례·심의 (www.ebn.co.kr)",
+    "sourceTitle": "교통사고 과실비율 평소보다 22% 급증…차선변경·끼어들기 골머리 - www.ebn.co.kr",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9POHdMQzNXU3FWVVFvWWlVTTVsbV9YNmtwRS0za2ZGcXc1RTNYdzNSdjdCLTlTajJFTW5yWmJQNTN2eDNwQlNJUjlqLXBoRjNqU1paOWEySzJ6S3Vhd0lNdWIydkRhT0U?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 차선변경 및 끼어들기 교통사고 과실비율 급증 원인과 대응",
+    "summary": "최근 차선변경과 무리한 끼어들기로 인한 교통사고 과실비율 분쟁이 평소 대비 22% 급증하면서 운전자들의 골머리를 앓게 하고 있습니다. 변경 신호 불이행과 급가속 등 주요 가감 요소에 따른 과실 비율과 실전 대응 전략을 알아봅니다.",
+    "keywords": "차선변경 교통사고, 끼어들기 과실비율, 방향지시등 미점등, 자동차보험 과실비율 분쟁, 손해보험협회 기준",
+    "vehicleA": "직진 차량",
+    "faultRatioA": 30,
+    "vehicleB": "변경·끼어들기 차량",
+    "faultRatioB": 70,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일 방향으로 주행 중 차선 변경 차량(B)과 직진 차량(A) 간의 측면 충돌 사고",
+    "coreSituation": "동일 방향 도로에서 주행 중인 차량이 급하게 차선을 변경하거나 끼어들기를 시도하다가 직진하던 후행 차량과 충돌한 사고에서 양측의 과실비율 산정 및 분쟁 해결 방법",
+    "insurerTip": "차선변경 사고는 블랙박스 영상 속 상대 차량의 방향지시등 점등 여부와 변경 시점(실선 침범 등)이 과실비율을 결정짓는 핵심 증거입니다. 사고 직후 원본 영상을 확보하고 상대방의 급차선 변경을 입증하는 데 집중해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "일반적인 동일 방향 차선변경 충돌 사고 (기본 과실)",
+        "faultRatio": "직진 30 : 변경 70",
+        "insurerTip": "양측 모두 전방 주시 의무를 위반했으나 선행 차선변경 차량의 주의 의무가 더 크게 인정됩니다."
+      },
+      {
+        "situation": "변경 차량이 방향지시등을 켜지 않거나 급작스럽게 진입한 경우",
+        "faultRatio": "직진 20 : 변경 80",
+        "insurerTip": "방향지시등 미점등은 과실비율을 10% 이상 가중시키는 주요 요인이므로 블박 영상으로 반드시 입증하세요."
+      },
+      {
+        "situation": "실선 구간에서 무리하게 끼어들기를 시도하다 발생한 사고",
+        "faultRatio": "직진 10 ~ 20 : 변경 80 ~ 90",
+        "insurerTip": "교차로 직전이나 터널 등 실선 구간에서의 변경은 중대한 법규 위반으로 변경 차량의 과실이 대폭 상승합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "차선변경 사고인데 상대방이 깜빡이를 켰다고 주장합니다. 어떻게 입증하나요?",
+        "answer": "블랙박스 영상의 화질이 선명하지 않다면 후방 카메라나 주변 차량의 블랙박스 영상을 추가로 확보해야 합니다. 상대방이 깜빡이를 켰더라도 진입 직전이거나 너무 늦게 켰다면 미점등과 동일하게 취급될 수 있습니다."
+      },
+      {
+        "question": "실선에서 끼어든 차량과 부딪쳤는데 100대 0 주장이 가능한가요?",
+        "answer": "실선 차선변경은 명백한 법규 위반이지만, 직진 차량에게도 전방 주시 의무가 있으므로 대다수의 판례와 분심위에서는 100대 0을 쉽게 인정하지 않습니다. 다만 직진 차량이 피할 수 없는 절대적인 불가항력 상황이었다면 100대 0 주장이 가능할 수 있습니다."
+      },
+      {
+        "question": "방향지시등을 켜고 정상 진입 중이었는데 뒤에서 박았습니다. 제 과실이 더 큰가요?",
+        "answer": "안전 거리가 확보된 상태에서 방향지시등을 켜고 정상적으로 차선을 변경하는 도중 후행 직진 차량이 속도를 줄이지 않고 추돌했다면, 후행 직진 차량의 과실이 더 높게 산정될 수 있습니다."
+      }
+    ],
+    "url": "/cases/lane-change-accident-fault-ratio/"
+  },
+  {
     "id": "unprotected-left-turn-fault-100",
     "date": "2026-12-30",
     "formattedDate": "2026년 12월 30일",
