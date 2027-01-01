@@ -1,5 +1,59 @@
 [
   {
+    "id": "apartment-parking-door-opening-fault-ratio",
+    "date": "2027-01-01",
+    "formattedDate": "2027년 1월 1일",
+    "category": "community",
+    "categoryName": "화제 사고 유형",
+    "sourceId": "community-IuqxsOq4sOyEnCDrrL",
+    "sourceLabel": "화제 사고 사례 (법률방송뉴스)",
+    "sourceTitle": "\"거기서 문을 벌컥 열고 나오면 어떡하라고\"... 아파트 주차장 개문사고 과실 비율 - 법률방송뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtVHF1WVZmZHdzTy1LUlAzM3o0SlcyLVhqcnVrZ0RYeWxiejZyc0ktSVc0WGVfaURGWDl4T1pRTUt2UkNjTTc4cnRpWVhFWDNXVDZwbkswaFpsZ19jRDVOVHlDUUk?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 아파트 주차장 개문사고 과실 비율과 책임 공방",
+    "summary": "아파트 주차장에서 갑자기 차량 문을 열어 발생하는 이른바 개문사고의 과실비율 산정 기준과 보험사 분쟁 해결 팁을 알아봅니다.",
+    "keywords": "아파트주차장, 개문사고, 문짝개방사고, 과실비율, 자동차보험, 손해보험협회",
+    "vehicleA": "주행 차량",
+    "faultRatioA": 70,
+    "vehicleB": "정차·주차 후 개문 차량",
+    "faultRatioB": 30,
+    "diagramType": "parking_lot",
+    "diagramCaption": "주차된 차량이 갑자기 문을 열 때 주행 중인 차량이 충돌한 사고",
+    "coreSituation": "아파트 주차장 등에서 주차 또는 정차 중인 차량의 탑승자가 후사경 등을 통해 안전을 살피지 않고 문을 급히 열어, 뒤에서 진행하던 차량과 충돌하는 사고가 발생했을 때의 과실비율 산정 기준",
+    "insurerTip": "개문사고의 경우 문을 연 차량(B차량)의 과실이 기본적으로 높게 산정되나, 주행 차량(A차량)의 전방주시 태만이나 과속 여부에 따라 과실비율이 가감될 수 있으므로 블랙박스 및 주변 CCTV 영상을 확보하는 것이 중요합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 상황: 주차 차량이 안전 확인 없이 문을 열어 진행 차량과 충돌한 경우",
+        "faultRatio": "A차량 30% : B차량 70%",
+        "insurerTip": "문짝을 연 차량의 주의의무 위반을 크게 보아 기본적으로 B차량의 과실이 더 높게 책정됩니다."
+      },
+      {
+        "situation": "수정 요소: 주행 차량이 제한속도를 초과하였거나 전방주시 의무를 현저히 위반한 경우",
+        "faultRatio": "A차량 40~50% : B차량 50~60%",
+        "insurerTip": "주행 차량의 과실이 가중될 수 있으므로 블랙박스 속도 분석 및 사고 당시 주행 상태를 입증해야 합니다."
+      },
+      {
+        "situation": "수정 요소: 주차 차량이 비상등이나 방향지시등을 켜고 승하차를 미리 예고했던 경우",
+        "faultRatio": "A차량 20~30% : B차량 70~80%",
+        "insurerTip": "정차 상태와 승하차 신호 여부가 과실 판단의 주요 쟁점이 되며, 목격자 진술이나 블랙박스 음성 녹음이 유용합니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "주차된 차가 갑자기 문을 열어 부딪혔는데 제 과실도 나오나요?",
+        "answer": "네, 주행 중인 차량이라도 전방주시 의무 및 방어운전 책임이 있으므로 통상 20~30% 안팎의 기본 과실이 산정될 수 있습니다."
+      },
+      {
+        "question": "아파트 주차장은 도로교통법이 적용되지 않나요?",
+        "answer": "아파트 단지 내 통행로는 도로에 해당하지 않는 경우가 많으나, 민사상 손해배상 책임 및 과실비율 산정 시에는 유사한 주의의무 기준이 적용됩니다."
+      },
+      {
+        "question": "상대방이 과실 100%를 인정하지 않는데 어떻게 해야 하나요?",
+        "answer": "상대방 보험사와 합의가 어려운 경우 손해보험협회 과실비율분쟁심의위원회에 조정을 신청하거나 소송을 통해 정확한 판정을 받을 수 있습니다."
+      }
+    ],
+    "url": "/cases/apartment-parking-door-opening-fault-ratio/"
+  },
+  {
     "id": "car-accident-responsibility-public-vs-system",
     "date": "2027-01-01",
     "formattedDate": "2027년 1월 1일",
