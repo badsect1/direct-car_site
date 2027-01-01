@@ -1,5 +1,59 @@
 [
   {
+    "id": "insurance-association-fault-ratio-blind-spot",
+    "date": "2027-01-02",
+    "formattedDate": "2027년 1월 2일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-67aE7J-BIDE166eM6r",
+    "sourceLabel": "최신 교통 판례·심의 (AP신문)",
+    "sourceTitle": "분쟁 15만건의 경고…손보협 ‘과실도표’, 금감원 기조 ‘사각지대’ - AP신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mNVNncm1tYXNZekR3S2xYYnVHeFZKRWt2RkF4cldNNmtGUzVrZkJhYi1FaGFCVS1vQlhnN1FtRXFhUy16LXVfUjJKMlBLR3RhM3FXa09uWGxmT1lsbk1TRi1jNVBub2h40gFsQVVfeXFMTXEwYVJfTWd1bTE1a2ZOUEJ6c0RtaDZRYnFmb1FzTTZ6eXpDc1djbDItazFqZGxWUGRzWl9CZ3AxUWU2SnhJRzJtQ3hoNUFILVNyTy15TE9BQm9DTmxINi1FZmFqSVB5aUcwdEpC?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 손보협회 과실도표와 금융당국 기조의 사각지대",
+    "summary": "연간 15만 건에 달하는 교통사고 과실분쟁 속에서 손해보험협회 과실비율 인정기준 도표와 금융감독원의 소비자 권익 보호 기조 사이에 존재하는 제도적 사각지대와 쟁점을 분석합니다.",
+    "keywords": "과실비율, 손해보험협회, 과실도표, 교통사고분쟁, 금융감독원, 과실비율인정기준",
+    "vehicleA": "손보협회 과실도표",
+    "faultRatioA": 50,
+    "vehicleB": "현실적 사고 기준",
+    "faultRatioB": 50,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "손보협회 과실도표와 실제 사고 현장의 기준 차이로 인한 과실비율 공방 상황",
+    "coreSituation": "연간 15만 건을 넘어서는 교통사고 과실 분쟁 속에서, 손해보험협회 과실비율 인정기준 도표가 급변하는 도로 환경과 금융당국의 소비자 중심 기조를 제대로 따라가지 못해 발생하는 사각지대와 쟁점을 짚어봅니다.",
+    "insurerTip": "손보협회 과실도표는 획일적인 기준으로 활용되므로, 실제 사고 시 블랙박스나 주변 CCTV 영상을 통해 구체적인 예견 가능성과 회피 가능성을 적극 입증해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "손보협회 기본 과실도표 적용 기준",
+        "faultRatio": "50 : 50",
+        "insurerTip": "전형적인 정형화된 사고 유형에만 초점이 맞춰져 있어 개별 사고의 특수성이 반영되기 어렵습니다."
+      },
+      {
+        "situation": "가해 차량의 일방적 과실 주장 및 도표 맹신",
+        "faultRatio": "70 : 30",
+        "insurerTip": "상대방 보험사가 무조건 과실도표 기준만 내세울 경우, 법원 판례나 최근 분조조정위 결정례를 근거로 반박해야 합니다."
+      },
+      {
+        "situation": "운전자의 실제 예견 가능성 및 회피 가능성 입증",
+        "faultRatio": "100 : 0 또는 80 : 20",
+        "insurerTip": "금감원의 소비자 보호 기조에 맞춰 블랙박스 녹화본을 통해 상대방의 위법 행위를 명확히 입증하여 과실비율을 조정받습니다."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "손해보험협회 과실도표는 법적 강제력이 있나요?",
+        "answer": "아닙니다. 과실도표는 보험사들이 과실 산정을 편하게 하기 위해 만든 기준일 뿐, 법원이나 수사기관을 기속하는 절대적 법적 구속력은 없습니다. 실제 소송에서는 구체적인 사실관계가 우선됩니다."
+      },
+      {
+        "question": "보험사가 과실도표만 주장하며 합의를 강요할 때 어떻게 해야 하나요?",
+        "answer": "도표상의 기준을 맹신하는지 따져 묻고, 사고 당시의 블랙박스 영상이나 목격자 진술을 통해 상대방의 전방주시 태만이나 법규 위반 등 구체적인 수정 요소를 적극적으로 주장해야 합니다."
+      },
+      {
+        "question": "금감원의 소비자 보호 기조가 과실비율 분쟁에 어떤 영향을 주나요?",
+        "answer": "금감원은 획일적인 과실 산정 관행에서 벗어나 사고 당사자 간의 실질적인 책임과 형평성을 강조하고 있어, 피해자 입장에서 억울한 과실을 바로잡을 수 있는 여지가 점차 확대되고 있습니다."
+      }
+    ],
+    "url": "/cases/insurance-association-fault-ratio-blind-spot/"
+  },
+  {
     "id": "apartment-parking-door-opening-fault-ratio",
     "date": "2027-01-01",
     "formattedDate": "2027년 1월 1일",
