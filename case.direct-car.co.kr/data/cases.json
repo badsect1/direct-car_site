@@ -1,5 +1,59 @@
 [
   {
+    "id": "car-accident-responsibility-public-vs-system",
+    "date": "2027-01-01",
+    "formattedDate": "2027년 1월 1일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7J6Q64-Z7LCo7IKs6r",
+    "sourceLabel": "최신 교통 판례·심의 (한국보험신문)",
+    "sourceTitle": "자동차사고 책임 판단, 국민 눈높이와 제도 기준 엇갈려 - 한국보험신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ETllsMHZkSGZ4U2ZrUDJUMEcwSXpzeUp3dXpQN3dCSFdvNDFlM09iMGY4a2FzaGZiLWtkWmp4SmxQa3BFOFhxa0RzN3FrR05HZXNqNFlyWmxKVXBRN0xZUFUzS1lOVWNjbTJn0gFvQVVfeXFMTmNxWFFOeGtrME1aVzBmdzYwRWQ1di1zM2YwZjRmVXVReUczNjM5ZVlJLXdOT0E0eFVFb1M2S2R4TFFGT3QxUlNyOWdyaDlQUHdsUHgwOHh3YXM4d050SVMzUFBjaTFXTklsWC0zOGJJ?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 자동차사고 책임 판단, 국민 눈높이와 제도 기준의 괴리",
+    "summary": "자동차사고 책임 판단 기준과 국민 법감정 간의 괴리를 분석하고, 과실비율 산정 시 주요 쟁점과 실무적 대응 방안을 살펴봅니다.",
+    "keywords": "자동차사고, 과실비율, 손해보험협회, 과실비율 인정기준, 교통사고 판례, 법감정",
+    "vehicleA": "피해차량",
+    "faultRatioA": 30,
+    "vehicleB": "가해차량",
+    "faultRatioB": 70,
+    "diagramType": "intersection_signal",
+    "diagramCaption": "자동차사고 발생 시 국민 눈높이와 제도 기준 간의 과실비율 산정 쟁점",
+    "coreSituation": "자동차사고 발생 시 손해보험협회 과실비율 인정기준 및 법원 판결과 일반 운전자가 느끼는 국민 눈높이(법감정) 사이에 발생하는 괴리와 과실 산정 공방 상황",
+    "insurerTip": "보험사 과실비율 산정 기준(분심위 등)이 일반 국민의 상식과 다를 경우, 블랙박스 및 주변 CCTV 등 객관적 증거를 바탕으로 적극적인 소송이나 분쟁조정을 고려해야 합니다.",
+    "tableRows": [
+      {
+        "situation": "기본 과실비율 적용 (손해보험협회 기준)",
+        "faultRatio": "A차량 30% : B차량 70%",
+        "insurerTip": "일반적인 도심 교차로 및 차선변경 사고의 표준 과실비율로, 양측 주장이 엇갈릴 때 기본 지표가 됩니다."
+      },
+      {
+        "situation": "상대방의 전적인 과실(100:0)을 주장하는 경우",
+        "faultRatio": "A차량 0% : B차량 100%",
+        "insurerTip": "피해 운전자가 회피 불가능한 사고임을 입증하는 블랙박스 영상이나 상대방의 10과실(신호위반, 중앙선침범 등) 증거 확보가 필수적입니다."
+      },
+      {
+        "situation": "국민 눈높이와 제도 기준의 괴리로 분쟁 심화 시",
+        "faultRatio": "조율 중 또는 소송 진행",
+        "insurerTip": "보험사의 일방적인 과실비율 수용을 강요받기보다는 객관적인 법원 판례 성향을 파악하고 손해사정사 자문 등을 활용하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "보험사가 제시하는 과실비율이 부당하다고 느껴질 때는 어떻게 해야 하나요?",
+        "answer": "보험사의 과실비율은 절대적인 법적 구속력이 없습니다. 객관적인 블랙박스 영상, 목격자 진술, 현장 사진 등을 바탕으로 재심사를 요청하거나 손해보험협회 분쟁조정심의위원회(분심위) 또는 법원 소송을 통해 정당한 과실비를 다툴 수 있습니다."
+      },
+      {
+        "question": "국민 눈높이와 제도 기준이 차이나는 이유는 무엇인가요?",
+        "answer": "제도적 기준은 도로교통법상의 주의의무와 과거 수많은 판례를 바탕으로 쌍방의 과실 정도를 수치화한 것이나, 운전자는 피해의 억울함에 초점을 맞추기 때문에 체감상 괴리가 발생합니다."
+      },
+      {
+        "question": "완벽한 회피 불가능 사고인데도 과실이 잡히는 경우가 있나요?",
+        "answer": "안전거리 미확보나 전방주시 의무 등 복합적인 요인이 작용해 100대 0 판정을 받기 어려운 경우가 존재합니다. 이를 뒤집기 위해서는 상대방의 일방적 과실을 입증할 명백한 증거가 필수적입니다."
+      }
+    ],
+    "url": "/cases/car-accident-responsibility-public-vs-system/"
+  },
+  {
     "id": "straight-signal-unprotected-left-turn-fault-100",
     "date": "2027-01-01",
     "formattedDate": "2027년 1월 1일",
