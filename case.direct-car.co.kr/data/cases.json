@@ -1,5 +1,59 @@
 [
   {
+    "id": "lane-change-accident-dispute-ratio",
+    "date": "2027-01-02",
+    "formattedDate": "2027년 1월 2일",
+    "category": "precedent",
+    "categoryName": "최신 교통 판례",
+    "sourceId": "precedent-7J6Q64-Z7LCoIOyCrO",
+    "sourceLabel": "최신 교통 판례·심의 (조세금융신문)",
+    "sourceTitle": "자동차 사고 과실 분쟁 1위 '진로·차로변경'...전체의 35.9% 차지 - 조세금융신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mUmFkZTVRT0pzUV8yUVBObGxpUk1OWHZkaTZhQ1lSaC1meVNsVU93QzlVTEFhZFpLQ1VWeklXY0J3SHZHRlRHVW5WdXhVdmVKeU0ybzB5U2tIWHBJNllzRVk2dw?oc=5",
+    "title": "[오늘의 과실비율 쟁점] 자동차 사고 과실 분쟁 1위 진로 차로변경 쟁점",
+    "summary": "자동차 사고 과실 분쟁의 35.9%를 차지하는 '진로 및 차로변경' 사고의 주요 과실비율 기준과 분쟁 해결을 위한 실전 대응법을 분석합니다.",
+    "keywords": "진로변경, 차로변경, 과실비율, 끼어들기, 자동차사고, 보험사분쟁",
+    "vehicleA": "변경차량",
+    "faultRatioA": 70,
+    "vehicleB": "직진차량",
+    "faultRatioB": 30,
+    "diagramType": "lane_change",
+    "diagramCaption": "동일방향으로 주행 중 차로를 변경하는 차량 A와 직진 중인 차량 B의 충돌 사고",
+    "coreSituation": "동일 방향으로 진행하던 중 진로변경 차량 A와 직진 차량 B가 충돌한 사고로, 방향지시등 점등 여부와 변경 시점 등이 주요 쟁점이 됩니다.",
+    "insurerTip": "진로변경 차량의 급작스러운 끼어들기나 방향지시등 미점등을 블랙박스 영상으로 입증하는 것이 과실비율 산정에 결정적입니다.",
+    "tableRows": [
+      {
+        "situation": "동일 방향 일반적인 진로변경 도중 충돌 사고 (기본)",
+        "faultRatio": "70 : 30",
+        "insurerTip": "양측의 기본 주행 차로 유지 의무 위반 및 진로변경 방법 위반을 고려한 기본 비율입니다."
+      },
+      {
+        "situation": "진로변경 차량 A가 방향지시등을 켜지 않거나 급작스럽게 변경한 경우",
+        "faultRatio": "80 : 20 또는 90 : 10",
+        "insurerTip": "상대방의 깜빡이 미점등 및 급차로변경 사실을 블랙박스 전방 영상으로 입증하여 과실 가중을 요구하세요."
+      },
+      {
+        "situation": "직진 차량 B가 과속 상태였거나 전방주시의무를 현저히 위반한 경우",
+        "faultRatio": "60 : 40 또는 50 : 50",
+        "insurerTip": "상대방의 과속 흔적이나 핸드폰 사용 등 전방주시 태만 정황이 있다면 추가적인 과실 조정을 적극 주장하세요."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "차로변경 사고에서 무조건 깜빡이를 켰다면 제 과실이 줄어들나요?",
+        "answer": "방향지시등을 미리 켜고 진입했더라도, 진로변경 금지 장소이거나 후행 직진 차량의 안전을 위협할 만큼 급작스런 변경이었다면 기본 과실(70%) 이상을 적용받을 수 있습니다."
+      },
+      {
+        "question": "실선 구간에서 상대방이 끼어들다 박았는데 제 과실도 나오나요?",
+        "answer": "실선 구간은 진로변경이 엄격히 금지된 구역이므로 상대방의 위법성이 매우 큽니다. 다만 직진 차량에게도 전방 주시 및 회피 가능성이 있었다면 미세한 과실(예: 10~20%)이 산정될 수 있으나 적극적인 방어로 억울함을 줄여야 합니다."
+      },
+      {
+        "question": "블랙박스 영상이 없으면 과실비율 협상에 불리한가요?",
+        "answer": "객관적인 영상 증거가 부재할 경우 양측 진술에 의존하게 되어 기본 과실 비율에서 방어하기 어려워집니다. 인근 CCTV, 목격자 진술, 현장 타이어 자국(스키드마크) 등을 다각도로 확보하는 것이 중요합니다."
+      }
+    ],
+    "url": "/cases/lane-change-accident-dispute-ratio/"
+  },
+  {
     "id": "insurance-association-fault-ratio-blind-spot",
     "date": "2027-01-02",
     "formattedDate": "2027년 1월 2일",
